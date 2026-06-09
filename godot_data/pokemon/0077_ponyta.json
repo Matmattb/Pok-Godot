@@ -1,0 +1,348 @@
+{
+  "id": 77,
+  "name": "ponyta",
+  "name_fr": "Ponyta",
+  "genus_fr": "Pokémon Cheval Feu",
+  "description_fr": "Chancelantes à la naissance, ses pattes deviennent très vite sûres et solides à force de galoper.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 85,
+    "defense": 55,
+    "sp_attack": 65,
+    "sp_defense": 65,
+    "speed": 90
+  },
+  "height": 10,
+  "weight": 300,
+  "exp_yield": 82,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "ember"
+    },
+    {
+      "level": 6,
+      "move": "tail-whip"
+    },
+    {
+      "level": 7,
+      "move": "growl"
+    },
+    {
+      "level": 8,
+      "move": "tail-whip"
+    },
+    {
+      "level": 9,
+      "move": "tail-whip"
+    },
+    {
+      "level": 9,
+      "move": "ember"
+    },
+    {
+      "level": 9,
+      "move": "double-hit"
+    },
+    {
+      "level": 10,
+      "move": "tail-whip"
+    },
+    {
+      "level": 10,
+      "move": "ember"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 13,
+      "move": "ember"
+    },
+    {
+      "level": 13,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 14,
+      "move": "ember"
+    },
+    {
+      "level": 15,
+      "move": "double-kick"
+    },
+    {
+      "level": 15,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 15,
+      "move": "flame-charge"
+    },
+    {
+      "level": 16,
+      "move": "ember"
+    },
+    {
+      "level": 17,
+      "move": "stomp"
+    },
+    {
+      "level": 19,
+      "move": "stomp"
+    },
+    {
+      "level": 20,
+      "move": "stomp"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 21,
+      "move": "hypnosis"
+    },
+    {
+      "level": 21,
+      "move": "flame-charge"
+    },
+    {
+      "level": 24,
+      "move": "fire-spin"
+    },
+    {
+      "level": 25,
+      "move": "fire-spin"
+    },
+    {
+      "level": 25,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 26,
+      "move": "fire-spin"
+    },
+    {
+      "level": 28,
+      "move": "take-down"
+    },
+    {
+      "level": 29,
+      "move": "take-down"
+    },
+    {
+      "level": 29,
+      "move": "fire-blast"
+    },
+    {
+      "level": 30,
+      "move": "stomp"
+    },
+    {
+      "level": 30,
+      "move": "tail-whip"
+    },
+    {
+      "level": 31,
+      "move": "take-down"
+    },
+    {
+      "level": 32,
+      "move": "stomp"
+    },
+    {
+      "level": 32,
+      "move": "agility"
+    },
+    {
+      "level": 33,
+      "move": "agility"
+    },
+    {
+      "level": 33,
+      "move": "inferno"
+    },
+    {
+      "level": 34,
+      "move": "take-down"
+    },
+    {
+      "level": 34,
+      "move": "agility"
+    },
+    {
+      "level": 35,
+      "move": "growl"
+    },
+    {
+      "level": 35,
+      "move": "fire-spin"
+    },
+    {
+      "level": 37,
+      "move": "double-edge"
+    },
+    {
+      "level": 37,
+      "move": "agility"
+    },
+    {
+      "level": 37,
+      "move": "fire-blast"
+    },
+    {
+      "level": 38,
+      "move": "agility"
+    },
+    {
+      "level": 38,
+      "move": "fire-blast"
+    },
+    {
+      "level": 39,
+      "move": "fire-spin"
+    },
+    {
+      "level": 41,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "fire-blast"
+    },
+    {
+      "level": 42,
+      "move": "bounce"
+    },
+    {
+      "level": 43,
+      "move": "take-down"
+    },
+    {
+      "level": 43,
+      "move": "agility"
+    },
+    {
+      "level": 44,
+      "move": "take-down"
+    },
+    {
+      "level": 44,
+      "move": "bounce"
+    },
+    {
+      "level": 45,
+      "move": "bounce"
+    },
+    {
+      "level": 45,
+      "move": "inferno"
+    },
+    {
+      "level": 46,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 47,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 48,
+      "move": "agility"
+    },
+    {
+      "level": 48,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 49,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 50,
+      "move": "fire-blast"
+    },
+    {
+      "level": 51,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 53,
+      "move": "fire-blast"
+    },
+    {
+      "level": 55,
+      "move": "flare-blitz"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 78,
+      "method": "level",
+      "condition": 40
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "run-away",
+    "flash-fire"
+  ],
+  "hidden_ability": "flame-body",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0077.png",
+    "back": "res://assets/sprites/pokemon/back/0077.png",
+    "icon": "res://assets/sprites/pokemon/icon/0077.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0077.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0077.png"
+  }
+}

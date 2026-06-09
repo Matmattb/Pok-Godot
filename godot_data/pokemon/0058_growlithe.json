@@ -1,0 +1,368 @@
+{
+  "id": 58,
+  "name": "growlithe",
+  "name_fr": "Caninos",
+  "genus_fr": "Pokémon Chiot",
+  "description_fr": "Un Pokémon très loyal. Il restera immobile jusqu’à ce que son Dresseur lui donne un ordre.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 70,
+    "defense": 45,
+    "sp_attack": 70,
+    "sp_defense": 50,
+    "speed": 60
+  },
+  "height": 7,
+  "weight": 190,
+  "exp_yield": 70,
+  "exp_curve": "slow",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "roar"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 3,
+      "move": "ember"
+    },
+    {
+      "level": 4,
+      "move": "howl"
+    },
+    {
+      "level": 6,
+      "move": "ember"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "bite"
+    },
+    {
+      "level": 9,
+      "move": "leer"
+    },
+    {
+      "level": 9,
+      "move": "ember"
+    },
+    {
+      "level": 10,
+      "move": "helping-hand"
+    },
+    {
+      "level": 10,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 12,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 12,
+      "move": "helping-hand"
+    },
+    {
+      "level": 13,
+      "move": "leer"
+    },
+    {
+      "level": 14,
+      "move": "take-down"
+    },
+    {
+      "level": 14,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 16,
+      "move": "helping-hand"
+    },
+    {
+      "level": 17,
+      "move": "flamethrower"
+    },
+    {
+      "level": 17,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 17,
+      "move": "helping-hand"
+    },
+    {
+      "level": 18,
+      "move": "leer"
+    },
+    {
+      "level": 18,
+      "move": "ember"
+    },
+    {
+      "level": 19,
+      "move": "reversal"
+    },
+    {
+      "level": 19,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 20,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 21,
+      "move": "agility"
+    },
+    {
+      "level": 21,
+      "move": "fire-fang"
+    },
+    {
+      "level": 23,
+      "move": "take-down"
+    },
+    {
+      "level": 23,
+      "move": "leer"
+    },
+    {
+      "level": 24,
+      "move": "heat-wave"
+    },
+    {
+      "level": 24,
+      "move": "fire-fang"
+    },
+    {
+      "level": 25,
+      "move": "take-down"
+    },
+    {
+      "level": 25,
+      "move": "reversal"
+    },
+    {
+      "level": 26,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "crunch"
+    },
+    {
+      "level": 28,
+      "move": "fire-fang"
+    },
+    {
+      "level": 28,
+      "move": "flame-burst"
+    },
+    {
+      "level": 28,
+      "move": "retaliate"
+    },
+    {
+      "level": 30,
+      "move": "take-down"
+    },
+    {
+      "level": 30,
+      "move": "agility"
+    },
+    {
+      "level": 31,
+      "move": "take-down"
+    },
+    {
+      "level": 31,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 31,
+      "move": "outrage"
+    },
+    {
+      "level": 31,
+      "move": "flame-burst"
+    },
+    {
+      "level": 32,
+      "move": "crunch"
+    },
+    {
+      "level": 32,
+      "move": "retaliate"
+    },
+    {
+      "level": 34,
+      "move": "take-down"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 34,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 35,
+      "move": "play-rough"
+    },
+    {
+      "level": 36,
+      "move": "take-down"
+    },
+    {
+      "level": 37,
+      "move": "helping-hand"
+    },
+    {
+      "level": 38,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 39,
+      "move": "flamethrower"
+    },
+    {
+      "level": 39,
+      "move": "agility"
+    },
+    {
+      "level": 39,
+      "move": "crunch"
+    },
+    {
+      "level": 40,
+      "move": "flamethrower"
+    },
+    {
+      "level": 41,
+      "move": "heat-wave"
+    },
+    {
+      "level": 42,
+      "move": "agility"
+    },
+    {
+      "level": 42,
+      "move": "crunch"
+    },
+    {
+      "level": 43,
+      "move": "agility"
+    },
+    {
+      "level": 43,
+      "move": "outrage"
+    },
+    {
+      "level": 44,
+      "move": "roar"
+    },
+    {
+      "level": 45,
+      "move": "crunch"
+    },
+    {
+      "level": 45,
+      "move": "heat-wave"
+    },
+    {
+      "level": 45,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 48,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 48,
+      "move": "retaliate"
+    },
+    {
+      "level": 48,
+      "move": "play-rough"
+    },
+    {
+      "level": 49,
+      "move": "flamethrower"
+    },
+    {
+      "level": 50,
+      "move": "flamethrower"
+    },
+    {
+      "level": 51,
+      "move": "heat-wave"
+    },
+    {
+      "level": 52,
+      "move": "reversal"
+    },
+    {
+      "level": 56,
+      "move": "flare-blitz"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 59,
+      "method": "item",
+      "condition": "fire-stone"
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "intimidate",
+    "flash-fire"
+  ],
+  "hidden_ability": "justified",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0058.png",
+    "back": "res://assets/sprites/pokemon/back/0058.png",
+    "icon": "res://assets/sprites/pokemon/icon/0058.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0058.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0058.png"
+  }
+}

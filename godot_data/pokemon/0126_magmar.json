@@ -1,0 +1,335 @@
+{
+  "id": 126,
+  "name": "magmar",
+  "name_fr": "Magmar",
+  "genus_fr": "Pokémon Crache-Feu",
+  "description_fr": "Quand il respire profondément, des vagues de chaleur émanent de son corps et le rendent difficile à voir.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 95,
+    "defense": 57,
+    "sp_attack": 100,
+    "sp_defense": 85,
+    "speed": 93
+  },
+  "height": 13,
+  "weight": 445,
+  "exp_yield": 173,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "fire-punch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "smokescreen"
+    },
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 5,
+      "move": "ember"
+    },
+    {
+      "level": 6,
+      "move": "tackle"
+    },
+    {
+      "level": 6,
+      "move": "ember"
+    },
+    {
+      "level": 6,
+      "move": "smog"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "smokescreen"
+    },
+    {
+      "level": 10,
+      "move": "smokescreen"
+    },
+    {
+      "level": 11,
+      "move": "smokescreen"
+    },
+    {
+      "level": 11,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 12,
+      "move": "feint-attack"
+    },
+    {
+      "level": 12,
+      "move": "clear-smog"
+    },
+    {
+      "level": 13,
+      "move": "smog"
+    },
+    {
+      "level": 15,
+      "move": "fire-spin"
+    },
+    {
+      "level": 16,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 16,
+      "move": "feint-attack"
+    },
+    {
+      "level": 17,
+      "move": "clear-smog"
+    },
+    {
+      "level": 18,
+      "move": "poison-gas"
+    },
+    {
+      "level": 19,
+      "move": "fire-punch"
+    },
+    {
+      "level": 19,
+      "move": "fire-spin"
+    },
+    {
+      "level": 19,
+      "move": "clear-smog"
+    },
+    {
+      "level": 20,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 21,
+      "move": "fire-spin"
+    },
+    {
+      "level": 22,
+      "move": "low-kick"
+    },
+    {
+      "level": 22,
+      "move": "flame-burst"
+    },
+    {
+      "level": 24,
+      "move": "scary-face"
+    },
+    {
+      "level": 25,
+      "move": "fire-punch"
+    },
+    {
+      "level": 25,
+      "move": "smokescreen"
+    },
+    {
+      "level": 25,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 26,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 28,
+      "move": "fire-punch"
+    },
+    {
+      "level": 28,
+      "move": "fire-spin"
+    },
+    {
+      "level": 29,
+      "move": "fire-punch"
+    },
+    {
+      "level": 32,
+      "move": "flame-burst"
+    },
+    {
+      "level": 33,
+      "move": "fire-punch"
+    },
+    {
+      "level": 33,
+      "move": "sunny-day"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 34,
+      "move": "lava-plume"
+    },
+    {
+      "level": 36,
+      "move": "leer"
+    },
+    {
+      "level": 36,
+      "move": "lava-plume"
+    },
+    {
+      "level": 38,
+      "move": "fire-punch"
+    },
+    {
+      "level": 39,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 40,
+      "move": "low-kick"
+    },
+    {
+      "level": 41,
+      "move": "flamethrower"
+    },
+    {
+      "level": 42,
+      "move": "sunny-day"
+    },
+    {
+      "level": 43,
+      "move": "fire-punch"
+    },
+    {
+      "level": 43,
+      "move": "fire-blast"
+    },
+    {
+      "level": 44,
+      "move": "flamethrower"
+    },
+    {
+      "level": 44,
+      "move": "lava-plume"
+    },
+    {
+      "level": 46,
+      "move": "flamethrower"
+    },
+    {
+      "level": 48,
+      "move": "smokescreen"
+    },
+    {
+      "level": 49,
+      "move": "flamethrower"
+    },
+    {
+      "level": 49,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 49,
+      "move": "sunny-day"
+    },
+    {
+      "level": 50,
+      "move": "flamethrower"
+    },
+    {
+      "level": 50,
+      "move": "fire-blast"
+    },
+    {
+      "level": 52,
+      "move": "smog"
+    },
+    {
+      "level": 52,
+      "move": "sunny-day"
+    },
+    {
+      "level": 54,
+      "move": "fire-blast"
+    },
+    {
+      "level": 55,
+      "move": "flamethrower"
+    },
+    {
+      "level": 55,
+      "move": "fire-blast"
+    },
+    {
+      "level": 56,
+      "move": "sunny-day"
+    },
+    {
+      "level": 57,
+      "move": "fire-blast"
+    },
+    {
+      "level": 58,
+      "move": "fire-blast"
+    },
+    {
+      "level": 62,
+      "move": "fire-blast"
+    },
+    {
+      "level": 64,
+      "move": "hyper-beam"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 467,
+      "method": "held_item",
+      "condition": "magmarizer"
+    }
+  ],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "flame-body"
+  ],
+  "hidden_ability": "vital-spirit",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0126.png",
+    "back": "res://assets/sprites/pokemon/back/0126.png",
+    "icon": "res://assets/sprites/pokemon/icon/0126.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0126.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0126.png"
+  }
+}

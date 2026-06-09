@@ -1,0 +1,265 @@
+{
+  "id": 116,
+  "name": "horsea",
+  "name_fr": "Hypotrempe",
+  "genus_fr": "Pokémon Dragon",
+  "description_fr": "Il niche à l’ombre du corail. Quand il se sent menacé, il disparaît dans un nuage d’encre opaque.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 30,
+    "attack": 40,
+    "defense": 70,
+    "sp_attack": 70,
+    "sp_defense": 25,
+    "speed": 60
+  },
+  "height": 4,
+  "weight": 80,
+  "exp_yield": 59,
+  "exp_curve": "medium_fast",
+  "catch_rate": 225,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 4,
+      "move": "smokescreen"
+    },
+    {
+      "level": 5,
+      "move": "smokescreen"
+    },
+    {
+      "level": 6,
+      "move": "smokescreen"
+    },
+    {
+      "level": 8,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "smokescreen"
+    },
+    {
+      "level": 9,
+      "move": "leer"
+    },
+    {
+      "level": 9,
+      "move": "water-gun"
+    },
+    {
+      "level": 10,
+      "move": "twister"
+    },
+    {
+      "level": 11,
+      "move": "water-gun"
+    },
+    {
+      "level": 11,
+      "move": "bubble"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 14,
+      "move": "focus-energy"
+    },
+    {
+      "level": 15,
+      "move": "leer"
+    },
+    {
+      "level": 15,
+      "move": "focus-energy"
+    },
+    {
+      "level": 17,
+      "move": "twister"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 19,
+      "move": "smokescreen"
+    },
+    {
+      "level": 20,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 21,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 22,
+      "move": "water-gun"
+    },
+    {
+      "level": 23,
+      "move": "agility"
+    },
+    {
+      "level": 24,
+      "move": "leer"
+    },
+    {
+      "level": 24,
+      "move": "focus-energy"
+    },
+    {
+      "level": 25,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 26,
+      "move": "focus-energy"
+    },
+    {
+      "level": 26,
+      "move": "twister"
+    },
+    {
+      "level": 27,
+      "move": "waterfall"
+    },
+    {
+      "level": 29,
+      "move": "twister"
+    },
+    {
+      "level": 30,
+      "move": "water-gun"
+    },
+    {
+      "level": 30,
+      "move": "agility"
+    },
+    {
+      "level": 30,
+      "move": "brine"
+    },
+    {
+      "level": 31,
+      "move": "brine"
+    },
+    {
+      "level": 33,
+      "move": "agility"
+    },
+    {
+      "level": 35,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 35,
+      "move": "water-pulse"
+    },
+    {
+      "level": 35,
+      "move": "laser-focus"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 36,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 37,
+      "move": "agility"
+    },
+    {
+      "level": 38,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 40,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 41,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 42,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 42,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 43,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 46,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 50,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 55,
+      "move": "rain-dance"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 117,
+      "method": "level",
+      "condition": 32
+    }
+  ],
+  "egg_groups": [
+    "water1",
+    "dragon"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swift-swim",
+    "sniper"
+  ],
+  "hidden_ability": "damp",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0116.png",
+    "back": "res://assets/sprites/pokemon/back/0116.png",
+    "icon": "res://assets/sprites/pokemon/icon/0116.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0116.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0116.png"
+  }
+}

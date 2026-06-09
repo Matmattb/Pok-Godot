@@ -1,0 +1,288 @@
+{
+  "id": 104,
+  "name": "cubone",
+  "name_fr": "Osselait",
+  "genus_fr": "Pokémon Solitaire",
+  "description_fr": "Il pleure en pensant à sa mère disparue, et ses larmes résonnent dans son crâne creux.",
+  "types": [
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 50,
+    "defense": 95,
+    "sp_attack": 40,
+    "sp_defense": 50,
+    "speed": 35
+  },
+  "height": 4,
+  "weight": 65,
+  "exp_yield": 64,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "bone-club"
+    },
+    {
+      "level": 1,
+      "move": "mud-slap"
+    },
+    {
+      "level": 2,
+      "move": "tail-whip"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 6,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "bone-club"
+    },
+    {
+      "level": 8,
+      "move": "false-swipe"
+    },
+    {
+      "level": 9,
+      "move": "bone-club"
+    },
+    {
+      "level": 10,
+      "move": "bone-club"
+    },
+    {
+      "level": 11,
+      "move": "headbutt"
+    },
+    {
+      "level": 12,
+      "move": "headbutt"
+    },
+    {
+      "level": 12,
+      "move": "bone-club"
+    },
+    {
+      "level": 13,
+      "move": "headbutt"
+    },
+    {
+      "level": 13,
+      "move": "tail-whip"
+    },
+    {
+      "level": 13,
+      "move": "leer"
+    },
+    {
+      "level": 14,
+      "move": "headbutt"
+    },
+    {
+      "level": 16,
+      "move": "retaliate"
+    },
+    {
+      "level": 17,
+      "move": "leer"
+    },
+    {
+      "level": 17,
+      "move": "focus-energy"
+    },
+    {
+      "level": 18,
+      "move": "headbutt"
+    },
+    {
+      "level": 18,
+      "move": "rage"
+    },
+    {
+      "level": 20,
+      "move": "fling"
+    },
+    {
+      "level": 21,
+      "move": "focus-energy"
+    },
+    {
+      "level": 21,
+      "move": "bonemerang"
+    },
+    {
+      "level": 23,
+      "move": "rage"
+    },
+    {
+      "level": 24,
+      "move": "focus-energy"
+    },
+    {
+      "level": 24,
+      "move": "stomping-tantrum"
+    },
+    {
+      "level": 25,
+      "move": "leer"
+    },
+    {
+      "level": 25,
+      "move": "bonemerang"
+    },
+    {
+      "level": 26,
+      "move": "bonemerang"
+    },
+    {
+      "level": 27,
+      "move": "false-swipe"
+    },
+    {
+      "level": 29,
+      "move": "rage"
+    },
+    {
+      "level": 29,
+      "move": "bone-rush"
+    },
+    {
+      "level": 30,
+      "move": "thrash"
+    },
+    {
+      "level": 31,
+      "move": "thrash"
+    },
+    {
+      "level": 31,
+      "move": "focus-energy"
+    },
+    {
+      "level": 32,
+      "move": "focus-energy"
+    },
+    {
+      "level": 33,
+      "move": "false-swipe"
+    },
+    {
+      "level": 33,
+      "move": "fling"
+    },
+    {
+      "level": 36,
+      "move": "double-edge"
+    },
+    {
+      "level": 36,
+      "move": "endeavor"
+    },
+    {
+      "level": 37,
+      "move": "thrash"
+    },
+    {
+      "level": 37,
+      "move": "bone-rush"
+    },
+    {
+      "level": 37,
+      "move": "stomping-tantrum"
+    },
+    {
+      "level": 38,
+      "move": "thrash"
+    },
+    {
+      "level": 40,
+      "move": "bonemerang"
+    },
+    {
+      "level": 41,
+      "move": "bone-rush"
+    },
+    {
+      "level": 41,
+      "move": "endeavor"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "bonemerang"
+    },
+    {
+      "level": 44,
+      "move": "thrash"
+    },
+    {
+      "level": 45,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "rage"
+    },
+    {
+      "level": 47,
+      "move": "retaliate"
+    },
+    {
+      "level": 48,
+      "move": "double-edge"
+    },
+    {
+      "level": 51,
+      "move": "bone-rush"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 105,
+      "method": "level",
+      "condition": 28
+    }
+  ],
+  "egg_groups": [
+    "monster"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "rock-head",
+    "lightning-rod"
+  ],
+  "hidden_ability": "battle-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0104.png",
+    "back": "res://assets/sprites/pokemon/back/0104.png",
+    "icon": "res://assets/sprites/pokemon/icon/0104.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0104.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0104.png"
+  }
+}

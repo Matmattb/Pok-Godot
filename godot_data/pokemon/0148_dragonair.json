@@ -1,0 +1,244 @@
+{
+  "id": 148,
+  "name": "dragonair",
+  "name_fr": "Draco",
+  "genus_fr": "Pokémon Dragon",
+  "description_fr": "La météo change brusquement quand il est entouré d’une aura. On dit qu’il peuple les mers et les lacs.",
+  "types": [
+    "dragon"
+  ],
+  "base_stats": {
+    "hp": 61,
+    "attack": 84,
+    "defense": 65,
+    "sp_attack": 70,
+    "sp_defense": 70,
+    "speed": 70
+  },
+  "height": 40,
+  "weight": 165,
+  "exp_yield": 147,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 1,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 1,
+      "move": "twister"
+    },
+    {
+      "level": 5,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 7,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 8,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 11,
+      "move": "twister"
+    },
+    {
+      "level": 14,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 15,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 15,
+      "move": "twister"
+    },
+    {
+      "level": 15,
+      "move": "dragon-tail"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 21,
+      "move": "slam"
+    },
+    {
+      "level": 21,
+      "move": "agility"
+    },
+    {
+      "level": 22,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 25,
+      "move": "slam"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 28,
+      "move": "dragon-tail"
+    },
+    {
+      "level": 29,
+      "move": "slam"
+    },
+    {
+      "level": 33,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 33,
+      "move": "dragon-tail"
+    },
+    {
+      "level": 35,
+      "move": "slam"
+    },
+    {
+      "level": 38,
+      "move": "agility"
+    },
+    {
+      "level": 39,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 39,
+      "move": "dragon-rush"
+    },
+    {
+      "level": 40,
+      "move": "slam"
+    },
+    {
+      "level": 45,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 46,
+      "move": "safeguard"
+    },
+    {
+      "level": 47,
+      "move": "safeguard"
+    },
+    {
+      "level": 47,
+      "move": "dragon-rush"
+    },
+    {
+      "level": 52,
+      "move": "outrage"
+    },
+    {
+      "level": 53,
+      "move": "safeguard"
+    },
+    {
+      "level": 53,
+      "move": "rain-dance"
+    },
+    {
+      "level": 53,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 55,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 56,
+      "move": "outrage"
+    },
+    {
+      "level": 60,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 61,
+      "move": "outrage"
+    },
+    {
+      "level": 61,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 64,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 65,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 67,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 67,
+      "move": "outrage"
+    },
+    {
+      "level": 74,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 75,
+      "move": "hyper-beam"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 149,
+      "method": "level",
+      "condition": 55
+    }
+  ],
+  "egg_groups": [
+    "water1",
+    "dragon"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "shed-skin"
+  ],
+  "hidden_ability": "marvel-scale",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0148.png",
+    "back": "res://assets/sprites/pokemon/back/0148.png",
+    "icon": "res://assets/sprites/pokemon/icon/0148.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0148.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0148.png"
+  }
+}

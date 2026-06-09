@@ -1,0 +1,154 @@
+{
+  "id": 59,
+  "name": "arcanine",
+  "name_fr": "Arcanin",
+  "genus_fr": "Pokémon Légendaire",
+  "description_fr": "Son port altier et son attitude fière ont depuis longtemps conquis le cœur des hommes.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 110,
+    "defense": 80,
+    "sp_attack": 100,
+    "sp_defense": 80,
+    "speed": 95
+  },
+  "height": 19,
+  "weight": 1550,
+  "exp_yield": 194,
+  "exp_curve": "slow",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 1,
+      "move": "take-down"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "roar"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "flamethrower"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 1,
+      "move": "reversal"
+    },
+    {
+      "level": 1,
+      "move": "crunch"
+    },
+    {
+      "level": 1,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 1,
+      "move": "howl"
+    },
+    {
+      "level": 1,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 1,
+      "move": "thunder-fang"
+    },
+    {
+      "level": 1,
+      "move": "fire-fang"
+    },
+    {
+      "level": 1,
+      "move": "retaliate"
+    },
+    {
+      "level": 1,
+      "move": "play-rough"
+    },
+    {
+      "level": 1,
+      "move": "burn-up"
+    },
+    {
+      "level": 5,
+      "move": "flamethrower"
+    },
+    {
+      "level": 34,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 39,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 49,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 50,
+      "move": "extreme-speed"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "intimidate",
+    "flash-fire"
+  ],
+  "hidden_ability": "justified",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0059.png",
+    "back": "res://assets/sprites/pokemon/back/0059.png",
+    "icon": "res://assets/sprites/pokemon/icon/0059.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0059.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0059.png"
+  }
+}

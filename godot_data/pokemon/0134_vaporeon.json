@@ -1,0 +1,373 @@
+{
+  "id": 134,
+  "name": "vaporeon",
+  "name_fr": "Aquali",
+  "genus_fr": "Pokémon Bulleur",
+  "description_fr": "Sa composition moléculaire est proche de celle de l’eau, ce qui lui permet de se liquéfier.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 130,
+    "attack": 65,
+    "defense": 60,
+    "sp_attack": 110,
+    "sp_defense": 95,
+    "speed": 65
+  },
+  "height": 10,
+  "weight": 290,
+  "exp_yield": 184,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "water-gun"
+    },
+    {
+      "level": 0,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "take-down"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "swift"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "baton-pass"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "yawn"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 8,
+      "move": "sand-attack"
+    },
+    {
+      "level": 9,
+      "move": "water-gun"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 10,
+      "move": "double-kick"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 14,
+      "move": "sand-attack"
+    },
+    {
+      "level": 15,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 16,
+      "move": "water-gun"
+    },
+    {
+      "level": 17,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 17,
+      "move": "water-pulse"
+    },
+    {
+      "level": 18,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 20,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 20,
+      "move": "haze"
+    },
+    {
+      "level": 21,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 21,
+      "move": "haze"
+    },
+    {
+      "level": 22,
+      "move": "quick-attack"
+    },
+    {
+      "level": 23,
+      "move": "quick-attack"
+    },
+    {
+      "level": 24,
+      "move": "acid-armor"
+    },
+    {
+      "level": 25,
+      "move": "mimic"
+    },
+    {
+      "level": 25,
+      "move": "water-pulse"
+    },
+    {
+      "level": 25,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 25,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 27,
+      "move": "quick-attack"
+    },
+    {
+      "level": 28,
+      "move": "helping-hand"
+    },
+    {
+      "level": 29,
+      "move": "bite"
+    },
+    {
+      "level": 29,
+      "move": "acid-armor"
+    },
+    {
+      "level": 30,
+      "move": "bite"
+    },
+    {
+      "level": 30,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 31,
+      "move": "water-gun"
+    },
+    {
+      "level": 31,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 33,
+      "move": "haze"
+    },
+    {
+      "level": 34,
+      "move": "calm-mind"
+    },
+    {
+      "level": 35,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 36,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 37,
+      "move": "tail-whip"
+    },
+    {
+      "level": 37,
+      "move": "muddy-water"
+    },
+    {
+      "level": 40,
+      "move": "bite"
+    },
+    {
+      "level": 40,
+      "move": "muddy-water"
+    },
+    {
+      "level": 41,
+      "move": "last-resort"
+    },
+    {
+      "level": 42,
+      "move": "mist"
+    },
+    {
+      "level": 42,
+      "move": "haze"
+    },
+    {
+      "level": 42,
+      "move": "acid-armor"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 44,
+      "move": "haze"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 45,
+      "move": "acid-armor"
+    },
+    {
+      "level": 47,
+      "move": "acid-armor"
+    },
+    {
+      "level": 48,
+      "move": "mist"
+    },
+    {
+      "level": 50,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 50,
+      "move": "last-resort"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 54,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 55,
+      "move": "last-resort"
+    },
+    {
+      "level": 57,
+      "move": "haze"
+    },
+    {
+      "level": 64,
+      "move": "acid-armor"
+    },
+    {
+      "level": 71,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 78,
+      "move": "muddy-water"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "water-absorb"
+  ],
+  "hidden_ability": "hydration",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0134.png",
+    "back": "res://assets/sprites/pokemon/back/0134.png",
+    "icon": "res://assets/sprites/pokemon/icon/0134.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0134.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0134.png"
+  }
+}

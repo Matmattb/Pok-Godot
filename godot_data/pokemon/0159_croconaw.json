@@ -1,0 +1,216 @@
+{
+  "id": 159,
+  "name": "croconaw",
+  "name_fr": "Crocrodil",
+  "genus_fr": "Pokémon Mâchoire",
+  "description_fr": "Quand il mord, il ne lâche pas prise avant que ses crocs se brisent. Ils repoussent par la suite.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 80,
+    "defense": 80,
+    "sp_attack": 59,
+    "sp_defense": 63,
+    "speed": 58
+  },
+  "height": 11,
+  "weight": 250,
+  "exp_yield": 142,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "rage"
+    },
+    {
+      "level": 6,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "rage"
+    },
+    {
+      "level": 8,
+      "move": "rage"
+    },
+    {
+      "level": 8,
+      "move": "mud-slap"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "scary-face"
+    },
+    {
+      "level": 21,
+      "move": "bite"
+    },
+    {
+      "level": 21,
+      "move": "ice-fang"
+    },
+    {
+      "level": 24,
+      "move": "thrash"
+    },
+    {
+      "level": 24,
+      "move": "flail"
+    },
+    {
+      "level": 28,
+      "move": "scary-face"
+    },
+    {
+      "level": 30,
+      "move": "crunch"
+    },
+    {
+      "level": 33,
+      "move": "low-kick"
+    },
+    {
+      "level": 33,
+      "move": "slash"
+    },
+    {
+      "level": 33,
+      "move": "chip-away"
+    },
+    {
+      "level": 34,
+      "move": "slash"
+    },
+    {
+      "level": 37,
+      "move": "screech"
+    },
+    {
+      "level": 37,
+      "move": "slash"
+    },
+    {
+      "level": 39,
+      "move": "screech"
+    },
+    {
+      "level": 39,
+      "move": "slash"
+    },
+    {
+      "level": 42,
+      "move": "thrash"
+    },
+    {
+      "level": 42,
+      "move": "screech"
+    },
+    {
+      "level": 42,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 45,
+      "move": "screech"
+    },
+    {
+      "level": 47,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 48,
+      "move": "thrash"
+    },
+    {
+      "level": 48,
+      "move": "superpower"
+    },
+    {
+      "level": 48,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 50,
+      "move": "superpower"
+    },
+    {
+      "level": 51,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 51,
+      "move": "superpower"
+    },
+    {
+      "level": 51,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 55,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 57,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 57,
+      "move": "superpower"
+    },
+    {
+      "level": 60,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 160,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "torrent"
+  ],
+  "hidden_ability": "sheer-force",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0159.png",
+    "back": "res://assets/sprites/pokemon/back/0159.png",
+    "icon": "res://assets/sprites/pokemon/icon/0159.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0159.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0159.png"
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "id": 146,
+  "name": "moltres",
+  "name_fr": "Sulfura",
+  "genus_fr": "Pokémon Flamme",
+  "description_fr": "L’un des Pokémon Oiseaux légendaires. On dit que sa venue annonce l’arrivée du printemps.",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 100,
+    "defense": 90,
+    "sp_attack": 125,
+    "sp_defense": 85,
+    "speed": 90
+  },
+  "height": 20,
+  "weight": 600,
+  "exp_yield": 261,
+  "exp_curve": "slow",
+  "catch_rate": 3,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "wing-attack"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "fire-spin"
+    },
+    {
+      "level": 1,
+      "move": "sky-attack"
+    },
+    {
+      "level": 1,
+      "move": "heat-wave"
+    },
+    {
+      "level": 1,
+      "move": "roost"
+    },
+    {
+      "level": 1,
+      "move": "hurricane"
+    },
+    {
+      "level": 5,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "fire-spin"
+    },
+    {
+      "level": 10,
+      "move": "safeguard"
+    },
+    {
+      "level": 13,
+      "move": "fire-spin"
+    },
+    {
+      "level": 15,
+      "move": "wing-attack"
+    },
+    {
+      "level": 15,
+      "move": "agility"
+    },
+    {
+      "level": 16,
+      "move": "leer"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 22,
+      "move": "endure"
+    },
+    {
+      "level": 24,
+      "move": "air-slash"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 25,
+      "move": "ancient-power"
+    },
+    {
+      "level": 29,
+      "move": "ancient-power"
+    },
+    {
+      "level": 30,
+      "move": "incinerate"
+    },
+    {
+      "level": 32,
+      "move": "flamethrower"
+    },
+    {
+      "level": 35,
+      "move": "air-slash"
+    },
+    {
+      "level": 36,
+      "move": "flamethrower"
+    },
+    {
+      "level": 37,
+      "move": "endure"
+    },
+    {
+      "level": 40,
+      "move": "agility"
+    },
+    {
+      "level": 40,
+      "move": "roost"
+    },
+    {
+      "level": 43,
+      "move": "safeguard"
+    },
+    {
+      "level": 45,
+      "move": "heat-wave"
+    },
+    {
+      "level": 48,
+      "move": "heat-wave"
+    },
+    {
+      "level": 49,
+      "move": "flamethrower"
+    },
+    {
+      "level": 50,
+      "move": "sunny-day"
+    },
+    {
+      "level": 50,
+      "move": "air-slash"
+    },
+    {
+      "level": 51,
+      "move": "leer"
+    },
+    {
+      "level": 55,
+      "move": "agility"
+    },
+    {
+      "level": 55,
+      "move": "hurricane"
+    },
+    {
+      "level": 56,
+      "move": "roost"
+    },
+    {
+      "level": 57,
+      "move": "sunny-day"
+    },
+    {
+      "level": 57,
+      "move": "roost"
+    },
+    {
+      "level": 60,
+      "move": "sky-attack"
+    },
+    {
+      "level": 60,
+      "move": "endure"
+    },
+    {
+      "level": 61,
+      "move": "safeguard"
+    },
+    {
+      "level": 64,
+      "move": "solar-beam"
+    },
+    {
+      "level": 64,
+      "move": "heat-wave"
+    },
+    {
+      "level": 65,
+      "move": "overheat"
+    },
+    {
+      "level": 65,
+      "move": "burn-up"
+    },
+    {
+      "level": 70,
+      "move": "sky-attack"
+    },
+    {
+      "level": 71,
+      "move": "solar-beam"
+    },
+    {
+      "level": 72,
+      "move": "sky-attack"
+    },
+    {
+      "level": 73,
+      "move": "sky-attack"
+    },
+    {
+      "level": 73,
+      "move": "heat-wave"
+    },
+    {
+      "level": 78,
+      "move": "sky-attack"
+    },
+    {
+      "level": 85,
+      "move": "sky-attack"
+    },
+    {
+      "level": 85,
+      "move": "sunny-day"
+    },
+    {
+      "level": 85,
+      "move": "roost"
+    },
+    {
+      "level": 92,
+      "move": "hurricane"
+    },
+    {
+      "level": 99,
+      "move": "burn-up"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "pressure"
+  ],
+  "hidden_ability": "flame-body",
+  "is_legendary": true,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0146.png",
+    "back": "res://assets/sprites/pokemon/back/0146.png",
+    "icon": "res://assets/sprites/pokemon/icon/0146.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0146.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0146.png"
+  }
+}

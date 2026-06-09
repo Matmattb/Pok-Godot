@@ -1,0 +1,147 @@
+{
+  "id": 231,
+  "name": "phanpy",
+  "name_fr": "Phanpy",
+  "genus_fr": "Pokémon Long-Nez",
+  "description_fr": "Il est fort malgré son aspect ramassé. Il n’a aucun mal à porter un humain adulte sur son dos.",
+  "types": [
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 60,
+    "defense": 60,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 40
+  },
+  "height": 5,
+  "weight": 335,
+  "exp_yield": 66,
+  "exp_curve": "medium_fast",
+  "catch_rate": 120,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 6,
+      "move": "flail"
+    },
+    {
+      "level": 9,
+      "move": "defense-curl"
+    },
+    {
+      "level": 10,
+      "move": "take-down"
+    },
+    {
+      "level": 10,
+      "move": "rollout"
+    },
+    {
+      "level": 15,
+      "move": "rollout"
+    },
+    {
+      "level": 15,
+      "move": "natural-gift"
+    },
+    {
+      "level": 15,
+      "move": "bulldoze"
+    },
+    {
+      "level": 17,
+      "move": "flail"
+    },
+    {
+      "level": 19,
+      "move": "endure"
+    },
+    {
+      "level": 19,
+      "move": "natural-gift"
+    },
+    {
+      "level": 24,
+      "move": "slam"
+    },
+    {
+      "level": 25,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "endure"
+    },
+    {
+      "level": 33,
+      "move": "charm"
+    },
+    {
+      "level": 33,
+      "move": "rollout"
+    },
+    {
+      "level": 37,
+      "move": "last-resort"
+    },
+    {
+      "level": 41,
+      "move": "endure"
+    },
+    {
+      "level": 42,
+      "move": "double-edge"
+    },
+    {
+      "level": 49,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 232,
+      "method": "level",
+      "condition": 25
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "pickup"
+  ],
+  "hidden_ability": "sand-veil",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0231.png",
+    "back": "res://assets/sprites/pokemon/back/0231.png",
+    "icon": "res://assets/sprites/pokemon/icon/0231.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0231.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0231.png"
+  }
+}

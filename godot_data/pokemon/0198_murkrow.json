@@ -1,0 +1,221 @@
+{
+  "id": 198,
+  "name": "murkrow",
+  "name_fr": "Cornèbre",
+  "genus_fr": "Pokémon Obscurité",
+  "description_fr": "Quand il est en danger, il tente de semer ses poursuivants dans les chemins montagneux.",
+  "types": [
+    "dark",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 85,
+    "defense": 42,
+    "sp_attack": 85,
+    "sp_defense": 42,
+    "speed": 91
+  },
+  "height": 5,
+  "weight": 21,
+  "exp_yield": 81,
+  "exp_curve": "medium_slow",
+  "catch_rate": 30,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "astonish"
+    },
+    {
+      "level": 5,
+      "move": "gust"
+    },
+    {
+      "level": 5,
+      "move": "pursuit"
+    },
+    {
+      "level": 6,
+      "move": "snarl"
+    },
+    {
+      "level": 9,
+      "move": "astonish"
+    },
+    {
+      "level": 11,
+      "move": "haze"
+    },
+    {
+      "level": 11,
+      "move": "pursuit"
+    },
+    {
+      "level": 11,
+      "move": "roost"
+    },
+    {
+      "level": 14,
+      "move": "pursuit"
+    },
+    {
+      "level": 15,
+      "move": "wing-attack"
+    },
+    {
+      "level": 16,
+      "move": "haze"
+    },
+    {
+      "level": 18,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 21,
+      "move": "night-shade"
+    },
+    {
+      "level": 22,
+      "move": "haze"
+    },
+    {
+      "level": 25,
+      "move": "assurance"
+    },
+    {
+      "level": 25,
+      "move": "night-slash"
+    },
+    {
+      "level": 26,
+      "move": "night-shade"
+    },
+    {
+      "level": 27,
+      "move": "night-shade"
+    },
+    {
+      "level": 30,
+      "move": "air-slash"
+    },
+    {
+      "level": 31,
+      "move": "feint-attack"
+    },
+    {
+      "level": 31,
+      "move": "taunt"
+    },
+    {
+      "level": 34,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 35,
+      "move": "feint-attack"
+    },
+    {
+      "level": 35,
+      "move": "mean-look"
+    },
+    {
+      "level": 35,
+      "move": "air-cutter"
+    },
+    {
+      "level": 40,
+      "move": "taunt"
+    },
+    {
+      "level": 40,
+      "move": "foul-play"
+    },
+    {
+      "level": 41,
+      "move": "mean-look"
+    },
+    {
+      "level": 43,
+      "move": "dark-pulse"
+    },
+    {
+      "level": 45,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 45,
+      "move": "foul-play"
+    },
+    {
+      "level": 48,
+      "move": "mean-look"
+    },
+    {
+      "level": 50,
+      "move": "tailwind"
+    },
+    {
+      "level": 50,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 51,
+      "move": "tailwind"
+    },
+    {
+      "level": 55,
+      "move": "torment"
+    },
+    {
+      "level": 55,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 60,
+      "move": "quash"
+    },
+    {
+      "level": 61,
+      "move": "torment"
+    },
+    {
+      "level": 65,
+      "move": "quash"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 430,
+      "method": "item",
+      "condition": "dusk-stone"
+    }
+  ],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "insomnia",
+    "super-luck"
+  ],
+  "hidden_ability": "prankster",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0198.png",
+    "back": "res://assets/sprites/pokemon/back/0198.png",
+    "icon": "res://assets/sprites/pokemon/icon/0198.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0198.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0198.png"
+  }
+}

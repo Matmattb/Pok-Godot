@@ -1,0 +1,285 @@
+{
+  "id": 196,
+  "name": "espeon",
+  "name_fr": "Mentali",
+  "genus_fr": "Pokémon Soleil",
+  "description_fr": "Sa fourrure est si sensible qu’il peut détecter les vibrations de l’air et prédire le temps qu’il fera.",
+  "types": [
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 65,
+    "defense": 60,
+    "sp_attack": 130,
+    "sp_defense": 95,
+    "speed": 110
+  },
+  "height": 9,
+  "weight": 265,
+  "exp_yield": 184,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "take-down"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "baton-pass"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 5,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 8,
+      "move": "sand-attack"
+    },
+    {
+      "level": 9,
+      "move": "confusion"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 15,
+      "move": "confusion"
+    },
+    {
+      "level": 15,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 16,
+      "move": "confusion"
+    },
+    {
+      "level": 17,
+      "move": "swift"
+    },
+    {
+      "level": 18,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 20,
+      "move": "psybeam"
+    },
+    {
+      "level": 20,
+      "move": "swift"
+    },
+    {
+      "level": 21,
+      "move": "psybeam"
+    },
+    {
+      "level": 22,
+      "move": "quick-attack"
+    },
+    {
+      "level": 23,
+      "move": "quick-attack"
+    },
+    {
+      "level": 25,
+      "move": "psybeam"
+    },
+    {
+      "level": 25,
+      "move": "psychic"
+    },
+    {
+      "level": 25,
+      "move": "mimic"
+    },
+    {
+      "level": 25,
+      "move": "future-sight"
+    },
+    {
+      "level": 29,
+      "move": "swift"
+    },
+    {
+      "level": 29,
+      "move": "psych-up"
+    },
+    {
+      "level": 30,
+      "move": "swift"
+    },
+    {
+      "level": 30,
+      "move": "morning-sun"
+    },
+    {
+      "level": 33,
+      "move": "morning-sun"
+    },
+    {
+      "level": 34,
+      "move": "calm-mind"
+    },
+    {
+      "level": 35,
+      "move": "power-swap"
+    },
+    {
+      "level": 36,
+      "move": "psybeam"
+    },
+    {
+      "level": 37,
+      "move": "psychic"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 41,
+      "move": "last-resort"
+    },
+    {
+      "level": 42,
+      "move": "psych-up"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "future-sight"
+    },
+    {
+      "level": 45,
+      "move": "psych-up"
+    },
+    {
+      "level": 45,
+      "move": "power-swap"
+    },
+    {
+      "level": 47,
+      "move": "psychic"
+    },
+    {
+      "level": 50,
+      "move": "future-sight"
+    },
+    {
+      "level": 50,
+      "move": "last-resort"
+    },
+    {
+      "level": 52,
+      "move": "morning-sun"
+    },
+    {
+      "level": 55,
+      "move": "last-resort"
+    },
+    {
+      "level": 57,
+      "move": "psych-up"
+    },
+    {
+      "level": 64,
+      "move": "psychic"
+    },
+    {
+      "level": 71,
+      "move": "morning-sun"
+    },
+    {
+      "level": 78,
+      "move": "power-swap"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "synchronize"
+  ],
+  "hidden_ability": "magic-bounce",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0196.png",
+    "back": "res://assets/sprites/pokemon/back/0196.png",
+    "icon": "res://assets/sprites/pokemon/icon/0196.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0196.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0196.png"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": 155,
+  "name": "cyndaquil",
+  "name_fr": "Héricendre",
+  "genus_fr": "Pokémon Souris Feu",
+  "description_fr": "Ce Pokémon est un grand timide. Les flammes sur son dos s’intensifient lorsqu’il prend peur.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 39,
+    "attack": 52,
+    "defense": 43,
+    "sp_attack": 60,
+    "sp_defense": 50,
+    "speed": 65
+  },
+  "height": 5,
+  "weight": 79,
+  "exp_yield": 62,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 4,
+      "move": "smokescreen"
+    },
+    {
+      "level": 6,
+      "move": "ember"
+    },
+    {
+      "level": 6,
+      "move": "smokescreen"
+    },
+    {
+      "level": 10,
+      "move": "ember"
+    },
+    {
+      "level": 11,
+      "move": "rollout"
+    },
+    {
+      "level": 12,
+      "move": "ember"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 18,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 19,
+      "move": "quick-attack"
+    },
+    {
+      "level": 19,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 22,
+      "move": "defense-curl"
+    },
+    {
+      "level": 25,
+      "move": "swift"
+    },
+    {
+      "level": 27,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 28,
+      "move": "swift"
+    },
+    {
+      "level": 28,
+      "move": "flame-charge"
+    },
+    {
+      "level": 31,
+      "move": "swift"
+    },
+    {
+      "level": 31,
+      "move": "lava-plume"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 36,
+      "move": "swift"
+    },
+    {
+      "level": 37,
+      "move": "flamethrower"
+    },
+    {
+      "level": 37,
+      "move": "lava-plume"
+    },
+    {
+      "level": 40,
+      "move": "flamethrower"
+    },
+    {
+      "level": 40,
+      "move": "rollout"
+    },
+    {
+      "level": 43,
+      "move": "overheat"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "flamethrower"
+    },
+    {
+      "level": 46,
+      "move": "inferno"
+    },
+    {
+      "level": 49,
+      "move": "rollout"
+    },
+    {
+      "level": 49,
+      "move": "eruption"
+    },
+    {
+      "level": 55,
+      "move": "double-edge"
+    },
+    {
+      "level": 58,
+      "move": "eruption"
+    },
+    {
+      "level": 58,
+      "move": "overheat"
+    },
+    {
+      "level": 58,
+      "move": "burn-up"
+    },
+    {
+      "level": 64,
+      "move": "eruption"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 156,
+      "method": "level",
+      "condition": 14
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "blaze"
+  ],
+  "hidden_ability": "flash-fire",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0155.png",
+    "back": "res://assets/sprites/pokemon/back/0155.png",
+    "icon": "res://assets/sprites/pokemon/icon/0155.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0155.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0155.png"
+  }
+}

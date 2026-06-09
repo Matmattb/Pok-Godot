@@ -1,0 +1,56 @@
+{
+  "id": 63,
+  "name": "abra",
+  "name_fr": "Abra",
+  "genus_fr": "Pokémon Psy",
+  "description_fr": "L’utilisation de ses pouvoirs mentaux le fatigue tellement qu’il dort 18 heures par jour.",
+  "types": [
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 25,
+    "attack": 20,
+    "defense": 15,
+    "sp_attack": 105,
+    "sp_defense": 55,
+    "speed": 90
+  },
+  "height": 9,
+  "weight": 195,
+  "exp_yield": 62,
+  "exp_curve": "medium_slow",
+  "catch_rate": 200,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "teleport"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 64,
+      "method": "level",
+      "condition": 16
+    }
+  ],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "synchronize",
+    "inner-focus"
+  ],
+  "hidden_ability": "magic-guard",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0063.png",
+    "back": "res://assets/sprites/pokemon/back/0063.png",
+    "icon": "res://assets/sprites/pokemon/icon/0063.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0063.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0063.png"
+  }
+}

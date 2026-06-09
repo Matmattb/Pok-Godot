@@ -1,0 +1,314 @@
+{
+  "id": 53,
+  "name": "persian",
+  "name_fr": "Persian",
+  "genus_fr": "Pokémon Chadeville",
+  "description_fr": "Un Pokémon très snob. La taille du joyau qui orne son front alimente bien des débats parmi ses fans.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 70,
+    "defense": 60,
+    "sp_attack": 65,
+    "sp_defense": 65,
+    "speed": 115
+  },
+  "height": 10,
+  "weight": 320,
+  "exp_yield": 154,
+  "exp_curve": "medium_fast",
+  "catch_rate": 90,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "swift"
+    },
+    {
+      "level": 0,
+      "move": "power-gem"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "swift"
+    },
+    {
+      "level": 1,
+      "move": "amnesia"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 1,
+      "move": "feint"
+    },
+    {
+      "level": 1,
+      "move": "power-gem"
+    },
+    {
+      "level": 1,
+      "move": "switcheroo"
+    },
+    {
+      "level": 1,
+      "move": "play-rough"
+    },
+    {
+      "level": 3,
+      "move": "bite"
+    },
+    {
+      "level": 6,
+      "move": "bite"
+    },
+    {
+      "level": 6,
+      "move": "fake-out"
+    },
+    {
+      "level": 9,
+      "move": "fake-out"
+    },
+    {
+      "level": 9,
+      "move": "taunt"
+    },
+    {
+      "level": 10,
+      "move": "bite"
+    },
+    {
+      "level": 11,
+      "move": "bite"
+    },
+    {
+      "level": 12,
+      "move": "pay-day"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 14,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 15,
+      "move": "feint"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "pay-day"
+    },
+    {
+      "level": 17,
+      "move": "screech"
+    },
+    {
+      "level": 18,
+      "move": "pay-day"
+    },
+    {
+      "level": 19,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 20,
+      "move": "pay-day"
+    },
+    {
+      "level": 20,
+      "move": "taunt"
+    },
+    {
+      "level": 22,
+      "move": "feint-attack"
+    },
+    {
+      "level": 23,
+      "move": "screech"
+    },
+    {
+      "level": 24,
+      "move": "screech"
+    },
+    {
+      "level": 24,
+      "move": "assurance"
+    },
+    {
+      "level": 25,
+      "move": "feint-attack"
+    },
+    {
+      "level": 25,
+      "move": "taunt"
+    },
+    {
+      "level": 27,
+      "move": "slash"
+    },
+    {
+      "level": 28,
+      "move": "swift"
+    },
+    {
+      "level": 29,
+      "move": "feint-attack"
+    },
+    {
+      "level": 31,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 32,
+      "move": "power-gem"
+    },
+    {
+      "level": 34,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 37,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 37,
+      "move": "slash"
+    },
+    {
+      "level": 37,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 38,
+      "move": "screech"
+    },
+    {
+      "level": 42,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 42,
+      "move": "slash"
+    },
+    {
+      "level": 44,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 46,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 47,
+      "move": "play-rough"
+    },
+    {
+      "level": 48,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 49,
+      "move": "slash"
+    },
+    {
+      "level": 49,
+      "move": "assurance"
+    },
+    {
+      "level": 51,
+      "move": "slash"
+    },
+    {
+      "level": 53,
+      "move": "slash"
+    },
+    {
+      "level": 54,
+      "move": "play-rough"
+    },
+    {
+      "level": 55,
+      "move": "fake-out"
+    },
+    {
+      "level": 56,
+      "move": "captivate"
+    },
+    {
+      "level": 59,
+      "move": "fake-out"
+    },
+    {
+      "level": 61,
+      "move": "swagger"
+    },
+    {
+      "level": 61,
+      "move": "night-slash"
+    },
+    {
+      "level": 65,
+      "move": "feint"
+    },
+    {
+      "level": 68,
+      "move": "feint"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "limber",
+    "technician"
+  ],
+  "hidden_ability": "unnerve",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0053.png",
+    "back": "res://assets/sprites/pokemon/back/0053.png",
+    "icon": "res://assets/sprites/pokemon/icon/0053.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0053.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0053.png"
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "id": 142,
+  "name": "aerodactyl",
+  "name_fr": "Ptéra",
+  "genus_fr": "Pokémon Fossile",
+  "description_fr": "Un Pokémon qui arpentait le ciel au temps des dinosaures. Ses crocs sont pareils à des scies.",
+  "types": [
+    "rock",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 105,
+    "defense": 65,
+    "sp_attack": 60,
+    "sp_defense": 75,
+    "speed": 130
+  },
+  "height": 18,
+  "weight": 590,
+  "exp_yield": 180,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wing-attack"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "scary-face"
+    },
+    {
+      "level": 1,
+      "move": "ancient-power"
+    },
+    {
+      "level": 1,
+      "move": "thunder-fang"
+    },
+    {
+      "level": 1,
+      "move": "ice-fang"
+    },
+    {
+      "level": 1,
+      "move": "fire-fang"
+    },
+    {
+      "level": 1,
+      "move": "iron-head"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 7,
+      "move": "roar"
+    },
+    {
+      "level": 8,
+      "move": "agility"
+    },
+    {
+      "level": 9,
+      "move": "roar"
+    },
+    {
+      "level": 10,
+      "move": "wing-attack"
+    },
+    {
+      "level": 14,
+      "move": "supersonic"
+    },
+    {
+      "level": 15,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "scary-face"
+    },
+    {
+      "level": 17,
+      "move": "agility"
+    },
+    {
+      "level": 20,
+      "move": "rock-slide"
+    },
+    {
+      "level": 21,
+      "move": "rock-throw"
+    },
+    {
+      "level": 22,
+      "move": "supersonic"
+    },
+    {
+      "level": 25,
+      "move": "roar"
+    },
+    {
+      "level": 25,
+      "move": "ancient-power"
+    },
+    {
+      "level": 28,
+      "move": "agility"
+    },
+    {
+      "level": 29,
+      "move": "ancient-power"
+    },
+    {
+      "level": 30,
+      "move": "crunch"
+    },
+    {
+      "level": 33,
+      "move": "supersonic"
+    },
+    {
+      "level": 33,
+      "move": "crunch"
+    },
+    {
+      "level": 35,
+      "move": "crunch"
+    },
+    {
+      "level": 35,
+      "move": "iron-head"
+    },
+    {
+      "level": 36,
+      "move": "scary-face"
+    },
+    {
+      "level": 38,
+      "move": "bite"
+    },
+    {
+      "level": 40,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "take-down"
+    },
+    {
+      "level": 42,
+      "move": "rock-slide"
+    },
+    {
+      "level": 43,
+      "move": "take-down"
+    },
+    {
+      "level": 45,
+      "move": "take-down"
+    },
+    {
+      "level": 45,
+      "move": "stone-edge"
+    },
+    {
+      "level": 49,
+      "move": "fly"
+    },
+    {
+      "level": 49,
+      "move": "iron-head"
+    },
+    {
+      "level": 49,
+      "move": "sky-drop"
+    },
+    {
+      "level": 50,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 50,
+      "move": "agility"
+    },
+    {
+      "level": 54,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 55,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 56,
+      "move": "take-down"
+    },
+    {
+      "level": 57,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 57,
+      "move": "iron-head"
+    },
+    {
+      "level": 60,
+      "move": "giga-impact"
+    },
+    {
+      "level": 63,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 65,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 65,
+      "move": "rock-slide"
+    },
+    {
+      "level": 73,
+      "move": "rock-slide"
+    },
+    {
+      "level": 73,
+      "move": "giga-impact"
+    },
+    {
+      "level": 81,
+      "move": "giga-impact"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "rock-head",
+    "pressure"
+  ],
+  "hidden_ability": "unnerve",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0142.png",
+    "back": "res://assets/sprites/pokemon/back/0142.png",
+    "icon": "res://assets/sprites/pokemon/icon/0142.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0142.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0142.png"
+  }
+}

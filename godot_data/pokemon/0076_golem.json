@@ -1,0 +1,395 @@
+{
+  "id": 76,
+  "name": "golem",
+  "name_fr": "Grolem",
+  "genus_fr": "Pokémon Titanesque",
+  "description_fr": "Aucun explosif ne pourrait entamer sa carapace de pierre. Il mue une fois par an.",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 120,
+    "defense": 130,
+    "sp_attack": 55,
+    "sp_defense": 65,
+    "speed": 45
+  },
+  "height": 14,
+  "weight": 3000,
+  "exp_yield": 223,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "mega-punch"
+    },
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "rock-throw"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "bide"
+    },
+    {
+      "level": 1,
+      "move": "rollout"
+    },
+    {
+      "level": 1,
+      "move": "magnitude"
+    },
+    {
+      "level": 1,
+      "move": "mud-sport"
+    },
+    {
+      "level": 1,
+      "move": "rock-polish"
+    },
+    {
+      "level": 1,
+      "move": "heavy-slam"
+    },
+    {
+      "level": 3,
+      "move": "sand-attack"
+    },
+    {
+      "level": 4,
+      "move": "sandstorm"
+    },
+    {
+      "level": 4,
+      "move": "mud-sport"
+    },
+    {
+      "level": 5,
+      "move": "tackle"
+    },
+    {
+      "level": 6,
+      "move": "defense-curl"
+    },
+    {
+      "level": 6,
+      "move": "bide"
+    },
+    {
+      "level": 6,
+      "move": "mud-sport"
+    },
+    {
+      "level": 6,
+      "move": "rock-polish"
+    },
+    {
+      "level": 8,
+      "move": "rock-polish"
+    },
+    {
+      "level": 9,
+      "move": "rock-throw"
+    },
+    {
+      "level": 9,
+      "move": "mud-slap"
+    },
+    {
+      "level": 10,
+      "move": "rollout"
+    },
+    {
+      "level": 10,
+      "move": "steamroller"
+    },
+    {
+      "level": 11,
+      "move": "rock-throw"
+    },
+    {
+      "level": 11,
+      "move": "defense-curl"
+    },
+    {
+      "level": 11,
+      "move": "steamroller"
+    },
+    {
+      "level": 12,
+      "move": "harden"
+    },
+    {
+      "level": 12,
+      "move": "magnitude"
+    },
+    {
+      "level": 12,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 15,
+      "move": "take-down"
+    },
+    {
+      "level": 15,
+      "move": "magnitude"
+    },
+    {
+      "level": 15,
+      "move": "iron-defense"
+    },
+    {
+      "level": 16,
+      "move": "rock-throw"
+    },
+    {
+      "level": 16,
+      "move": "magnitude"
+    },
+    {
+      "level": 18,
+      "move": "rock-throw"
+    },
+    {
+      "level": 18,
+      "move": "self-destruct"
+    },
+    {
+      "level": 18,
+      "move": "smack-down"
+    },
+    {
+      "level": 18,
+      "move": "steamroller"
+    },
+    {
+      "level": 19,
+      "move": "self-destruct"
+    },
+    {
+      "level": 21,
+      "move": "self-destruct"
+    },
+    {
+      "level": 21,
+      "move": "rock-slide"
+    },
+    {
+      "level": 22,
+      "move": "rollout"
+    },
+    {
+      "level": 22,
+      "move": "rock-blast"
+    },
+    {
+      "level": 22,
+      "move": "bulldoze"
+    },
+    {
+      "level": 23,
+      "move": "rock-slide"
+    },
+    {
+      "level": 24,
+      "move": "self-destruct"
+    },
+    {
+      "level": 26,
+      "move": "bulldoze"
+    },
+    {
+      "level": 27,
+      "move": "harden"
+    },
+    {
+      "level": 27,
+      "move": "rock-blast"
+    },
+    {
+      "level": 27,
+      "move": "smack-down"
+    },
+    {
+      "level": 29,
+      "move": "harden"
+    },
+    {
+      "level": 29,
+      "move": "rollout"
+    },
+    {
+      "level": 29,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 30,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 31,
+      "move": "earthquake"
+    },
+    {
+      "level": 31,
+      "move": "self-destruct"
+    },
+    {
+      "level": 33,
+      "move": "earthquake"
+    },
+    {
+      "level": 34,
+      "move": "rollout"
+    },
+    {
+      "level": 34,
+      "move": "rock-blast"
+    },
+    {
+      "level": 36,
+      "move": "earthquake"
+    },
+    {
+      "level": 36,
+      "move": "bulldoze"
+    },
+    {
+      "level": 37,
+      "move": "double-edge"
+    },
+    {
+      "level": 37,
+      "move": "rock-blast"
+    },
+    {
+      "level": 38,
+      "move": "explosion"
+    },
+    {
+      "level": 39,
+      "move": "double-edge"
+    },
+    {
+      "level": 40,
+      "move": "earthquake"
+    },
+    {
+      "level": 41,
+      "move": "earthquake"
+    },
+    {
+      "level": 42,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 43,
+      "move": "explosion"
+    },
+    {
+      "level": 44,
+      "move": "double-edge"
+    },
+    {
+      "level": 44,
+      "move": "explosion"
+    },
+    {
+      "level": 45,
+      "move": "earthquake"
+    },
+    {
+      "level": 47,
+      "move": "earthquake"
+    },
+    {
+      "level": 47,
+      "move": "self-destruct"
+    },
+    {
+      "level": 47,
+      "move": "explosion"
+    },
+    {
+      "level": 48,
+      "move": "explosion"
+    },
+    {
+      "level": 49,
+      "move": "stone-edge"
+    },
+    {
+      "level": 50,
+      "move": "double-edge"
+    },
+    {
+      "level": 53,
+      "move": "explosion"
+    },
+    {
+      "level": 54,
+      "move": "stone-edge"
+    },
+    {
+      "level": 57,
+      "move": "stone-edge"
+    },
+    {
+      "level": 58,
+      "move": "double-edge"
+    },
+    {
+      "level": 60,
+      "move": "heavy-slam"
+    },
+    {
+      "level": 62,
+      "move": "double-edge"
+    },
+    {
+      "level": 64,
+      "move": "stone-edge"
+    },
+    {
+      "level": 69,
+      "move": "heavy-slam"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "mineral"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "rock-head",
+    "sturdy"
+  ],
+  "hidden_ability": "sand-veil",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0076.png",
+    "back": "res://assets/sprites/pokemon/back/0076.png",
+    "icon": "res://assets/sprites/pokemon/icon/0076.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0076.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0076.png"
+  }
+}

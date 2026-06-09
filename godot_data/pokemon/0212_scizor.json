@@ -1,0 +1,299 @@
+{
+  "id": 212,
+  "name": "scizor",
+  "name_fr": "Cizayox",
+  "genus_fr": "Pokémon Pince",
+  "description_fr": "Les yeux sur ses pinces servent à intimider l’ennemi avant de passer à l’attaque.",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 130,
+    "defense": 100,
+    "sp_attack": 55,
+    "sp_defense": 80,
+    "speed": 65
+  },
+  "height": 18,
+  "weight": 1180,
+  "exp_yield": 175,
+  "exp_curve": "medium_fast",
+  "catch_rate": 25,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "bullet-punch"
+    },
+    {
+      "level": 1,
+      "move": "wing-attack"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "false-swipe"
+    },
+    {
+      "level": 1,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 1,
+      "move": "feint"
+    },
+    {
+      "level": 1,
+      "move": "air-slash"
+    },
+    {
+      "level": 1,
+      "move": "bullet-punch"
+    },
+    {
+      "level": 5,
+      "move": "focus-energy"
+    },
+    {
+      "level": 6,
+      "move": "focus-energy"
+    },
+    {
+      "level": 6,
+      "move": "silver-wind"
+    },
+    {
+      "level": 9,
+      "move": "pursuit"
+    },
+    {
+      "level": 11,
+      "move": "pursuit"
+    },
+    {
+      "level": 11,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 12,
+      "move": "pursuit"
+    },
+    {
+      "level": 12,
+      "move": "metal-claw"
+    },
+    {
+      "level": 13,
+      "move": "false-swipe"
+    },
+    {
+      "level": 14,
+      "move": "double-hit"
+    },
+    {
+      "level": 16,
+      "move": "double-team"
+    },
+    {
+      "level": 16,
+      "move": "false-swipe"
+    },
+    {
+      "level": 17,
+      "move": "agility"
+    },
+    {
+      "level": 18,
+      "move": "false-swipe"
+    },
+    {
+      "level": 18,
+      "move": "air-slash"
+    },
+    {
+      "level": 20,
+      "move": "double-hit"
+    },
+    {
+      "level": 21,
+      "move": "agility"
+    },
+    {
+      "level": 21,
+      "move": "metal-claw"
+    },
+    {
+      "level": 24,
+      "move": "agility"
+    },
+    {
+      "level": 24,
+      "move": "slash"
+    },
+    {
+      "level": 25,
+      "move": "swords-dance"
+    },
+    {
+      "level": 25,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 26,
+      "move": "metal-claw"
+    },
+    {
+      "level": 28,
+      "move": "focus-energy"
+    },
+    {
+      "level": 29,
+      "move": "slash"
+    },
+    {
+      "level": 29,
+      "move": "bullet-punch"
+    },
+    {
+      "level": 30,
+      "move": "metal-claw"
+    },
+    {
+      "level": 31,
+      "move": "slash"
+    },
+    {
+      "level": 32,
+      "move": "iron-defense"
+    },
+    {
+      "level": 33,
+      "move": "razor-wind"
+    },
+    {
+      "level": 34,
+      "move": "x-scissor"
+    },
+    {
+      "level": 34,
+      "move": "iron-head"
+    },
+    {
+      "level": 36,
+      "move": "swords-dance"
+    },
+    {
+      "level": 36,
+      "move": "slash"
+    },
+    {
+      "level": 36,
+      "move": "iron-head"
+    },
+    {
+      "level": 37,
+      "move": "iron-defense"
+    },
+    {
+      "level": 40,
+      "move": "x-scissor"
+    },
+    {
+      "level": 41,
+      "move": "double-team"
+    },
+    {
+      "level": 41,
+      "move": "iron-defense"
+    },
+    {
+      "level": 41,
+      "move": "x-scissor"
+    },
+    {
+      "level": 42,
+      "move": "swords-dance"
+    },
+    {
+      "level": 43,
+      "move": "close-combat"
+    },
+    {
+      "level": 44,
+      "move": "swords-dance"
+    },
+    {
+      "level": 44,
+      "move": "laser-focus"
+    },
+    {
+      "level": 45,
+      "move": "night-slash"
+    },
+    {
+      "level": 46,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 48,
+      "move": "swords-dance"
+    },
+    {
+      "level": 48,
+      "move": "double-team"
+    },
+    {
+      "level": 49,
+      "move": "double-hit"
+    },
+    {
+      "level": 50,
+      "move": "iron-head"
+    },
+    {
+      "level": 53,
+      "move": "iron-head"
+    },
+    {
+      "level": 57,
+      "move": "swords-dance"
+    },
+    {
+      "level": 61,
+      "move": "feint"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swarm",
+    "technician"
+  ],
+  "hidden_ability": "light-metal",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0212.png",
+    "back": "res://assets/sprites/pokemon/back/0212.png",
+    "icon": "res://assets/sprites/pokemon/icon/0212.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0212.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0212.png"
+  }
+}

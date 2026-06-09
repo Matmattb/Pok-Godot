@@ -1,0 +1,197 @@
+{
+  "id": 151,
+  "name": "mew",
+  "name_fr": "Mew",
+  "genus_fr": "Pokémon Nouveau",
+  "description_fr": "Nombre de scientifiques voient en lui l’ancêtre des Pokémon car il maîtrise toutes leurs capacités.",
+  "types": [
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 100,
+    "attack": 100,
+    "defense": 100,
+    "sp_attack": 100,
+    "sp_defense": 100,
+    "speed": 100
+  },
+  "height": 4,
+  "weight": 40,
+  "exp_yield": 270,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 100,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "mimic"
+    },
+    {
+      "level": 1,
+      "move": "transform"
+    },
+    {
+      "level": 1,
+      "move": "reflect-type"
+    },
+    {
+      "level": 10,
+      "move": "mega-punch"
+    },
+    {
+      "level": 10,
+      "move": "amnesia"
+    },
+    {
+      "level": 10,
+      "move": "transform"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 20,
+      "move": "mega-punch"
+    },
+    {
+      "level": 20,
+      "move": "metronome"
+    },
+    {
+      "level": 20,
+      "move": "baton-pass"
+    },
+    {
+      "level": 22,
+      "move": "amnesia"
+    },
+    {
+      "level": 30,
+      "move": "psychic"
+    },
+    {
+      "level": 30,
+      "move": "metronome"
+    },
+    {
+      "level": 30,
+      "move": "ancient-power"
+    },
+    {
+      "level": 33,
+      "move": "psywave"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 40,
+      "move": "barrier"
+    },
+    {
+      "level": 40,
+      "move": "life-dew"
+    },
+    {
+      "level": 44,
+      "move": "barrier"
+    },
+    {
+      "level": 50,
+      "move": "ancient-power"
+    },
+    {
+      "level": 50,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 55,
+      "move": "mega-punch"
+    },
+    {
+      "level": 60,
+      "move": "metronome"
+    },
+    {
+      "level": 60,
+      "move": "amnesia"
+    },
+    {
+      "level": 66,
+      "move": "metronome"
+    },
+    {
+      "level": 70,
+      "move": "imprison"
+    },
+    {
+      "level": 70,
+      "move": "me-first"
+    },
+    {
+      "level": 77,
+      "move": "psychic"
+    },
+    {
+      "level": 80,
+      "move": "transform"
+    },
+    {
+      "level": 80,
+      "move": "baton-pass"
+    },
+    {
+      "level": 88,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 90,
+      "move": "aura-sphere"
+    },
+    {
+      "level": 90,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 99,
+      "move": "transform"
+    },
+    {
+      "level": 100,
+      "move": "psychic"
+    },
+    {
+      "level": 100,
+      "move": "aura-sphere"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "synchronize"
+  ],
+  "hidden_ability": null,
+  "is_legendary": false,
+  "is_mythical": true,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0151.png",
+    "back": "res://assets/sprites/pokemon/back/0151.png",
+    "icon": "res://assets/sprites/pokemon/icon/0151.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0151.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0151.png"
+  }
+}

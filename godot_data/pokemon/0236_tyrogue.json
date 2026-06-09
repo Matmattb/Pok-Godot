@@ -1,0 +1,82 @@
+{
+  "id": 236,
+  "name": "tyrogue",
+  "name_fr": "Debugant",
+  "genus_fr": "Pokémon Bagarreur",
+  "description_fr": "Il est réputé pour sa combativité. Il se blesse toujours en défiant des ennemis plus grands.",
+  "types": [
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 35,
+    "attack": 35,
+    "defense": 35,
+    "sp_attack": 35,
+    "sp_defense": 35,
+    "speed": 35
+  },
+  "height": 7,
+  "weight": 210,
+  "exp_yield": 42,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "foresight"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 106,
+      "method": "level",
+      "condition": 20
+    },
+    {
+      "into": 107,
+      "method": "level",
+      "condition": 20
+    },
+    {
+      "into": 237,
+      "method": "level",
+      "condition": 20
+    }
+  ],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 1.0,
+  "abilities": [
+    "guts",
+    "steadfast"
+  ],
+  "hidden_ability": "vital-spirit",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0236.png",
+    "back": "res://assets/sprites/pokemon/back/0236.png",
+    "icon": "res://assets/sprites/pokemon/icon/0236.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0236.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0236.png"
+  }
+}

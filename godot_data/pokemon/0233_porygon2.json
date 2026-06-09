@@ -1,0 +1,224 @@
+{
+  "id": 233,
+  "name": "porygon2",
+  "name_fr": "Porygon2",
+  "genus_fr": "Pokémon Virtuel",
+  "description_fr": "Il a subi une mise à jour censée lui permettre d’explorer d’autres planètes... C’est un échec.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 85,
+    "attack": 80,
+    "defense": 90,
+    "sp_attack": 105,
+    "sp_defense": 95,
+    "speed": 60
+  },
+  "height": 6,
+  "weight": 325,
+  "exp_yield": 180,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "conversion"
+    },
+    {
+      "level": 1,
+      "move": "conversion-2"
+    },
+    {
+      "level": 1,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 1,
+      "move": "magic-coat"
+    },
+    {
+      "level": 1,
+      "move": "recycle"
+    },
+    {
+      "level": 1,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 7,
+      "move": "psybeam"
+    },
+    {
+      "level": 9,
+      "move": "agility"
+    },
+    {
+      "level": 12,
+      "move": "psybeam"
+    },
+    {
+      "level": 12,
+      "move": "agility"
+    },
+    {
+      "level": 15,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 18,
+      "move": "recover"
+    },
+    {
+      "level": 20,
+      "move": "psybeam"
+    },
+    {
+      "level": 20,
+      "move": "recover"
+    },
+    {
+      "level": 23,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 24,
+      "move": "defense-curl"
+    },
+    {
+      "level": 25,
+      "move": "conversion-2"
+    },
+    {
+      "level": 29,
+      "move": "signal-beam"
+    },
+    {
+      "level": 30,
+      "move": "agility"
+    },
+    {
+      "level": 32,
+      "move": "lock-on"
+    },
+    {
+      "level": 34,
+      "move": "recycle"
+    },
+    {
+      "level": 35,
+      "move": "recover"
+    },
+    {
+      "level": 36,
+      "move": "tri-attack"
+    },
+    {
+      "level": 40,
+      "move": "discharge"
+    },
+    {
+      "level": 44,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 44,
+      "move": "recycle"
+    },
+    {
+      "level": 45,
+      "move": "tri-attack"
+    },
+    {
+      "level": 45,
+      "move": "lock-on"
+    },
+    {
+      "level": 48,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 50,
+      "move": "tri-attack"
+    },
+    {
+      "level": 50,
+      "move": "lock-on"
+    },
+    {
+      "level": 50,
+      "move": "magic-coat"
+    },
+    {
+      "level": 51,
+      "move": "tri-attack"
+    },
+    {
+      "level": 55,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 55,
+      "move": "lock-on"
+    },
+    {
+      "level": 56,
+      "move": "magic-coat"
+    },
+    {
+      "level": 60,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 60,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 62,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 65,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 67,
+      "move": "hyper-beam"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 474,
+      "method": "held_item",
+      "condition": "dubious-disc"
+    }
+  ],
+  "egg_groups": [
+    "mineral"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "trace",
+    "download"
+  ],
+  "hidden_ability": "analytic",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0233.png",
+    "back": "res://assets/sprites/pokemon/back/0233.png",
+    "icon": "res://assets/sprites/pokemon/icon/0233.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0233.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0233.png"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "id": 66,
+  "name": "machop",
+  "name_fr": "Machoc",
+  "genus_fr": "Pokémon Colosse",
+  "description_fr": "Malgré sa petite taille, sa force lui permet de soulever plusieurs Racaillou à la fois.",
+  "types": [
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 80,
+    "defense": 50,
+    "sp_attack": 35,
+    "sp_defense": 35,
+    "speed": 35
+  },
+  "height": 8,
+  "weight": 195,
+  "exp_yield": 61,
+  "exp_curve": "medium_slow",
+  "catch_rate": 180,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "karate-chop"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "low-kick"
+    },
+    {
+      "level": 3,
+      "move": "focus-energy"
+    },
+    {
+      "level": 4,
+      "move": "focus-energy"
+    },
+    {
+      "level": 6,
+      "move": "rock-smash"
+    },
+    {
+      "level": 7,
+      "move": "karate-chop"
+    },
+    {
+      "level": 7,
+      "move": "focus-energy"
+    },
+    {
+      "level": 8,
+      "move": "bide"
+    },
+    {
+      "level": 8,
+      "move": "revenge"
+    },
+    {
+      "level": 9,
+      "move": "foresight"
+    },
+    {
+      "level": 10,
+      "move": "karate-chop"
+    },
+    {
+      "level": 11,
+      "move": "bullet-punch"
+    },
+    {
+      "level": 12,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 12,
+      "move": "low-sweep"
+    },
+    {
+      "level": 13,
+      "move": "karate-chop"
+    },
+    {
+      "level": 13,
+      "move": "foresight"
+    },
+    {
+      "level": 13,
+      "move": "low-sweep"
+    },
+    {
+      "level": 15,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 16,
+      "move": "karate-chop"
+    },
+    {
+      "level": 16,
+      "move": "knock-off"
+    },
+    {
+      "level": 18,
+      "move": "double-hit"
+    },
+    {
+      "level": 19,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 19,
+      "move": "foresight"
+    },
+    {
+      "level": 19,
+      "move": "revenge"
+    },
+    {
+      "level": 20,
+      "move": "low-kick"
+    },
+    {
+      "level": 20,
+      "move": "scary-face"
+    },
+    {
+      "level": 21,
+      "move": "brick-break"
+    },
+    {
+      "level": 21,
+      "move": "knock-off"
+    },
+    {
+      "level": 22,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 22,
+      "move": "mach-punch"
+    },
+    {
+      "level": 22,
+      "move": "foresight"
+    },
+    {
+      "level": 22,
+      "move": "revenge"
+    },
+    {
+      "level": 24,
+      "move": "vital-throw"
+    },
+    {
+      "level": 25,
+      "move": "leer"
+    },
+    {
+      "level": 25,
+      "move": "foresight"
+    },
+    {
+      "level": 25,
+      "move": "vital-throw"
+    },
+    {
+      "level": 25,
+      "move": "revenge"
+    },
+    {
+      "level": 25,
+      "move": "bulk-up"
+    },
+    {
+      "level": 26,
+      "move": "submission"
+    },
+    {
+      "level": 27,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 29,
+      "move": "strength"
+    },
+    {
+      "level": 31,
+      "move": "submission"
+    },
+    {
+      "level": 31,
+      "move": "vital-throw"
+    },
+    {
+      "level": 31,
+      "move": "bulk-up"
+    },
+    {
+      "level": 31,
+      "move": "dual-chop"
+    },
+    {
+      "level": 32,
+      "move": "focus-energy"
+    },
+    {
+      "level": 32,
+      "move": "dual-chop"
+    },
+    {
+      "level": 33,
+      "move": "submission"
+    },
+    {
+      "level": 34,
+      "move": "double-edge"
+    },
+    {
+      "level": 34,
+      "move": "submission"
+    },
+    {
+      "level": 34,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 36,
+      "move": "superpower"
+    },
+    {
+      "level": 36,
+      "move": "bulk-up"
+    },
+    {
+      "level": 37,
+      "move": "submission"
+    },
+    {
+      "level": 37,
+      "move": "cross-chop"
+    },
+    {
+      "level": 37,
+      "move": "bulk-up"
+    },
+    {
+      "level": 37,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 39,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 39,
+      "move": "cross-chop"
+    },
+    {
+      "level": 40,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 40,
+      "move": "cross-chop"
+    },
+    {
+      "level": 43,
+      "move": "scary-face"
+    },
+    {
+      "level": 43,
+      "move": "cross-chop"
+    },
+    {
+      "level": 43,
+      "move": "close-combat"
+    },
+    {
+      "level": 44,
+      "move": "dynamic-punch"
+    },
+    {
+      "level": 45,
+      "move": "dynamic-punch"
+    },
+    {
+      "level": 46,
+      "move": "submission"
+    },
+    {
+      "level": 46,
+      "move": "scary-face"
+    },
+    {
+      "level": 46,
+      "move": "dynamic-punch"
+    },
+    {
+      "level": 48,
+      "move": "cross-chop"
+    },
+    {
+      "level": 49,
+      "move": "submission"
+    },
+    {
+      "level": 49,
+      "move": "dynamic-punch"
+    },
+    {
+      "level": 52,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 67,
+      "method": "level",
+      "condition": 28
+    }
+  ],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "guts",
+    "no-guard"
+  ],
+  "hidden_ability": "steadfast",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0066.png",
+    "back": "res://assets/sprites/pokemon/back/0066.png",
+    "icon": "res://assets/sprites/pokemon/icon/0066.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0066.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0066.png"
+  }
+}

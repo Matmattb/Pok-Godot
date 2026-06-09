@@ -1,0 +1,220 @@
+{
+  "id": 180,
+  "name": "flaaffy",
+  "name_fr": "Lainergie",
+  "genus_fr": "Pokémon Laine",
+  "description_fr": "Sa queue s’allume lorsque sa laine se charge d’électricité. Il projette des poils électrifiés.",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 55,
+    "defense": 55,
+    "sp_attack": 80,
+    "sp_defense": 60,
+    "speed": 45
+  },
+  "height": 8,
+  "weight": 133,
+  "exp_yield": 128,
+  "exp_curve": "medium_slow",
+  "catch_rate": 120,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 4,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 8,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 9,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 9,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 11,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 14,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 16,
+      "move": "charge"
+    },
+    {
+      "level": 18,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 20,
+      "move": "take-down"
+    },
+    {
+      "level": 20,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 25,
+      "move": "charge"
+    },
+    {
+      "level": 25,
+      "move": "electro-ball"
+    },
+    {
+      "level": 27,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 29,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 31,
+      "move": "discharge"
+    },
+    {
+      "level": 31,
+      "move": "electro-ball"
+    },
+    {
+      "level": 34,
+      "move": "power-gem"
+    },
+    {
+      "level": 36,
+      "move": "light-screen"
+    },
+    {
+      "level": 36,
+      "move": "signal-beam"
+    },
+    {
+      "level": 36,
+      "move": "cotton-guard"
+    },
+    {
+      "level": 38,
+      "move": "discharge"
+    },
+    {
+      "level": 42,
+      "move": "light-screen"
+    },
+    {
+      "level": 42,
+      "move": "discharge"
+    },
+    {
+      "level": 43,
+      "move": "cotton-guard"
+    },
+    {
+      "level": 45,
+      "move": "thunder"
+    },
+    {
+      "level": 47,
+      "move": "signal-beam"
+    },
+    {
+      "level": 47,
+      "move": "power-gem"
+    },
+    {
+      "level": 47,
+      "move": "charge-beam"
+    },
+    {
+      "level": 47,
+      "move": "dazzling-gleam"
+    },
+    {
+      "level": 52,
+      "move": "light-screen"
+    },
+    {
+      "level": 53,
+      "move": "thunder"
+    },
+    {
+      "level": 53,
+      "move": "light-screen"
+    },
+    {
+      "level": 56,
+      "move": "thunder"
+    },
+    {
+      "level": 59,
+      "move": "power-gem"
+    },
+    {
+      "level": 65,
+      "move": "thunder"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 181,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "static"
+  ],
+  "hidden_ability": "plus",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0180.png",
+    "back": "res://assets/sprites/pokemon/back/0180.png",
+    "icon": "res://assets/sprites/pokemon/icon/0180.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0180.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0180.png"
+  }
+}

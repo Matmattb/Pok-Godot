@@ -1,0 +1,354 @@
+{
+  "id": 185,
+  "name": "sudowoodo",
+  "name_fr": "Simularbre",
+  "genus_fr": "Pokémon Imitation",
+  "description_fr": "Il prend l’apparence d’un arbre pour éviter les attaques, mais il déteste l’eau et fuit la pluie.",
+  "types": [
+    "rock"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 100,
+    "defense": 115,
+    "sp_attack": 30,
+    "sp_defense": 65,
+    "speed": 30
+  },
+  "height": 12,
+  "weight": 380,
+  "exp_yield": 144,
+  "exp_curve": "medium_fast",
+  "catch_rate": 65,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "slam"
+    },
+    {
+      "level": 1,
+      "move": "slam"
+    },
+    {
+      "level": 1,
+      "move": "low-kick"
+    },
+    {
+      "level": 1,
+      "move": "rock-throw"
+    },
+    {
+      "level": 1,
+      "move": "mimic"
+    },
+    {
+      "level": 1,
+      "move": "flail"
+    },
+    {
+      "level": 1,
+      "move": "rollout"
+    },
+    {
+      "level": 1,
+      "move": "fake-tears"
+    },
+    {
+      "level": 1,
+      "move": "hammer-arm"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "stone-edge"
+    },
+    {
+      "level": 1,
+      "move": "wood-hammer"
+    },
+    {
+      "level": 5,
+      "move": "tackle"
+    },
+    {
+      "level": 5,
+      "move": "flail"
+    },
+    {
+      "level": 6,
+      "move": "flail"
+    },
+    {
+      "level": 8,
+      "move": "low-kick"
+    },
+    {
+      "level": 9,
+      "move": "low-kick"
+    },
+    {
+      "level": 9,
+      "move": "flail"
+    },
+    {
+      "level": 9,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 10,
+      "move": "flail"
+    },
+    {
+      "level": 12,
+      "move": "rock-throw"
+    },
+    {
+      "level": 12,
+      "move": "block"
+    },
+    {
+      "level": 14,
+      "move": "rock-throw"
+    },
+    {
+      "level": 15,
+      "move": "slam"
+    },
+    {
+      "level": 15,
+      "move": "mimic"
+    },
+    {
+      "level": 15,
+      "move": "rock-slide"
+    },
+    {
+      "level": 16,
+      "move": "mimic"
+    },
+    {
+      "level": 17,
+      "move": "low-kick"
+    },
+    {
+      "level": 17,
+      "move": "mimic"
+    },
+    {
+      "level": 19,
+      "move": "low-kick"
+    },
+    {
+      "level": 19,
+      "move": "feint-attack"
+    },
+    {
+      "level": 20,
+      "move": "rock-tomb"
+    },
+    {
+      "level": 21,
+      "move": "iron-defense"
+    },
+    {
+      "level": 22,
+      "move": "rock-tomb"
+    },
+    {
+      "level": 22,
+      "move": "block"
+    },
+    {
+      "level": 22,
+      "move": "tearful-look"
+    },
+    {
+      "level": 24,
+      "move": "tearful-look"
+    },
+    {
+      "level": 25,
+      "move": "rock-slide"
+    },
+    {
+      "level": 25,
+      "move": "feint-attack"
+    },
+    {
+      "level": 26,
+      "move": "rock-tomb"
+    },
+    {
+      "level": 26,
+      "move": "block"
+    },
+    {
+      "level": 28,
+      "move": "rock-slide"
+    },
+    {
+      "level": 28,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 29,
+      "move": "mimic"
+    },
+    {
+      "level": 29,
+      "move": "rock-slide"
+    },
+    {
+      "level": 29,
+      "move": "block"
+    },
+    {
+      "level": 30,
+      "move": "rock-tomb"
+    },
+    {
+      "level": 32,
+      "move": "rock-slide"
+    },
+    {
+      "level": 33,
+      "move": "counter"
+    },
+    {
+      "level": 33,
+      "move": "rock-slide"
+    },
+    {
+      "level": 33,
+      "move": "block"
+    },
+    {
+      "level": 36,
+      "move": "low-kick"
+    },
+    {
+      "level": 36,
+      "move": "counter"
+    },
+    {
+      "level": 36,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 37,
+      "move": "double-edge"
+    },
+    {
+      "level": 37,
+      "move": "feint-attack"
+    },
+    {
+      "level": 38,
+      "move": "slam"
+    },
+    {
+      "level": 40,
+      "move": "double-edge"
+    },
+    {
+      "level": 40,
+      "move": "counter"
+    },
+    {
+      "level": 40,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 41,
+      "move": "feint-attack"
+    },
+    {
+      "level": 41,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "stone-edge"
+    },
+    {
+      "level": 44,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "slam"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 47,
+      "move": "hammer-arm"
+    },
+    {
+      "level": 47,
+      "move": "stone-edge"
+    },
+    {
+      "level": 47,
+      "move": "head-smash"
+    },
+    {
+      "level": 48,
+      "move": "head-smash"
+    },
+    {
+      "level": 49,
+      "move": "slam"
+    },
+    {
+      "level": 49,
+      "move": "hammer-arm"
+    },
+    {
+      "level": 50,
+      "move": "hammer-arm"
+    },
+    {
+      "level": 54,
+      "move": "head-smash"
+    },
+    {
+      "level": 57,
+      "move": "double-edge"
+    },
+    {
+      "level": 57,
+      "move": "wood-hammer"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "mineral"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "sturdy",
+    "rock-head"
+  ],
+  "hidden_ability": "rattled",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0185.png",
+    "back": "res://assets/sprites/pokemon/back/0185.png",
+    "icon": "res://assets/sprites/pokemon/icon/0185.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0185.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0185.png"
+  }
+}

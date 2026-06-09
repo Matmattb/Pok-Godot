@@ -1,0 +1,232 @@
+{
+  "id": 60,
+  "name": "poliwag",
+  "name_fr": "Ptitard",
+  "genus_fr": "Pokémon Têtard",
+  "description_fr": "Sa peau est si mince qu’on voit ses organes internes. Il tient à peine sur ses nouveaux pieds.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 50,
+    "defense": 40,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 90
+  },
+  "height": 6,
+  "weight": 124,
+  "exp_yield": 60,
+  "exp_curve": "medium_slow",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "water-sport"
+    },
+    {
+      "level": 4,
+      "move": "pound"
+    },
+    {
+      "level": 5,
+      "move": "water-gun"
+    },
+    {
+      "level": 5,
+      "move": "bubble"
+    },
+    {
+      "level": 6,
+      "move": "pound"
+    },
+    {
+      "level": 7,
+      "move": "hypnosis"
+    },
+    {
+      "level": 8,
+      "move": "hypnosis"
+    },
+    {
+      "level": 11,
+      "move": "water-gun"
+    },
+    {
+      "level": 11,
+      "move": "bubble"
+    },
+    {
+      "level": 12,
+      "move": "water-gun"
+    },
+    {
+      "level": 12,
+      "move": "mud-shot"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "double-slap"
+    },
+    {
+      "level": 16,
+      "move": "double-slap"
+    },
+    {
+      "level": 16,
+      "move": "hypnosis"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 18,
+      "move": "rain-dance"
+    },
+    {
+      "level": 19,
+      "move": "double-slap"
+    },
+    {
+      "level": 19,
+      "move": "water-gun"
+    },
+    {
+      "level": 21,
+      "move": "body-slam"
+    },
+    {
+      "level": 21,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 24,
+      "move": "rain-dance"
+    },
+    {
+      "level": 25,
+      "move": "double-slap"
+    },
+    {
+      "level": 25,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 25,
+      "move": "rain-dance"
+    },
+    {
+      "level": 26,
+      "move": "low-kick"
+    },
+    {
+      "level": 28,
+      "move": "mud-shot"
+    },
+    {
+      "level": 30,
+      "move": "body-slam"
+    },
+    {
+      "level": 31,
+      "move": "body-slam"
+    },
+    {
+      "level": 31,
+      "move": "belly-drum"
+    },
+    {
+      "level": 35,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 36,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 36,
+      "move": "earth-power"
+    },
+    {
+      "level": 37,
+      "move": "belly-drum"
+    },
+    {
+      "level": 38,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 38,
+      "move": "amnesia"
+    },
+    {
+      "level": 41,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 42,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 43,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "belly-drum"
+    },
+    {
+      "level": 54,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 61,
+      "method": "level",
+      "condition": 25
+    }
+  ],
+  "egg_groups": [
+    "water1"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "water-absorb",
+    "damp"
+  ],
+  "hidden_ability": "swift-swim",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0060.png",
+    "back": "res://assets/sprites/pokemon/back/0060.png",
+    "icon": "res://assets/sprites/pokemon/icon/0060.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0060.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0060.png"
+  }
+}

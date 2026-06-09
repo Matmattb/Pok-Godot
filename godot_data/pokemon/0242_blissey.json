@@ -1,0 +1,322 @@
+{
+  "id": 242,
+  "name": "blissey",
+  "name_fr": "Leuphorie",
+  "genus_fr": "Pokémon Bonheur",
+  "description_fr": "Les œufs que pond Leuphorie sont un concentré de bonheur dont une bouchée suffit à apporter la joie.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 255,
+    "attack": 10,
+    "defense": 10,
+    "sp_attack": 75,
+    "sp_defense": 135,
+    "speed": 55
+  },
+  "height": 15,
+  "weight": 468,
+  "exp_yield": 608,
+  "exp_curve": "fast",
+  "catch_rate": 30,
+  "base_happiness": 140,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "minimize"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 6,
+      "move": "fairy-wind"
+    },
+    {
+      "level": 7,
+      "move": "tail-whip"
+    },
+    {
+      "level": 7,
+      "move": "refresh"
+    },
+    {
+      "level": 8,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 9,
+      "move": "refresh"
+    },
+    {
+      "level": 10,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 11,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 12,
+      "move": "double-slap"
+    },
+    {
+      "level": 12,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 12,
+      "move": "life-dew"
+    },
+    {
+      "level": 13,
+      "move": "double-slap"
+    },
+    {
+      "level": 16,
+      "move": "double-slap"
+    },
+    {
+      "level": 16,
+      "move": "sing"
+    },
+    {
+      "level": 16,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 18,
+      "move": "minimize"
+    },
+    {
+      "level": 18,
+      "move": "draining-kiss"
+    },
+    {
+      "level": 20,
+      "move": "minimize"
+    },
+    {
+      "level": 20,
+      "move": "fling"
+    },
+    {
+      "level": 20,
+      "move": "bestow"
+    },
+    {
+      "level": 23,
+      "move": "sing"
+    },
+    {
+      "level": 23,
+      "move": "minimize"
+    },
+    {
+      "level": 24,
+      "move": "take-down"
+    },
+    {
+      "level": 25,
+      "move": "calm-mind"
+    },
+    {
+      "level": 27,
+      "move": "take-down"
+    },
+    {
+      "level": 27,
+      "move": "fling"
+    },
+    {
+      "level": 28,
+      "move": "egg-bomb"
+    },
+    {
+      "level": 28,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 31,
+      "move": "sing"
+    },
+    {
+      "level": 31,
+      "move": "defense-curl"
+    },
+    {
+      "level": 32,
+      "move": "helping-hand"
+    },
+    {
+      "level": 33,
+      "move": "defense-curl"
+    },
+    {
+      "level": 34,
+      "move": "light-screen"
+    },
+    {
+      "level": 34,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 34,
+      "move": "fling"
+    },
+    {
+      "level": 36,
+      "move": "light-screen"
+    },
+    {
+      "level": 38,
+      "move": "egg-bomb"
+    },
+    {
+      "level": 38,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 39,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 40,
+      "move": "double-edge"
+    },
+    {
+      "level": 40,
+      "move": "light-screen"
+    },
+    {
+      "level": 42,
+      "move": "egg-bomb"
+    },
+    {
+      "level": 42,
+      "move": "healing-wish"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 44,
+      "move": "egg-bomb"
+    },
+    {
+      "level": 44,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "light-screen"
+    },
+    {
+      "level": 47,
+      "move": "double-edge"
+    },
+    {
+      "level": 48,
+      "move": "last-resort"
+    },
+    {
+      "level": 50,
+      "move": "light-screen"
+    },
+    {
+      "level": 50,
+      "move": "healing-wish"
+    },
+    {
+      "level": 52,
+      "move": "healing-wish"
+    },
+    {
+      "level": 54,
+      "move": "double-edge"
+    },
+    {
+      "level": 57,
+      "move": "healing-wish"
+    },
+    {
+      "level": 65,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "fairy"
+  ],
+  "gender_ratio": 0.0,
+  "abilities": [
+    "natural-cure",
+    "serene-grace"
+  ],
+  "hidden_ability": "healer",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0242.png",
+    "back": "res://assets/sprites/pokemon/back/0242.png",
+    "icon": "res://assets/sprites/pokemon/icon/0242.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0242.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0242.png"
+  }
+}

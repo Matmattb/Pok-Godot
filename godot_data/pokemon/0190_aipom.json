@@ -1,0 +1,188 @@
+{
+  "id": 190,
+  "name": "aipom",
+  "name_fr": "Capumain",
+  "genus_fr": "Pokémon Longqueue",
+  "description_fr": "Sa queue est aussi agile que ses mains. Il vit en haut des grands arbres.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 70,
+    "defense": 55,
+    "sp_attack": 40,
+    "sp_defense": 55,
+    "speed": 85
+  },
+  "height": 8,
+  "weight": 115,
+  "exp_yield": 72,
+  "exp_curve": "fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 4,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 8,
+      "move": "astonish"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 11,
+      "move": "baton-pass"
+    },
+    {
+      "level": 12,
+      "move": "baton-pass"
+    },
+    {
+      "level": 13,
+      "move": "astonish"
+    },
+    {
+      "level": 15,
+      "move": "tickle"
+    },
+    {
+      "level": 18,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 18,
+      "move": "baton-pass"
+    },
+    {
+      "level": 18,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 19,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 22,
+      "move": "swift"
+    },
+    {
+      "level": 25,
+      "move": "screech"
+    },
+    {
+      "level": 25,
+      "move": "tickle"
+    },
+    {
+      "level": 25,
+      "move": "double-hit"
+    },
+    {
+      "level": 27,
+      "move": "swift"
+    },
+    {
+      "level": 29,
+      "move": "agility"
+    },
+    {
+      "level": 31,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 32,
+      "move": "double-hit"
+    },
+    {
+      "level": 34,
+      "move": "iron-tail"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "fling"
+    },
+    {
+      "level": 38,
+      "move": "swift"
+    },
+    {
+      "level": 39,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "last-resort"
+    },
+    {
+      "level": 46,
+      "move": "agility"
+    },
+    {
+      "level": 50,
+      "move": "agility"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 424,
+      "method": "move",
+      "condition": "double-hit"
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "run-away",
+    "pickup"
+  ],
+  "hidden_ability": "skill-link",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0190.png",
+    "back": "res://assets/sprites/pokemon/back/0190.png",
+    "icon": "res://assets/sprites/pokemon/icon/0190.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0190.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0190.png"
+  }
+}

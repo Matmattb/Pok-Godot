@@ -1,0 +1,324 @@
+{
+  "id": 96,
+  "name": "drowzee",
+  "name_fr": "Soporifik",
+  "genus_fr": "Pokémon Hypnose",
+  "description_fr": "Son grand nez lui permet de lire les rêves d’autrui. Il adore les songes amusants.",
+  "types": [
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 48,
+    "defense": 45,
+    "sp_attack": 43,
+    "sp_defense": 90,
+    "speed": 42
+  },
+  "height": 10,
+  "weight": 324,
+  "exp_yield": 66,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 4,
+      "move": "disable"
+    },
+    {
+      "level": 5,
+      "move": "disable"
+    },
+    {
+      "level": 7,
+      "move": "disable"
+    },
+    {
+      "level": 9,
+      "move": "confusion"
+    },
+    {
+      "level": 10,
+      "move": "disable"
+    },
+    {
+      "level": 11,
+      "move": "confusion"
+    },
+    {
+      "level": 12,
+      "move": "disable"
+    },
+    {
+      "level": 13,
+      "move": "headbutt"
+    },
+    {
+      "level": 13,
+      "move": "poison-gas"
+    },
+    {
+      "level": 15,
+      "move": "headbutt"
+    },
+    {
+      "level": 17,
+      "move": "headbutt"
+    },
+    {
+      "level": 17,
+      "move": "confusion"
+    },
+    {
+      "level": 17,
+      "move": "poison-gas"
+    },
+    {
+      "level": 18,
+      "move": "confusion"
+    },
+    {
+      "level": 18,
+      "move": "meditate"
+    },
+    {
+      "level": 18,
+      "move": "poison-gas"
+    },
+    {
+      "level": 21,
+      "move": "psybeam"
+    },
+    {
+      "level": 21,
+      "move": "hypnosis"
+    },
+    {
+      "level": 21,
+      "move": "meditate"
+    },
+    {
+      "level": 21,
+      "move": "poison-gas"
+    },
+    {
+      "level": 22,
+      "move": "psybeam"
+    },
+    {
+      "level": 24,
+      "move": "headbutt"
+    },
+    {
+      "level": 25,
+      "move": "headbutt"
+    },
+    {
+      "level": 25,
+      "move": "psybeam"
+    },
+    {
+      "level": 25,
+      "move": "psych-up"
+    },
+    {
+      "level": 26,
+      "move": "psybeam"
+    },
+    {
+      "level": 27,
+      "move": "headbutt"
+    },
+    {
+      "level": 27,
+      "move": "meditate"
+    },
+    {
+      "level": 29,
+      "move": "headbutt"
+    },
+    {
+      "level": 29,
+      "move": "poison-gas"
+    },
+    {
+      "level": 29,
+      "move": "mind-reader"
+    },
+    {
+      "level": 29,
+      "move": "psych-up"
+    },
+    {
+      "level": 29,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 29,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 31,
+      "move": "psychic"
+    },
+    {
+      "level": 31,
+      "move": "poison-gas"
+    },
+    {
+      "level": 32,
+      "move": "headbutt"
+    },
+    {
+      "level": 32,
+      "move": "psychic"
+    },
+    {
+      "level": 33,
+      "move": "swagger"
+    },
+    {
+      "level": 33,
+      "move": "psych-up"
+    },
+    {
+      "level": 36,
+      "move": "meditate"
+    },
+    {
+      "level": 36,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 37,
+      "move": "psychic"
+    },
+    {
+      "level": 37,
+      "move": "hypnosis"
+    },
+    {
+      "level": 37,
+      "move": "meditate"
+    },
+    {
+      "level": 37,
+      "move": "swagger"
+    },
+    {
+      "level": 37,
+      "move": "psych-up"
+    },
+    {
+      "level": 37,
+      "move": "synchronoise"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 40,
+      "move": "dream-eater"
+    },
+    {
+      "level": 41,
+      "move": "swagger"
+    },
+    {
+      "level": 41,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 41,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 43,
+      "move": "psych-up"
+    },
+    {
+      "level": 43,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 45,
+      "move": "swagger"
+    },
+    {
+      "level": 45,
+      "move": "future-sight"
+    },
+    {
+      "level": 45,
+      "move": "psyshock"
+    },
+    {
+      "level": 47,
+      "move": "future-sight"
+    },
+    {
+      "level": 49,
+      "move": "psychic"
+    },
+    {
+      "level": 49,
+      "move": "future-sight"
+    },
+    {
+      "level": 50,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 53,
+      "move": "future-sight"
+    },
+    {
+      "level": 53,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 57,
+      "move": "psyshock"
+    },
+    {
+      "level": 61,
+      "move": "future-sight"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 97,
+      "method": "level",
+      "condition": 26
+    }
+  ],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "insomnia",
+    "forewarn"
+  ],
+  "hidden_ability": "inner-focus",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0096.png",
+    "back": "res://assets/sprites/pokemon/back/0096.png",
+    "icon": "res://assets/sprites/pokemon/icon/0096.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0096.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0096.png"
+  }
+}

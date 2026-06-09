@@ -1,0 +1,294 @@
+{
+  "id": 119,
+  "name": "seaking",
+  "name_fr": "Poissoroy",
+  "genus_fr": "Pokémon Poisson",
+  "description_fr": "En automne, à la saison des amours, il fait des réserves de graisse et arbore des couleurs chatoyantes.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 92,
+    "defense": 65,
+    "sp_attack": 65,
+    "sp_defense": 80,
+    "speed": 68
+  },
+  "height": 13,
+  "weight": 390,
+  "exp_yield": 158,
+  "exp_curve": "medium_fast",
+  "catch_rate": 60,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "psybeam"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "skull-bash"
+    },
+    {
+      "level": 1,
+      "move": "megahorn"
+    },
+    {
+      "level": 1,
+      "move": "water-sport"
+    },
+    {
+      "level": 1,
+      "move": "water-pulse"
+    },
+    {
+      "level": 1,
+      "move": "poison-jab"
+    },
+    {
+      "level": 4,
+      "move": "supersonic"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 7,
+      "move": "supersonic"
+    },
+    {
+      "level": 8,
+      "move": "horn-attack"
+    },
+    {
+      "level": 10,
+      "move": "supersonic"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "horn-attack"
+    },
+    {
+      "level": 13,
+      "move": "flail"
+    },
+    {
+      "level": 14,
+      "move": "horn-attack"
+    },
+    {
+      "level": 15,
+      "move": "horn-attack"
+    },
+    {
+      "level": 16,
+      "move": "water-pulse"
+    },
+    {
+      "level": 17,
+      "move": "water-pulse"
+    },
+    {
+      "level": 19,
+      "move": "supersonic"
+    },
+    {
+      "level": 20,
+      "move": "fury-attack"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 21,
+      "move": "flail"
+    },
+    {
+      "level": 21,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 24,
+      "move": "horn-attack"
+    },
+    {
+      "level": 24,
+      "move": "fury-attack"
+    },
+    {
+      "level": 24,
+      "move": "waterfall"
+    },
+    {
+      "level": 24,
+      "move": "flail"
+    },
+    {
+      "level": 25,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 27,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 29,
+      "move": "fury-attack"
+    },
+    {
+      "level": 29,
+      "move": "agility"
+    },
+    {
+      "level": 30,
+      "move": "fury-attack"
+    },
+    {
+      "level": 30,
+      "move": "agility"
+    },
+    {
+      "level": 30,
+      "move": "flail"
+    },
+    {
+      "level": 31,
+      "move": "fury-attack"
+    },
+    {
+      "level": 32,
+      "move": "waterfall"
+    },
+    {
+      "level": 37,
+      "move": "waterfall"
+    },
+    {
+      "level": 39,
+      "move": "horn-drill"
+    },
+    {
+      "level": 39,
+      "move": "waterfall"
+    },
+    {
+      "level": 40,
+      "move": "horn-drill"
+    },
+    {
+      "level": 40,
+      "move": "waterfall"
+    },
+    {
+      "level": 41,
+      "move": "waterfall"
+    },
+    {
+      "level": 44,
+      "move": "soak"
+    },
+    {
+      "level": 46,
+      "move": "soak"
+    },
+    {
+      "level": 47,
+      "move": "horn-drill"
+    },
+    {
+      "level": 48,
+      "move": "horn-drill"
+    },
+    {
+      "level": 49,
+      "move": "horn-drill"
+    },
+    {
+      "level": 50,
+      "move": "megahorn"
+    },
+    {
+      "level": 51,
+      "move": "megahorn"
+    },
+    {
+      "level": 54,
+      "move": "agility"
+    },
+    {
+      "level": 54,
+      "move": "megahorn"
+    },
+    {
+      "level": 56,
+      "move": "agility"
+    },
+    {
+      "level": 58,
+      "move": "horn-drill"
+    },
+    {
+      "level": 61,
+      "move": "agility"
+    },
+    {
+      "level": 63,
+      "move": "megahorn"
+    },
+    {
+      "level": 63,
+      "move": "soak"
+    },
+    {
+      "level": 69,
+      "move": "megahorn"
+    },
+    {
+      "level": 72,
+      "move": "megahorn"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water2"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swift-swim",
+    "water-veil"
+  ],
+  "hidden_ability": "lightning-rod",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0119.png",
+    "back": "res://assets/sprites/pokemon/back/0119.png",
+    "icon": "res://assets/sprites/pokemon/icon/0119.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0119.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0119.png"
+  }
+}

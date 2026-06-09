@@ -1,0 +1,204 @@
+{
+  "id": 179,
+  "name": "mareep",
+  "name_fr": "Wattouat",
+  "genus_fr": "Pokémon Laine",
+  "description_fr": "Sa laine fournie enfle lorsqu’il accumule de l’électricité statique. Son contact peut choquer.",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 40,
+    "defense": 40,
+    "sp_attack": 65,
+    "sp_defense": 45,
+    "speed": 35
+  },
+  "height": 6,
+  "weight": 78,
+  "exp_yield": 56,
+  "exp_curve": "medium_slow",
+  "catch_rate": 235,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 8,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 9,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 10,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 11,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 14,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 15,
+      "move": "charge"
+    },
+    {
+      "level": 16,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 18,
+      "move": "take-down"
+    },
+    {
+      "level": 19,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 22,
+      "move": "electro-ball"
+    },
+    {
+      "level": 23,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 23,
+      "move": "charge"
+    },
+    {
+      "level": 25,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 28,
+      "move": "discharge"
+    },
+    {
+      "level": 28,
+      "move": "electro-ball"
+    },
+    {
+      "level": 29,
+      "move": "power-gem"
+    },
+    {
+      "level": 30,
+      "move": "light-screen"
+    },
+    {
+      "level": 32,
+      "move": "signal-beam"
+    },
+    {
+      "level": 32,
+      "move": "discharge"
+    },
+    {
+      "level": 32,
+      "move": "cotton-guard"
+    },
+    {
+      "level": 36,
+      "move": "cotton-guard"
+    },
+    {
+      "level": 37,
+      "move": "thunder"
+    },
+    {
+      "level": 37,
+      "move": "light-screen"
+    },
+    {
+      "level": 37,
+      "move": "discharge"
+    },
+    {
+      "level": 39,
+      "move": "signal-beam"
+    },
+    {
+      "level": 39,
+      "move": "charge-beam"
+    },
+    {
+      "level": 39,
+      "move": "dazzling-gleam"
+    },
+    {
+      "level": 41,
+      "move": "signal-beam"
+    },
+    {
+      "level": 41,
+      "move": "power-gem"
+    },
+    {
+      "level": 43,
+      "move": "light-screen"
+    },
+    {
+      "level": 46,
+      "move": "thunder"
+    },
+    {
+      "level": 46,
+      "move": "light-screen"
+    },
+    {
+      "level": 50,
+      "move": "power-gem"
+    },
+    {
+      "level": 55,
+      "move": "thunder"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 180,
+      "method": "level",
+      "condition": 15
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "static"
+  ],
+  "hidden_ability": "plus",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0179.png",
+    "back": "res://assets/sprites/pokemon/back/0179.png",
+    "icon": "res://assets/sprites/pokemon/icon/0179.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0179.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0179.png"
+  }
+}

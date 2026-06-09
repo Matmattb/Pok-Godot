@@ -1,0 +1,207 @@
+{
+  "id": 166,
+  "name": "ledian",
+  "name_fr": "Coxyclaque",
+  "genus_fr": "Pokémon 5 Étoiles",
+  "description_fr": "Il tire sa force de la lumière des étoiles. Plus il y en a et plus ses motifs dorsaux sont grands.",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 35,
+    "defense": 50,
+    "sp_attack": 55,
+    "sp_defense": 110,
+    "speed": 85
+  },
+  "height": 14,
+  "weight": 356,
+  "exp_yield": 137,
+  "exp_curve": "fast",
+  "catch_rate": 90,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "comet-punch"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "swift"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "supersonic"
+    },
+    {
+      "level": 8,
+      "move": "supersonic"
+    },
+    {
+      "level": 8,
+      "move": "swift"
+    },
+    {
+      "level": 9,
+      "move": "comet-punch"
+    },
+    {
+      "level": 12,
+      "move": "light-screen"
+    },
+    {
+      "level": 12,
+      "move": "reflect"
+    },
+    {
+      "level": 12,
+      "move": "safeguard"
+    },
+    {
+      "level": 14,
+      "move": "light-screen"
+    },
+    {
+      "level": 14,
+      "move": "reflect"
+    },
+    {
+      "level": 14,
+      "move": "safeguard"
+    },
+    {
+      "level": 15,
+      "move": "comet-punch"
+    },
+    {
+      "level": 15,
+      "move": "mach-punch"
+    },
+    {
+      "level": 17,
+      "move": "mach-punch"
+    },
+    {
+      "level": 20,
+      "move": "silver-wind"
+    },
+    {
+      "level": 20,
+      "move": "roost"
+    },
+    {
+      "level": 24,
+      "move": "comet-punch"
+    },
+    {
+      "level": 24,
+      "move": "light-screen"
+    },
+    {
+      "level": 24,
+      "move": "reflect"
+    },
+    {
+      "level": 24,
+      "move": "safeguard"
+    },
+    {
+      "level": 24,
+      "move": "baton-pass"
+    },
+    {
+      "level": 24,
+      "move": "struggle-bug"
+    },
+    {
+      "level": 29,
+      "move": "baton-pass"
+    },
+    {
+      "level": 29,
+      "move": "silver-wind"
+    },
+    {
+      "level": 33,
+      "move": "agility"
+    },
+    {
+      "level": 33,
+      "move": "baton-pass"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 38,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 41,
+      "move": "swift"
+    },
+    {
+      "level": 42,
+      "move": "swift"
+    },
+    {
+      "level": 42,
+      "move": "air-slash"
+    },
+    {
+      "level": 47,
+      "move": "double-edge"
+    },
+    {
+      "level": 48,
+      "move": "double-edge"
+    },
+    {
+      "level": 51,
+      "move": "agility"
+    },
+    {
+      "level": 53,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 60,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swarm",
+    "early-bird"
+  ],
+  "hidden_ability": "iron-fist",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0166.png",
+    "back": "res://assets/sprites/pokemon/back/0166.png",
+    "icon": "res://assets/sprites/pokemon/icon/0166.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0166.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0166.png"
+  }
+}

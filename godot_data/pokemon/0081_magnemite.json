@@ -1,0 +1,453 @@
+{
+  "id": 81,
+  "name": "magnemite",
+  "name_fr": "Magnéti",
+  "genus_fr": "Pokémon Magnétique",
+  "description_fr": "Plus la rotation de ses extrémités est rapide, plus la force du champ magnétique qu’il génère est grande.",
+  "types": [
+    "electric",
+    "steel"
+  ],
+  "base_stats": {
+    "hp": 25,
+    "attack": 35,
+    "defense": 70,
+    "sp_attack": 95,
+    "sp_defense": 55,
+    "speed": 45
+  },
+  "height": 3,
+  "weight": 60,
+  "exp_yield": 65,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "metal-sound"
+    },
+    {
+      "level": 4,
+      "move": "supersonic"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 5,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 6,
+      "move": "tackle"
+    },
+    {
+      "level": 6,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 7,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 7,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 7,
+      "move": "magnet-bomb"
+    },
+    {
+      "level": 8,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 11,
+      "move": "supersonic"
+    },
+    {
+      "level": 11,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 11,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 11,
+      "move": "magnet-bomb"
+    },
+    {
+      "level": 12,
+      "move": "electro-ball"
+    },
+    {
+      "level": 13,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 13,
+      "move": "light-screen"
+    },
+    {
+      "level": 14,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 15,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 15,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 16,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 16,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 17,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 17,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 17,
+      "move": "magnet-bomb"
+    },
+    {
+      "level": 18,
+      "move": "spark"
+    },
+    {
+      "level": 18,
+      "move": "magnet-bomb"
+    },
+    {
+      "level": 19,
+      "move": "spark"
+    },
+    {
+      "level": 20,
+      "move": "light-screen"
+    },
+    {
+      "level": 20,
+      "move": "spark"
+    },
+    {
+      "level": 21,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 21,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 21,
+      "move": "spark"
+    },
+    {
+      "level": 22,
+      "move": "spark"
+    },
+    {
+      "level": 23,
+      "move": "mirror-shot"
+    },
+    {
+      "level": 24,
+      "move": "screech"
+    },
+    {
+      "level": 25,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 25,
+      "move": "metal-sound"
+    },
+    {
+      "level": 25,
+      "move": "mirror-shot"
+    },
+    {
+      "level": 25,
+      "move": "flash-cannon"
+    },
+    {
+      "level": 26,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 26,
+      "move": "spark"
+    },
+    {
+      "level": 27,
+      "move": "lock-on"
+    },
+    {
+      "level": 27,
+      "move": "electro-ball"
+    },
+    {
+      "level": 28,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 29,
+      "move": "supersonic"
+    },
+    {
+      "level": 29,
+      "move": "metal-sound"
+    },
+    {
+      "level": 29,
+      "move": "electro-ball"
+    },
+    {
+      "level": 30,
+      "move": "lock-on"
+    },
+    {
+      "level": 30,
+      "move": "magnet-bomb"
+    },
+    {
+      "level": 31,
+      "move": "flash-cannon"
+    },
+    {
+      "level": 32,
+      "move": "screech"
+    },
+    {
+      "level": 32,
+      "move": "lock-on"
+    },
+    {
+      "level": 32,
+      "move": "flash-cannon"
+    },
+    {
+      "level": 32,
+      "move": "electro-ball"
+    },
+    {
+      "level": 33,
+      "move": "screech"
+    },
+    {
+      "level": 33,
+      "move": "swift"
+    },
+    {
+      "level": 33,
+      "move": "magnet-bomb"
+    },
+    {
+      "level": 34,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 35,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 35,
+      "move": "screech"
+    },
+    {
+      "level": 35,
+      "move": "flash-cannon"
+    },
+    {
+      "level": 36,
+      "move": "discharge"
+    },
+    {
+      "level": 37,
+      "move": "discharge"
+    },
+    {
+      "level": 38,
+      "move": "screech"
+    },
+    {
+      "level": 38,
+      "move": "swift"
+    },
+    {
+      "level": 38,
+      "move": "flash-cannon"
+    },
+    {
+      "level": 38,
+      "move": "discharge"
+    },
+    {
+      "level": 39,
+      "move": "screech"
+    },
+    {
+      "level": 40,
+      "move": "metal-sound"
+    },
+    {
+      "level": 41,
+      "move": "swift"
+    },
+    {
+      "level": 41,
+      "move": "lock-on"
+    },
+    {
+      "level": 43,
+      "move": "thunder"
+    },
+    {
+      "level": 43,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 43,
+      "move": "mirror-shot"
+    },
+    {
+      "level": 43,
+      "move": "discharge"
+    },
+    {
+      "level": 44,
+      "move": "thunder"
+    },
+    {
+      "level": 44,
+      "move": "screech"
+    },
+    {
+      "level": 44,
+      "move": "light-screen"
+    },
+    {
+      "level": 45,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 46,
+      "move": "lock-on"
+    },
+    {
+      "level": 46,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 46,
+      "move": "mirror-shot"
+    },
+    {
+      "level": 47,
+      "move": "screech"
+    },
+    {
+      "level": 47,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 48,
+      "move": "lock-on"
+    },
+    {
+      "level": 49,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 49,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 49,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 50,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 52,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 53,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 54,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 54,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 57,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 59,
+      "move": "zap-cannon"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 82,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "mineral"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "magnet-pull",
+    "sturdy"
+  ],
+  "hidden_ability": "analytic",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0081.png",
+    "back": "res://assets/sprites/pokemon/back/0081.png",
+    "icon": "res://assets/sprites/pokemon/icon/0081.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0081.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0081.png"
+  }
+}

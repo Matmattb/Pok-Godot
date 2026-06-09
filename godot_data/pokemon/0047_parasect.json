@@ -1,0 +1,288 @@
+{
+  "id": 47,
+  "name": "parasect",
+  "name_fr": "Parasect",
+  "genus_fr": "Pokémon Champignon",
+  "description_fr": "Un champignon parasite plus gros que Parasect contrôle son corps. Il répand des spores empoisonnées.",
+  "types": [
+    "bug",
+    "grass"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 95,
+    "defense": 80,
+    "sp_attack": 60,
+    "sp_defense": 80,
+    "speed": 30
+  },
+  "height": 10,
+  "weight": 295,
+  "exp_yield": 142,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "leech-seed"
+    },
+    {
+      "level": 1,
+      "move": "poison-powder"
+    },
+    {
+      "level": 1,
+      "move": "stun-spore"
+    },
+    {
+      "level": 1,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "leech-life"
+    },
+    {
+      "level": 1,
+      "move": "cross-poison"
+    },
+    {
+      "level": 2,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 4,
+      "move": "stun-spore"
+    },
+    {
+      "level": 5,
+      "move": "stun-spore"
+    },
+    {
+      "level": 6,
+      "move": "poison-powder"
+    },
+    {
+      "level": 6,
+      "move": "stun-spore"
+    },
+    {
+      "level": 7,
+      "move": "stun-spore"
+    },
+    {
+      "level": 9,
+      "move": "absorb"
+    },
+    {
+      "level": 9,
+      "move": "poison-powder"
+    },
+    {
+      "level": 11,
+      "move": "absorb"
+    },
+    {
+      "level": 11,
+      "move": "leech-life"
+    },
+    {
+      "level": 12,
+      "move": "growth"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 13,
+      "move": "stun-spore"
+    },
+    {
+      "level": 15,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 15,
+      "move": "venoshock"
+    },
+    {
+      "level": 17,
+      "move": "spore"
+    },
+    {
+      "level": 17,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 19,
+      "move": "leech-life"
+    },
+    {
+      "level": 19,
+      "move": "slash"
+    },
+    {
+      "level": 20,
+      "move": "leech-life"
+    },
+    {
+      "level": 21,
+      "move": "slash"
+    },
+    {
+      "level": 22,
+      "move": "spore"
+    },
+    {
+      "level": 22,
+      "move": "slash"
+    },
+    {
+      "level": 23,
+      "move": "leech-life"
+    },
+    {
+      "level": 27,
+      "move": "spore"
+    },
+    {
+      "level": 28,
+      "move": "spore"
+    },
+    {
+      "level": 29,
+      "move": "spore"
+    },
+    {
+      "level": 29,
+      "move": "slash"
+    },
+    {
+      "level": 30,
+      "move": "growth"
+    },
+    {
+      "level": 30,
+      "move": "spore"
+    },
+    {
+      "level": 33,
+      "move": "spore"
+    },
+    {
+      "level": 35,
+      "move": "slash"
+    },
+    {
+      "level": 37,
+      "move": "growth"
+    },
+    {
+      "level": 37,
+      "move": "slash"
+    },
+    {
+      "level": 37,
+      "move": "x-scissor"
+    },
+    {
+      "level": 39,
+      "move": "slash"
+    },
+    {
+      "level": 39,
+      "move": "giga-drain"
+    },
+    {
+      "level": 43,
+      "move": "growth"
+    },
+    {
+      "level": 43,
+      "move": "x-scissor"
+    },
+    {
+      "level": 44,
+      "move": "giga-drain"
+    },
+    {
+      "level": 46,
+      "move": "growth"
+    },
+    {
+      "level": 47,
+      "move": "aromatherapy"
+    },
+    {
+      "level": 47,
+      "move": "energy-ball"
+    },
+    {
+      "level": 48,
+      "move": "growth"
+    },
+    {
+      "level": 51,
+      "move": "giga-drain"
+    },
+    {
+      "level": 51,
+      "move": "aromatherapy"
+    },
+    {
+      "level": 55,
+      "move": "giga-drain"
+    },
+    {
+      "level": 55,
+      "move": "x-scissor"
+    },
+    {
+      "level": 59,
+      "move": "aromatherapy"
+    },
+    {
+      "level": 59,
+      "move": "rage-powder"
+    },
+    {
+      "level": 66,
+      "move": "x-scissor"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug",
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "effect-spore",
+    "dry-skin"
+  ],
+  "hidden_ability": "damp",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0047.png",
+    "back": "res://assets/sprites/pokemon/back/0047.png",
+    "icon": "res://assets/sprites/pokemon/icon/0047.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0047.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0047.png"
+  }
+}

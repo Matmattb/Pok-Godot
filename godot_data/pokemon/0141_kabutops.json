@@ -1,0 +1,276 @@
+{
+  "id": 141,
+  "name": "kabutops",
+  "name_fr": "Kabutops",
+  "genus_fr": "Pokémon Carapace",
+  "description_fr": "On pense que ce Pokémon est venu sur la terre ferme pour suivre l’évolution de ses proies.",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 115,
+    "defense": 105,
+    "sp_attack": 65,
+    "sp_defense": 70,
+    "speed": 80
+  },
+  "height": 13,
+  "weight": 405,
+  "exp_yield": 173,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "slash"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 1,
+      "move": "slash"
+    },
+    {
+      "level": 1,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 1,
+      "move": "feint"
+    },
+    {
+      "level": 1,
+      "move": "night-slash"
+    },
+    {
+      "level": 6,
+      "move": "absorb"
+    },
+    {
+      "level": 6,
+      "move": "harden"
+    },
+    {
+      "level": 10,
+      "move": "absorb"
+    },
+    {
+      "level": 11,
+      "move": "leer"
+    },
+    {
+      "level": 12,
+      "move": "leer"
+    },
+    {
+      "level": 13,
+      "move": "absorb"
+    },
+    {
+      "level": 15,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 16,
+      "move": "mud-shot"
+    },
+    {
+      "level": 18,
+      "move": "absorb"
+    },
+    {
+      "level": 19,
+      "move": "leer"
+    },
+    {
+      "level": 20,
+      "move": "leer"
+    },
+    {
+      "level": 21,
+      "move": "sand-attack"
+    },
+    {
+      "level": 24,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 25,
+      "move": "mud-shot"
+    },
+    {
+      "level": 26,
+      "move": "endure"
+    },
+    {
+      "level": 28,
+      "move": "sand-attack"
+    },
+    {
+      "level": 30,
+      "move": "rock-throw"
+    },
+    {
+      "level": 30,
+      "move": "ancient-power"
+    },
+    {
+      "level": 31,
+      "move": "sand-attack"
+    },
+    {
+      "level": 31,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 34,
+      "move": "absorb"
+    },
+    {
+      "level": 35,
+      "move": "brine"
+    },
+    {
+      "level": 36,
+      "move": "sand-attack"
+    },
+    {
+      "level": 36,
+      "move": "mega-drain"
+    },
+    {
+      "level": 37,
+      "move": "endure"
+    },
+    {
+      "level": 39,
+      "move": "slash"
+    },
+    {
+      "level": 40,
+      "move": "slash"
+    },
+    {
+      "level": 43,
+      "move": "protect"
+    },
+    {
+      "level": 45,
+      "move": "rock-slide"
+    },
+    {
+      "level": 45,
+      "move": "metal-sound"
+    },
+    {
+      "level": 46,
+      "move": "leer"
+    },
+    {
+      "level": 46,
+      "move": "metal-sound"
+    },
+    {
+      "level": 49,
+      "move": "leech-life"
+    },
+    {
+      "level": 51,
+      "move": "mega-drain"
+    },
+    {
+      "level": 53,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 54,
+      "move": "leech-life"
+    },
+    {
+      "level": 54,
+      "move": "ancient-power"
+    },
+    {
+      "level": 55,
+      "move": "mega-drain"
+    },
+    {
+      "level": 56,
+      "move": "liquidation"
+    },
+    {
+      "level": 63,
+      "move": "swords-dance"
+    },
+    {
+      "level": 63,
+      "move": "metal-sound"
+    },
+    {
+      "level": 63,
+      "move": "wring-out"
+    },
+    {
+      "level": 65,
+      "move": "ancient-power"
+    },
+    {
+      "level": 70,
+      "move": "stone-edge"
+    },
+    {
+      "level": 72,
+      "move": "night-slash"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1",
+    "water3"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "swift-swim",
+    "battle-armor"
+  ],
+  "hidden_ability": "weak-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0141.png",
+    "back": "res://assets/sprites/pokemon/back/0141.png",
+    "icon": "res://assets/sprites/pokemon/icon/0141.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0141.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0141.png"
+  }
+}

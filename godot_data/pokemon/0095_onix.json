@@ -1,0 +1,465 @@
+{
+  "id": 95,
+  "name": "onix",
+  "name_fr": "Onix",
+  "genus_fr": "Pokémon Serpenroc",
+  "description_fr": "Il se nourrit des pierres qu’il rencontre en creusant le sol. Il peut creuser à 80 km/h!",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 35,
+    "attack": 45,
+    "defense": 160,
+    "sp_attack": 30,
+    "sp_defense": 45,
+    "speed": 70
+  },
+  "height": 88,
+  "weight": 2100,
+  "exp_yield": 77,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "bind"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "rock-throw"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "rollout"
+    },
+    {
+      "level": 1,
+      "move": "mud-sport"
+    },
+    {
+      "level": 4,
+      "move": "curse"
+    },
+    {
+      "level": 4,
+      "move": "smack-down"
+    },
+    {
+      "level": 5,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 6,
+      "move": "tackle"
+    },
+    {
+      "level": 6,
+      "move": "screech"
+    },
+    {
+      "level": 7,
+      "move": "rock-throw"
+    },
+    {
+      "level": 8,
+      "move": "bind"
+    },
+    {
+      "level": 8,
+      "move": "rock-polish"
+    },
+    {
+      "level": 9,
+      "move": "bind"
+    },
+    {
+      "level": 9,
+      "move": "rock-throw"
+    },
+    {
+      "level": 10,
+      "move": "bind"
+    },
+    {
+      "level": 10,
+      "move": "rage"
+    },
+    {
+      "level": 10,
+      "move": "rock-tomb"
+    },
+    {
+      "level": 11,
+      "move": "bulldoze"
+    },
+    {
+      "level": 12,
+      "move": "rock-throw"
+    },
+    {
+      "level": 12,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 13,
+      "move": "rock-throw"
+    },
+    {
+      "level": 13,
+      "move": "rage"
+    },
+    {
+      "level": 13,
+      "move": "rock-tomb"
+    },
+    {
+      "level": 14,
+      "move": "rock-throw"
+    },
+    {
+      "level": 14,
+      "move": "rage"
+    },
+    {
+      "level": 15,
+      "move": "bind"
+    },
+    {
+      "level": 15,
+      "move": "screech"
+    },
+    {
+      "level": 16,
+      "move": "curse"
+    },
+    {
+      "level": 16,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 17,
+      "move": "rock-tomb"
+    },
+    {
+      "level": 18,
+      "move": "rock-slide"
+    },
+    {
+      "level": 19,
+      "move": "rock-throw"
+    },
+    {
+      "level": 19,
+      "move": "harden"
+    },
+    {
+      "level": 19,
+      "move": "rock-polish"
+    },
+    {
+      "level": 20,
+      "move": "dig"
+    },
+    {
+      "level": 20,
+      "move": "rock-slide"
+    },
+    {
+      "level": 20,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 21,
+      "move": "harden"
+    },
+    {
+      "level": 22,
+      "move": "sandstorm"
+    },
+    {
+      "level": 22,
+      "move": "smack-down"
+    },
+    {
+      "level": 23,
+      "move": "rage"
+    },
+    {
+      "level": 23,
+      "move": "harden"
+    },
+    {
+      "level": 24,
+      "move": "screech"
+    },
+    {
+      "level": 25,
+      "move": "slam"
+    },
+    {
+      "level": 25,
+      "move": "rage"
+    },
+    {
+      "level": 25,
+      "move": "sandstorm"
+    },
+    {
+      "level": 25,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 25,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 27,
+      "move": "rage"
+    },
+    {
+      "level": 28,
+      "move": "slam"
+    },
+    {
+      "level": 28,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 30,
+      "move": "rock-slide"
+    },
+    {
+      "level": 30,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 30,
+      "move": "rock-polish"
+    },
+    {
+      "level": 31,
+      "move": "screech"
+    },
+    {
+      "level": 32,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 33,
+      "move": "slam"
+    },
+    {
+      "level": 33,
+      "move": "sandstorm"
+    },
+    {
+      "level": 33,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 34,
+      "move": "rock-slide"
+    },
+    {
+      "level": 34,
+      "move": "sandstorm"
+    },
+    {
+      "level": 34,
+      "move": "high-horsepower"
+    },
+    {
+      "level": 35,
+      "move": "earthquake"
+    },
+    {
+      "level": 36,
+      "move": "slam"
+    },
+    {
+      "level": 36,
+      "move": "sandstorm"
+    },
+    {
+      "level": 37,
+      "move": "slam"
+    },
+    {
+      "level": 37,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 38,
+      "move": "curse"
+    },
+    {
+      "level": 38,
+      "move": "iron-tail"
+    },
+    {
+      "level": 38,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 40,
+      "move": "slam"
+    },
+    {
+      "level": 40,
+      "move": "sandstorm"
+    },
+    {
+      "level": 40,
+      "move": "iron-tail"
+    },
+    {
+      "level": 41,
+      "move": "slam"
+    },
+    {
+      "level": 41,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 41,
+      "move": "iron-tail"
+    },
+    {
+      "level": 41,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 43,
+      "move": "dig"
+    },
+    {
+      "level": 43,
+      "move": "harden"
+    },
+    {
+      "level": 43,
+      "move": "iron-tail"
+    },
+    {
+      "level": 44,
+      "move": "dig"
+    },
+    {
+      "level": 45,
+      "move": "double-edge"
+    },
+    {
+      "level": 45,
+      "move": "iron-tail"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "curse"
+    },
+    {
+      "level": 46,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 46,
+      "move": "stone-edge"
+    },
+    {
+      "level": 48,
+      "move": "iron-tail"
+    },
+    {
+      "level": 49,
+      "move": "double-edge"
+    },
+    {
+      "level": 49,
+      "move": "iron-tail"
+    },
+    {
+      "level": 49,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 49,
+      "move": "stone-edge"
+    },
+    {
+      "level": 52,
+      "move": "sandstorm"
+    },
+    {
+      "level": 52,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 52,
+      "move": "stone-edge"
+    },
+    {
+      "level": 54,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 54,
+      "move": "stone-edge"
+    },
+    {
+      "level": 56,
+      "move": "double-edge"
+    },
+    {
+      "level": 57,
+      "move": "double-edge"
+    },
+    {
+      "level": 62,
+      "move": "stone-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 208,
+      "method": "held_item",
+      "condition": "metal-coat"
+    }
+  ],
+  "egg_groups": [
+    "mineral"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "rock-head",
+    "sturdy"
+  ],
+  "hidden_ability": "weak-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0095.png",
+    "back": "res://assets/sprites/pokemon/back/0095.png",
+    "icon": "res://assets/sprites/pokemon/icon/0095.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0095.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0095.png"
+  }
+}

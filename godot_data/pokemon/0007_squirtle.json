@@ -1,0 +1,268 @@
+{
+  "id": 7,
+  "name": "squirtle",
+  "name_fr": "Carapuce",
+  "genus_fr": "Pokémon Minitortue",
+  "description_fr": "Il se réfugie dans sa carapace et réplique en éclaboussant l’ennemi à la première occasion.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 44,
+    "attack": 48,
+    "defense": 65,
+    "sp_attack": 50,
+    "sp_defense": 64,
+    "speed": 43
+  },
+  "height": 5,
+  "weight": 90,
+  "exp_yield": 63,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 3,
+      "move": "water-gun"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 6,
+      "move": "withdraw"
+    },
+    {
+      "level": 7,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "bubble"
+    },
+    {
+      "level": 8,
+      "move": "bubble"
+    },
+    {
+      "level": 9,
+      "move": "bubble"
+    },
+    {
+      "level": 9,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 10,
+      "move": "withdraw"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 13,
+      "move": "bubble"
+    },
+    {
+      "level": 14,
+      "move": "withdraw"
+    },
+    {
+      "level": 15,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "water-pulse"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 18,
+      "move": "bite"
+    },
+    {
+      "level": 18,
+      "move": "water-gun"
+    },
+    {
+      "level": 18,
+      "move": "protect"
+    },
+    {
+      "level": 19,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 21,
+      "move": "rain-dance"
+    },
+    {
+      "level": 22,
+      "move": "bite"
+    },
+    {
+      "level": 22,
+      "move": "protect"
+    },
+    {
+      "level": 23,
+      "move": "bite"
+    },
+    {
+      "level": 23,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 24,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 25,
+      "move": "water-pulse"
+    },
+    {
+      "level": 27,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 27,
+      "move": "shell-smash"
+    },
+    {
+      "level": 28,
+      "move": "withdraw"
+    },
+    {
+      "level": 28,
+      "move": "protect"
+    },
+    {
+      "level": 28,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 30,
+      "move": "iron-defense"
+    },
+    {
+      "level": 31,
+      "move": "skull-bash"
+    },
+    {
+      "level": 32,
+      "move": "protect"
+    },
+    {
+      "level": 33,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 33,
+      "move": "rain-dance"
+    },
+    {
+      "level": 34,
+      "move": "rain-dance"
+    },
+    {
+      "level": 34,
+      "move": "iron-defense"
+    },
+    {
+      "level": 35,
+      "move": "skull-bash"
+    },
+    {
+      "level": 36,
+      "move": "headbutt"
+    },
+    {
+      "level": 36,
+      "move": "skull-bash"
+    },
+    {
+      "level": 36,
+      "move": "wave-crash"
+    },
+    {
+      "level": 37,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 37,
+      "move": "rain-dance"
+    },
+    {
+      "level": 40,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 40,
+      "move": "skull-bash"
+    },
+    {
+      "level": 41,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 42,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 45,
+      "move": "skull-bash"
+    },
+    {
+      "level": 47,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 8,
+      "method": "level",
+      "condition": 16
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "torrent"
+  ],
+  "hidden_ability": "rain-dish",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0007.png",
+    "back": "res://assets/sprites/pokemon/back/0007.png",
+    "icon": "res://assets/sprites/pokemon/icon/0007.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0007.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0007.png"
+  }
+}

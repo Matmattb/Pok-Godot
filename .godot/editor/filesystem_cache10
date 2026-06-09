@@ -1,39 +1,39 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1780992422
-Door.gd::GDScript::718247543996726797::1780992399::0::1::::<>Area2D<><>0<>0<><>::
+::res://::1780997052
+Door.gd::GDScript::718247543996726797::1780996845::0::1::::<>Area2D<><>0<>0<><>::
 Door.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Buildings/Door Animations/house1.png<>res://Door.gd
-Flower.gd::GDScript::7856696551342932523::1780992399::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
+Flower.gd::GDScript::7856696551342932523::1780996869::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
 Flower.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Flowers/red_flower.png<>res://Flower.gd
-GrassStepEffect.gd::GDScript::710466700399633749::1780992399::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
+GrassStepEffect.gd::GDScript::710466700399633749::1780996886::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
 GrassStepEffect.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Grass/grass_step_animation.png<>res://GrassStepEffect.gd
 House.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Buildings/house1.png
-LandingDustEffect.gd::GDScript::8357041499788217169::1780992399::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
+LandingDustEffect.gd::GDScript::8357041499788217169::1780996894::0::1::::<>AnimatedSprite2D<><>0<>0<><>::
 LandingDustEffect.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Player/jump_landing_dust.png<>res://LandingDustEffect.gd
 LedgeTileMap.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Tilesets/ledge.png
-Menu.gd::GDScript::2008793909967510381::1780992399::0::1::::<>CanvasLayer<><>0<>0<><>::
+Menu.gd::GDScript::2008793909967510381::1780996904::0::1::::<>CanvasLayer<><>0<>0<><>::
 Menu.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/UI/menu_box_1.png<>res://Assets/UI/pkmnfl.ttf<>res://Assets/UI/ui_arrow_left_right.png<>res://Menu.gd
 OaksLab.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Buildings/pallet town/oaks_lab_interior.png<>res://Player.tscn<>res://Door.tscn<>res://Assets/Buildings/pallet town/mat.png
 OverworldTileMap.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Tilesets/grass2_tileset.png<>res://Assets/Tilesets/grass1_tileset.png<>res://Assets/Water/WaterTexture.tres
-Player.gd::GDScript::4110992941347200787::1780992399::0::1::::<>CharacterBody2D<><>0<>0<><>::
-Player.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Player/Male_Spritesheet.png<>res://Player.gd<>res://Assets/Player/player_shadow.png
+Player.gd::GDScript::4110992941347200787::1780996912::0::1::::<>CharacterBody2D<><>0<>0<><>::
+Player.tscn::PackedScene::5135515644293941528::1780992532::0::1::::<><><>0<>0<><>::uid://cpvu8v17i5ob8::::res://Assets/Player/Male_Spritesheet.png<>uid://bytnpn2pdvk08::::res://Player.gd<>uid://tyklig7b6nke::::res://Assets/Player/player_shadow.png
 PlayerHomeFloor1.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Buildings/pallet town/player_home_floor_1.png<>res://Player.tscn<>res://Door.tscn<>res://Assets/Buildings/pallet town/mat.png
-PokemonPartyScreen.gd::GDScript::807723461765839608::1780992399::0::1::::<>Node2D<><>0<>0<><>::
+PokemonPartyScreen.gd::GDScript::807723461765839608::1780996927::0::1::::<>Node2D<><>0<>0<><>::
 PokemonPartyScreen.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/UI/Pokemon Party/party_background.png<>res://Assets/UI/Pokemon Party/main_pokemon_background.png<>res://Assets/Pokemon/Charmander.png<>res://Assets/UI/pkmnfl.ttf<>res://Assets/UI/Pokemon Party/gender_icons.png<>res://Assets/UI/Pokemon Party/healthbar.png<>res://Assets/UI/Pokemon Party/standby_pokemon_background.png<>res://Assets/Pokemon/Bulbasaur.png<>res://Assets/Pokemon/Squirtle.png<>res://Assets/Pokemon/Pidgey.png<>res://Assets/Pokemon/Pikachu.png<>res://Assets/Pokemon/Onix.png<>res://Assets/UI/Pokemon Party/exit_background_button.png<>res://PokemonPartyScreen.gd
 RivalHomeFloor.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Buildings/pallet town/rival_home.png<>res://Player.tscn<>res://Door.tscn<>res://Assets/Buildings/pallet town/mat.png
-SceneManager.gd::GDScript::5133561617050211013::1780992399::0::1::::<>Node2D<><>0<>0<><>::
+SceneManager.gd::GDScript::5133561617050211013::1780996941::0::1::::<>Node2D<><>0<>0<><>::
 SceneManager.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Town.tscn<>res://SceneManager.gd<>res://Menu.tscn
-TallGrass.gd::GDScript::7895482116849716832::1780992399::0::1::::<>Node2D<><>0<>0<><>::
+TallGrass.gd::GDScript::7895482116849716832::1780996951::0::1::::<>Node2D<><>0<>0<><>::
 TallGrass.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Grass/tall_grass.png<>res://TallGrass.gd
 Town.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Player.tscn<>res://OverworldTileMap.tscn<>res://LedgeTileMap.tscn<>res://Tree.tscn<>res://Flower.tscn<>res://TallGrass.tscn<>res://Assets/Buildings/oaks_lab.png<>res://Door.tscn<>res://House.tscn<>res://Assets/Buildings/Door Animations/oaks_lab.png
 Tree.tscn::PackedScene::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Trees/tree1.png
 ::res://Assets/::1780992350
-::res://Assets/Buildings/::1780992347
+::res://Assets/Buildings/::1780992424
 house1.png::CompressedTexture2D::5022753681661608442::1780992347::1780992424::1::::<><><>0<>0<>a33480877d51788682ef3b2c3c69210c<>res://.godot/imported/house1.png-60445f80a0f9cee9b59378734612ee1b.ctex::
 oaks_lab.png::CompressedTexture2D::5984280663373659876::1780992347::1780992424::1::::<><><>0<>0<>73198b7b098961786e0c55ae0210c9b8<>res://.godot/imported/oaks_lab.png-0434e31a0f59776683576163632fc20d.ctex::
-::res://Assets/Buildings/Door Animations/::1780992347
+::res://Assets/Buildings/Door Animations/::1780992423
 house1.png::CompressedTexture2D::2885352900250534240::1780992347::1780992423::1::::<><><>0<>0<>6868a90154270152a5409c1c60502c44<>res://.godot/imported/house1.png-36aed41551ec20d486b7bb6d203692d7.ctex::
 oaks_lab.png::CompressedTexture2D::5664744786265623200::1780992347::1780992423::1::::<><><>0<>0<>f8bb4d0b1eb895eab450e72e016fc743<>res://.godot/imported/oaks_lab.png-c2b75c563c7aee5328fec0fb70de57b5.ctex::
-::res://Assets/Buildings/pallet town/::1780992347
+::res://Assets/Buildings/pallet town/::1780992424
 chair.png::CompressedTexture2D::8394375455170863620::1780992347::1780992423::1::::<><><>0<>0<>7b9a9966bff15e6eec3532020c41bd96<>res://.godot/imported/chair.png-266b0a6b6688778c9ae8f908f3edab3a.ctex::
 mat.png::CompressedTexture2D::5673391696679152018::1780992347::1780992423::1::::<><><>0<>0<>5951156b51f24e54068b6c6253ae6533<>res://.godot/imported/mat.png-e09bcff131b8d42165c97f278bac4bfd.ctex::
 oaks_lab_interior.png::CompressedTexture2D::441143392111536574::1780992347::1780992424::1::::<><><>0<>0<>1449ec0021412f4f924898e4c4ffd634<>res://.godot/imported/oaks_lab_interior.png-f2cc77da483ca8065fa4d42b4fa013db.ctex::
@@ -42,17 +42,17 @@ plant.png::CompressedTexture2D::4353746214373178840::1780992347::1780992424::1::
 player_home_floor_1.png::CompressedTexture2D::1686513774193810090::1780992347::1780992424::1::::<><><>0<>0<>17a1def55a40183b0cbc7bb4ef508c6f<>res://.godot/imported/player_home_floor_1.png-afddb8134fc53891cfe72cd84b1e526f.ctex::
 player_home_floor_2.png::CompressedTexture2D::5717239283501119212::1780992347::1780992424::1::::<><><>0<>0<>67ed7a30435b3a502d0884385d14d43a<>res://.godot/imported/player_home_floor_2.png-cff9ca4a589669fb689baf22100c54b9.ctex::
 rival_home.png::CompressedTexture2D::9177962206856983872::1780992347::1780992424::1::::<><><>0<>0<>9c912ddac27dd3e28a8d3e1da34c3d6e<>res://.godot/imported/rival_home.png-751b799b284b27e74557eea03c96e224.ctex::
-::res://Assets/Flowers/::1780992347
+::res://Assets/Flowers/::1780992424
 red_flower.png::CompressedTexture2D::7299344343237131132::1780992347::1780992424::1::::<><><>0<>0<>2021cd4e036240452259ddbc32a3ff81<>res://.godot/imported/red_flower.png-fba92182192500370b7a6cf410129cbb.ctex::
-::res://Assets/Grass/::1780992347
+::res://Assets/Grass/::1780992424
 grass_step_animation.png::CompressedTexture2D::3243201649803102143::1780992347::1780992424::1::::<><><>0<>0<>56df1f35f2e6a44663b29ed73c27da59<>res://.godot/imported/grass_step_animation.png-d6508b69f5ccd30ef91a21e10cc81e48.ctex::
 stepped_tall_grass.png::CompressedTexture2D::734493131858904427::1780992347::1780992424::1::::<><><>0<>0<>50bec9682714bf335d0a3d2dae176b30<>res://.godot/imported/stepped_tall_grass.png-b8f0b45454d675efc345a60a1e27dbd8.ctex::
 tall_grass.png::CompressedTexture2D::5141576744359794657::1780992347::1780992424::1::::<><><>0<>0<>dd0a36caf53c8a2a5f23360e6e9c6f4d<>res://.godot/imported/tall_grass.png-89c5da470b0291a26d2295de5028ef79.ctex::
-::res://Assets/Player/::1780992347
+::res://Assets/Player/::1780992424
 jump_landing_dust.png::CompressedTexture2D::4722588748229966029::1780992347::1780992424::1::::<><><>0<>0<>6b8a77ab6982149fe79a0bda634a8f11<>res://.godot/imported/jump_landing_dust.png-abae90100d926918b56a546625e4c739.ctex::
 Male_Spritesheet.png::CompressedTexture2D::5870300370467221483::1780992347::1780992424::1::::<><><>0<>0<>00dd3bfc11a037a8ed6aeb2d8c03ba32<>res://.godot/imported/Male_Spritesheet.png-7c533e8824df65d4afabb1d9af985775.ctex::
 player_shadow.png::CompressedTexture2D::1383760339792799764::1780992347::1780992424::1::::<><><>0<>0<>b9c0266bcb9fbd438a5bbddbefb48641<>res://.godot/imported/player_shadow.png-788cadd3b942ccf6e7a67c26d4c5b81b.ctex::
-::res://Assets/Pokemon/::1780992349
+::res://Assets/Pokemon/::1780992424
 Bulbasaur.png::CompressedTexture2D::3941991275346910829::1780992347::1780992424::1::::<><><>0<>0<>70cf321144dd559e0d34e87827a7053a<>res://.godot/imported/Bulbasaur.png-61fed0c6140f68d1ff6897f27ec62933.ctex::
 Charmander.png::CompressedTexture2D::6433430179658139905::1780992347::1780992424::1::::<><><>0<>0<>edc1358579fce3faa63a9912851cb27b<>res://.godot/imported/Charmander.png-16d6939cdc240726d5aac81c615caeac.ctex::
 Onix.png::CompressedTexture2D::8015131506198542563::1780992347::1780992424::1::::<><><>0<>0<>b18a8753bba4a758c869e22b5e19394f<>res://.godot/imported/Onix.png-3fef9180710d726971ff0b65a09dd65d.ctex::
@@ -207,25 +207,25 @@ Pokemon152.png::CompressedTexture2D::7447930737368483463::1780992348::1780992423
 Pokemon153.png::CompressedTexture2D::6335746211876025::1780992348::1780992423::1::::<><><>0<>0<>f137256cd66045f9579767cf4b0cdd3f<>res://.godot/imported/Pokemon153.png-b98c966f5ad06c42965819e584a63362.ctex::
 Pokemon154.png::CompressedTexture2D::2662900723175916299::1780992348::1780992423::1::::<><><>0<>0<>854274ca1de86926a76c992cd30ec969<>res://.godot/imported/Pokemon154.png-a657722d8efb98e3a4c80dce9dc17d9d.ctex::
 Squirtle.png::CompressedTexture2D::2145347363810952035::1780992349::1780992423::1::::<><><>0<>0<>e3f5824ab909574d3dab4e5ce5b68e49<>res://.godot/imported/Squirtle.png-91521b25ec20c1d2006285326839be6a.ctex::
-::res://Assets/Tilesets/::1780992349
+::res://Assets/Tilesets/::1780992423
 fence1_tileset.png::CompressedTexture2D::2443095785916537193::1780992349::1780992423::1::::<><><>0<>0<>471250970e71cd59b104ddf02383c374<>res://.godot/imported/fence1_tileset.png-e17bbb4a03b053467cdd4cd0d68423dc.ctex::
 grass1_tileset.png::CompressedTexture2D::5348688873099449765::1780992349::1780992423::1::::<><><>0<>0<>d096aa6d43f28b4a1ad0b04782829210<>res://.godot/imported/grass1_tileset.png-9f0cfb888730e1a54739d6a21aa6c0f5.ctex::
 grass2_tileset.png::CompressedTexture2D::2171785424778671802::1780992349::1780992423::1::::<><><>0<>0<>b4afcd9ff810ad586a49a60bcb182e2c<>res://.godot/imported/grass2_tileset.png-6a0d13102051a0b3e604acf43f66e2ed.ctex::
 ledge.png::CompressedTexture2D::6748521121742246327::1780992349::1780992423::1::::<><><>0<>0<>9cb73ac0891a2e3b1e007371fbb9005e<>res://.godot/imported/ledge.png-132598492ded4527019b156ab8a7b4a4.ctex::
-::res://Assets/Trees/::1780992349
+::res://Assets/Trees/::1780992423
 tree1.png::CompressedTexture2D::8185281962712184614::1780992349::1780992423::1::::<><><>0<>0<>fb848a5451e67d72e6f19f6a10143ae5<>res://.godot/imported/tree1.png-49b0e888b11f3290c10feeb352f498d9.ctex::
-::res://Assets/UI/::1780992349
+::res://Assets/UI/::1780992423
 menu_box_1.png::CompressedTexture2D::1736666491958690189::1780992349::1780992423::1::::<><><>0<>0<>3538ce48039bcd44e8e1989b58701497<>res://.godot/imported/menu_box_1.png-161fec66f48283272be5c7ad23e0d172.ctex::
 pkmnfl.ttf::FontFile::8238119585116883014::1780992349::1780992423::1::::<><><>0<>0<>7c7cab36c63e1c79441a8ee3b6663d71<>res://.godot/imported/pkmnfl.ttf-b7bb575aeafdcb111044cb61caf3620b.fontdata::
 ui_arrow_left_right.png::CompressedTexture2D::6003045569764472265::1780992349::1780992423::1::::<><><>0<>0<>473c28bc227d31a48605c925a211dcee<>res://.godot/imported/ui_arrow_left_right.png-19c7e35e0823623e4c2d3d1a0ad7373a.ctex::
-::res://Assets/UI/Pokemon Party/::1780992350
+::res://Assets/UI/Pokemon Party/::1780992423
 exit_background_button.png::CompressedTexture2D::475326591623126440::1780992349::1780992423::1::::<><><>0<>0<>957b36d0f8f6467ae60de8573c7d648a<>res://.godot/imported/exit_background_button.png-e42f648e3e9de7304faabdf862dbf31a.ctex::
 gender_icons.png::CompressedTexture2D::4451283697923645187::1780992349::1780992423::1::::<><><>0<>0<>bfa7aa13c4b3c3ee59504e88bcebb491<>res://.godot/imported/gender_icons.png-140e66cf0b1160b556a8c09b0b385673.ctex::
 healthbar.png::CompressedTexture2D::3416528942288941332::1780992350::1780992423::1::::<><><>0<>0<>501f5b2a845d20bf6cbdb006fb70bbb3<>res://.godot/imported/healthbar.png-0c8d973c34bd1bd9f788ab127cadbf71.ctex::
 main_pokemon_background.png::CompressedTexture2D::5232340789971449724::1780992350::1780992423::1::::<><><>0<>0<>83fd933f7284abee3462c7cd95a421b4<>res://.godot/imported/main_pokemon_background.png-57065a3c8cd5d371d36a6698456779c0.ctex::
 party_background.png::CompressedTexture2D::1224638764341637899::1780992350::1780992423::1::::<><><>0<>0<>b497c5248f3d054c071ae1e4d9e0a163<>res://.godot/imported/party_background.png-d6838c533b1c50a7864a09e8f3ed7e2d.ctex::
 standby_pokemon_background.png::CompressedTexture2D::4408494794381340213::1780992350::1780992423::1::::<><><>0<>0<>a10f23e790216fda9fc8c3866af68be8<>res://.godot/imported/standby_pokemon_background.png-47010c18706e74b0a070cf49649a8cae.ctex::
-::res://Assets/Water/::1780992350
+::res://Assets/Water/::1780992423
 WaterTexture.tres::AnimatedTexture::-1::1780992399::0::1::::<><><>0<>0<><>::res://Assets/Water/water_tileset8.png<>res://Assets/Water/water_tileset2.png<>res://Assets/Water/water_tileset5.png<>res://Assets/Water/water_tileset6.png<>res://Assets/Water/water_tileset7.png<>res://Assets/Water/water_tileset1.png<>res://Assets/Water/water_tileset3.png<>res://Assets/Water/water_tileset4.png
 water_tileset1.png::CompressedTexture2D::1657067992185972849::1780992350::1780992423::1::::<><><>0<>0<>90683919db5b345a5f3d0606c5380934<>res://.godot/imported/water_tileset1.png-b92f5688417f4054457b319cf7f3e698.ctex::
 water_tileset2.png::CompressedTexture2D::5385462844996922790::1780992350::1780992423::1::::<><><>0<>0<>005bc3e4d0f5e637af4a85ef5633f7ae<>res://.godot/imported/water_tileset2.png-9116c3a543968269edcebd5f1b63157c.ctex::
@@ -235,5 +235,5 @@ water_tileset5.png::CompressedTexture2D::154819257455233445::1780992350::1780992
 water_tileset6.png::CompressedTexture2D::3091409459555429200::1780992350::1780992423::1::::<><><>0<>0<>830944ee36a73bf7eac5c5907727e9a8<>res://.godot/imported/water_tileset6.png-09bb60296e8f86deec4695aeaa5d3d69.ctex::
 water_tileset7.png::CompressedTexture2D::5451047848002850860::1780992350::1780992423::1::::<><><>0<>0<>81ef5c2300f35dfa3a34dfa9df5c1d6e<>res://.godot/imported/water_tileset7.png-525d2158d95114a01d3dd5ece87ad265.ctex::
 water_tileset8.png::CompressedTexture2D::3540697183176078792::1780992350::1780992423::1::::<><><>0<>0<>4eb7b2f6b934cbfcedf7c51e7391729c<>res://.godot/imported/water_tileset8.png-493328651ffb38273a62e79e9bd1d7a3.ctex::
-::res://Autoload/::1780992350
-utils.gd::GDScript::9078569949962858724::1780992399::0::1::::<>Node<><>0<>0<><>::
+::res://Autoload/::1780992422
+utils.gd::GDScript::9078569949962858724::1780996823::0::1::::<>Node<><>0<>0<><>::

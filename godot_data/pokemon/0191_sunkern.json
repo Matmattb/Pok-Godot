@@ -1,0 +1,224 @@
+{
+  "id": 191,
+  "name": "sunkern",
+  "name_fr": "Tournegrin",
+  "genus_fr": "Pokémon Graine",
+  "description_fr": "Il tombe du ciel sans crier gare en matinée. On en croise énormément l’année suivant un été froid.",
+  "types": [
+    "grass"
+  ],
+  "base_stats": {
+    "hp": 30,
+    "attack": 30,
+    "defense": 30,
+    "sp_attack": 30,
+    "sp_defense": 30,
+    "speed": 30
+  },
+  "height": 3,
+  "weight": 18,
+  "exp_yield": 36,
+  "exp_curve": "medium_slow",
+  "catch_rate": 235,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "growth"
+    },
+    {
+      "level": 4,
+      "move": "growth"
+    },
+    {
+      "level": 4,
+      "move": "ingrain"
+    },
+    {
+      "level": 5,
+      "move": "mega-drain"
+    },
+    {
+      "level": 6,
+      "move": "growth"
+    },
+    {
+      "level": 7,
+      "move": "absorb"
+    },
+    {
+      "level": 7,
+      "move": "grass-whistle"
+    },
+    {
+      "level": 9,
+      "move": "ingrain"
+    },
+    {
+      "level": 10,
+      "move": "mega-drain"
+    },
+    {
+      "level": 13,
+      "move": "mega-drain"
+    },
+    {
+      "level": 13,
+      "move": "leech-seed"
+    },
+    {
+      "level": 13,
+      "move": "grass-whistle"
+    },
+    {
+      "level": 16,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 17,
+      "move": "leech-seed"
+    },
+    {
+      "level": 18,
+      "move": "ingrain"
+    },
+    {
+      "level": 19,
+      "move": "sunny-day"
+    },
+    {
+      "level": 19,
+      "move": "worry-seed"
+    },
+    {
+      "level": 21,
+      "move": "endeavor"
+    },
+    {
+      "level": 22,
+      "move": "giga-drain"
+    },
+    {
+      "level": 25,
+      "move": "endeavor"
+    },
+    {
+      "level": 25,
+      "move": "worry-seed"
+    },
+    {
+      "level": 28,
+      "move": "synthesis"
+    },
+    {
+      "level": 29,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 30,
+      "move": "sunny-day"
+    },
+    {
+      "level": 31,
+      "move": "solar-beam"
+    },
+    {
+      "level": 31,
+      "move": "synthesis"
+    },
+    {
+      "level": 31,
+      "move": "natural-gift"
+    },
+    {
+      "level": 33,
+      "move": "synthesis"
+    },
+    {
+      "level": 34,
+      "move": "double-edge"
+    },
+    {
+      "level": 34,
+      "move": "solar-beam"
+    },
+    {
+      "level": 36,
+      "move": "sunny-day"
+    },
+    {
+      "level": 37,
+      "move": "double-edge"
+    },
+    {
+      "level": 37,
+      "move": "synthesis"
+    },
+    {
+      "level": 37,
+      "move": "sunny-day"
+    },
+    {
+      "level": 39,
+      "move": "seed-bomb"
+    },
+    {
+      "level": 40,
+      "move": "sunny-day"
+    },
+    {
+      "level": 41,
+      "move": "giga-drain"
+    },
+    {
+      "level": 42,
+      "move": "giga-drain"
+    },
+    {
+      "level": 43,
+      "move": "seed-bomb"
+    },
+    {
+      "level": 45,
+      "move": "seed-bomb"
+    },
+    {
+      "level": 46,
+      "move": "giga-drain"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 192,
+      "method": "item",
+      "condition": "sun-stone"
+    }
+  ],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll",
+    "solar-power"
+  ],
+  "hidden_ability": "early-bird",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0191.png",
+    "back": "res://assets/sprites/pokemon/back/0191.png",
+    "icon": "res://assets/sprites/pokemon/icon/0191.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0191.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0191.png"
+  }
+}

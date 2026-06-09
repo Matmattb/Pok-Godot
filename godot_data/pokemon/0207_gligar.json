@@ -1,0 +1,257 @@
+{
+  "id": 207,
+  "name": "gligar",
+  "name_fr": "Scorplane",
+  "genus_fr": "Pokémon Scorpivol",
+  "description_fr": "Il fend l’air et fond sur sa proie pour s’agripper à son visage et la frapper avec son dard.",
+  "types": [
+    "ground",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 75,
+    "defense": 105,
+    "sp_attack": 35,
+    "sp_defense": 65,
+    "speed": 85
+  },
+  "height": 11,
+  "weight": 648,
+  "exp_yield": 86,
+  "exp_curve": "medium_slow",
+  "catch_rate": 60,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 4,
+      "move": "sand-attack"
+    },
+    {
+      "level": 5,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 7,
+      "move": "harden"
+    },
+    {
+      "level": 9,
+      "move": "harden"
+    },
+    {
+      "level": 10,
+      "move": "knock-off"
+    },
+    {
+      "level": 11,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 12,
+      "move": "knock-off"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 13,
+      "move": "harden"
+    },
+    {
+      "level": 16,
+      "move": "quick-attack"
+    },
+    {
+      "level": 16,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 18,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 19,
+      "move": "feint-attack"
+    },
+    {
+      "level": 19,
+      "move": "mud-slap"
+    },
+    {
+      "level": 19,
+      "move": "poison-tail"
+    },
+    {
+      "level": 20,
+      "move": "quick-attack"
+    },
+    {
+      "level": 20,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 22,
+      "move": "acrobatics"
+    },
+    {
+      "level": 23,
+      "move": "feint-attack"
+    },
+    {
+      "level": 25,
+      "move": "slash"
+    },
+    {
+      "level": 27,
+      "move": "screech"
+    },
+    {
+      "level": 27,
+      "move": "slash"
+    },
+    {
+      "level": 27,
+      "move": "acrobatics"
+    },
+    {
+      "level": 28,
+      "move": "feint-attack"
+    },
+    {
+      "level": 30,
+      "move": "u-turn"
+    },
+    {
+      "level": 31,
+      "move": "screech"
+    },
+    {
+      "level": 31,
+      "move": "slash"
+    },
+    {
+      "level": 34,
+      "move": "swords-dance"
+    },
+    {
+      "level": 34,
+      "move": "slash"
+    },
+    {
+      "level": 34,
+      "move": "poison-jab"
+    },
+    {
+      "level": 35,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "slash"
+    },
+    {
+      "level": 38,
+      "move": "swords-dance"
+    },
+    {
+      "level": 38,
+      "move": "u-turn"
+    },
+    {
+      "level": 40,
+      "move": "x-scissor"
+    },
+    {
+      "level": 42,
+      "move": "u-turn"
+    },
+    {
+      "level": 42,
+      "move": "x-scissor"
+    },
+    {
+      "level": 43,
+      "move": "x-scissor"
+    },
+    {
+      "level": 44,
+      "move": "screech"
+    },
+    {
+      "level": 45,
+      "move": "guillotine"
+    },
+    {
+      "level": 45,
+      "move": "earthquake"
+    },
+    {
+      "level": 45,
+      "move": "crabhammer"
+    },
+    {
+      "level": 45,
+      "move": "sky-uppercut"
+    },
+    {
+      "level": 45,
+      "move": "x-scissor"
+    },
+    {
+      "level": 49,
+      "move": "guillotine"
+    },
+    {
+      "level": 50,
+      "move": "swords-dance"
+    },
+    {
+      "level": 52,
+      "move": "guillotine"
+    },
+    {
+      "level": 55,
+      "move": "guillotine"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 472,
+      "method": "held_item",
+      "condition": "razor-fang"
+    }
+  ],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "hyper-cutter",
+    "sand-veil"
+  ],
+  "hidden_ability": "immunity",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0207.png",
+    "back": "res://assets/sprites/pokemon/back/0207.png",
+    "icon": "res://assets/sprites/pokemon/icon/0207.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0207.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0207.png"
+  }
+}

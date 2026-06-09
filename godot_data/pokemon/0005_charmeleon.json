@@ -1,0 +1,240 @@
+{
+  "id": 5,
+  "name": "charmeleon",
+  "name_fr": "Reptincel",
+  "genus_fr": "Pokémon Flamme",
+  "description_fr": "La nuit, la queue ardente du Reptincel brille comme une étoile dans son repaire montagneux.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 58,
+    "attack": 64,
+    "defense": 58,
+    "sp_attack": 80,
+    "sp_defense": 65,
+    "speed": 80
+  },
+  "height": 11,
+  "weight": 190,
+  "exp_yield": 142,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "smokescreen"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 9,
+      "move": "ember"
+    },
+    {
+      "level": 9,
+      "move": "smokescreen"
+    },
+    {
+      "level": 10,
+      "move": "smokescreen"
+    },
+    {
+      "level": 12,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 13,
+      "move": "ember"
+    },
+    {
+      "level": 13,
+      "move": "smokescreen"
+    },
+    {
+      "level": 13,
+      "move": "metal-claw"
+    },
+    {
+      "level": 15,
+      "move": "leer"
+    },
+    {
+      "level": 17,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 19,
+      "move": "fire-fang"
+    },
+    {
+      "level": 20,
+      "move": "rage"
+    },
+    {
+      "level": 20,
+      "move": "smokescreen"
+    },
+    {
+      "level": 20,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 21,
+      "move": "scary-face"
+    },
+    {
+      "level": 24,
+      "move": "rage"
+    },
+    {
+      "level": 24,
+      "move": "slash"
+    },
+    {
+      "level": 26,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 27,
+      "move": "scary-face"
+    },
+    {
+      "level": 28,
+      "move": "fire-fang"
+    },
+    {
+      "level": 30,
+      "move": "flamethrower"
+    },
+    {
+      "level": 32,
+      "move": "slash"
+    },
+    {
+      "level": 32,
+      "move": "flame-burst"
+    },
+    {
+      "level": 33,
+      "move": "fire-spin"
+    },
+    {
+      "level": 33,
+      "move": "slash"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 37,
+      "move": "scary-face"
+    },
+    {
+      "level": 39,
+      "move": "flamethrower"
+    },
+    {
+      "level": 39,
+      "move": "slash"
+    },
+    {
+      "level": 41,
+      "move": "slash"
+    },
+    {
+      "level": 42,
+      "move": "flamethrower"
+    },
+    {
+      "level": 42,
+      "move": "fire-spin"
+    },
+    {
+      "level": 43,
+      "move": "flamethrower"
+    },
+    {
+      "level": 43,
+      "move": "fire-spin"
+    },
+    {
+      "level": 46,
+      "move": "flamethrower"
+    },
+    {
+      "level": 48,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 48,
+      "move": "inferno"
+    },
+    {
+      "level": 50,
+      "move": "fire-spin"
+    },
+    {
+      "level": 54,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 54,
+      "move": "inferno"
+    },
+    {
+      "level": 55,
+      "move": "fire-spin"
+    },
+    {
+      "level": 56,
+      "move": "fire-spin"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 6,
+      "method": "level",
+      "condition": 36
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "dragon"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "blaze"
+  ],
+  "hidden_ability": "solar-power",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0005.png",
+    "back": "res://assets/sprites/pokemon/back/0005.png",
+    "icon": "res://assets/sprites/pokemon/icon/0005.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0005.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0005.png"
+  }
+}

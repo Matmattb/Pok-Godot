@@ -1,0 +1,285 @@
+{
+  "id": 117,
+  "name": "seadra",
+  "name_fr": "Hypocéan",
+  "genus_fr": "Pokémon Dragon",
+  "description_fr": "Son épine dorsale le protège. Ses os et ses nageoires sont très prisés en médecine traditionnelle.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 65,
+    "defense": 95,
+    "sp_attack": 95,
+    "sp_defense": 45,
+    "speed": 85
+  },
+  "height": 12,
+  "weight": 250,
+  "exp_yield": 154,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 1,
+      "move": "smokescreen"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "twister"
+    },
+    {
+      "level": 1,
+      "move": "clear-smog"
+    },
+    {
+      "level": 4,
+      "move": "smokescreen"
+    },
+    {
+      "level": 5,
+      "move": "smokescreen"
+    },
+    {
+      "level": 6,
+      "move": "smokescreen"
+    },
+    {
+      "level": 8,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "smokescreen"
+    },
+    {
+      "level": 9,
+      "move": "leer"
+    },
+    {
+      "level": 9,
+      "move": "water-gun"
+    },
+    {
+      "level": 11,
+      "move": "water-gun"
+    },
+    {
+      "level": 11,
+      "move": "bubble"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 14,
+      "move": "focus-energy"
+    },
+    {
+      "level": 15,
+      "move": "leer"
+    },
+    {
+      "level": 15,
+      "move": "focus-energy"
+    },
+    {
+      "level": 17,
+      "move": "twister"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 19,
+      "move": "smokescreen"
+    },
+    {
+      "level": 20,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 21,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 22,
+      "move": "water-gun"
+    },
+    {
+      "level": 23,
+      "move": "agility"
+    },
+    {
+      "level": 24,
+      "move": "leer"
+    },
+    {
+      "level": 24,
+      "move": "focus-energy"
+    },
+    {
+      "level": 25,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 26,
+      "move": "focus-energy"
+    },
+    {
+      "level": 26,
+      "move": "twister"
+    },
+    {
+      "level": 27,
+      "move": "waterfall"
+    },
+    {
+      "level": 29,
+      "move": "twister"
+    },
+    {
+      "level": 30,
+      "move": "water-gun"
+    },
+    {
+      "level": 30,
+      "move": "agility"
+    },
+    {
+      "level": 30,
+      "move": "brine"
+    },
+    {
+      "level": 31,
+      "move": "brine"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 37,
+      "move": "water-pulse"
+    },
+    {
+      "level": 37,
+      "move": "laser-focus"
+    },
+    {
+      "level": 38,
+      "move": "agility"
+    },
+    {
+      "level": 40,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 40,
+      "move": "agility"
+    },
+    {
+      "level": 41,
+      "move": "agility"
+    },
+    {
+      "level": 42,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 44,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 45,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 48,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 51,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 57,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 58,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 60,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 62,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 65,
+      "move": "rain-dance"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 230,
+      "method": "held_item",
+      "condition": "dragon-scale"
+    }
+  ],
+  "egg_groups": [
+    "water1",
+    "dragon"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "poison-point",
+    "sniper"
+  ],
+  "hidden_ability": "damp",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0117.png",
+    "back": "res://assets/sprites/pokemon/back/0117.png",
+    "icon": "res://assets/sprites/pokemon/icon/0117.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0117.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0117.png"
+  }
+}

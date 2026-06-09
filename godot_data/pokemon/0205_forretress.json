@@ -1,0 +1,318 @@
+{
+  "id": 205,
+  "name": "forretress",
+  "name_fr": "Foretress",
+  "genus_fr": "Pokémon Ver Caché",
+  "description_fr": "Il est prisonnier d’une coquille d’acier. Ses yeux vigilants sont la seule partie visible de son corps.",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "base_stats": {
+    "hp": 75,
+    "attack": 90,
+    "defense": 140,
+    "sp_attack": 60,
+    "sp_defense": 60,
+    "speed": 40
+  },
+  "height": 12,
+  "weight": 1258,
+  "exp_yield": 163,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "mirror-shot"
+    },
+    {
+      "level": 0,
+      "move": "autotomize"
+    },
+    {
+      "level": 0,
+      "move": "heavy-slam"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "take-down"
+    },
+    {
+      "level": 1,
+      "move": "self-destruct"
+    },
+    {
+      "level": 1,
+      "move": "protect"
+    },
+    {
+      "level": 1,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 1,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 1,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 1,
+      "move": "mirror-shot"
+    },
+    {
+      "level": 1,
+      "move": "bug-bite"
+    },
+    {
+      "level": 1,
+      "move": "autotomize"
+    },
+    {
+      "level": 1,
+      "move": "heavy-slam"
+    },
+    {
+      "level": 6,
+      "move": "self-destruct"
+    },
+    {
+      "level": 8,
+      "move": "self-destruct"
+    },
+    {
+      "level": 9,
+      "move": "take-down"
+    },
+    {
+      "level": 9,
+      "move": "bug-bite"
+    },
+    {
+      "level": 12,
+      "move": "take-down"
+    },
+    {
+      "level": 12,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 15,
+      "move": "take-down"
+    },
+    {
+      "level": 17,
+      "move": "bide"
+    },
+    {
+      "level": 17,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 20,
+      "move": "reflect"
+    },
+    {
+      "level": 20,
+      "move": "bide"
+    },
+    {
+      "level": 20,
+      "move": "rollout"
+    },
+    {
+      "level": 20,
+      "move": "natural-gift"
+    },
+    {
+      "level": 22,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 23,
+      "move": "curse"
+    },
+    {
+      "level": 23,
+      "move": "spikes"
+    },
+    {
+      "level": 23,
+      "move": "rollout"
+    },
+    {
+      "level": 23,
+      "move": "natural-gift"
+    },
+    {
+      "level": 28,
+      "move": "spikes"
+    },
+    {
+      "level": 28,
+      "move": "payback"
+    },
+    {
+      "level": 29,
+      "move": "bide"
+    },
+    {
+      "level": 31,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 31,
+      "move": "mirror-shot"
+    },
+    {
+      "level": 32,
+      "move": "payback"
+    },
+    {
+      "level": 32,
+      "move": "autotomize"
+    },
+    {
+      "level": 33,
+      "move": "explosion"
+    },
+    {
+      "level": 33,
+      "move": "payback"
+    },
+    {
+      "level": 36,
+      "move": "explosion"
+    },
+    {
+      "level": 36,
+      "move": "payback"
+    },
+    {
+      "level": 38,
+      "move": "explosion"
+    },
+    {
+      "level": 38,
+      "move": "iron-defense"
+    },
+    {
+      "level": 39,
+      "move": "explosion"
+    },
+    {
+      "level": 42,
+      "move": "explosion"
+    },
+    {
+      "level": 42,
+      "move": "iron-defense"
+    },
+    {
+      "level": 45,
+      "move": "iron-defense"
+    },
+    {
+      "level": 45,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 46,
+      "move": "iron-defense"
+    },
+    {
+      "level": 46,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 49,
+      "move": "spikes"
+    },
+    {
+      "level": 50,
+      "move": "double-edge"
+    },
+    {
+      "level": 50,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 55,
+      "move": "double-edge"
+    },
+    {
+      "level": 56,
+      "move": "double-edge"
+    },
+    {
+      "level": 56,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 57,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 59,
+      "move": "double-edge"
+    },
+    {
+      "level": 60,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 60,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 62,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 62,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 64,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 64,
+      "move": "heavy-slam"
+    },
+    {
+      "level": 67,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 70,
+      "move": "heavy-slam"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "sturdy"
+  ],
+  "hidden_ability": "overcoat",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0205.png",
+    "back": "res://assets/sprites/pokemon/back/0205.png",
+    "icon": "res://assets/sprites/pokemon/icon/0205.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0205.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0205.png"
+  }
+}

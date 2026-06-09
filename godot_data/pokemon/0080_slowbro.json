@@ -1,0 +1,344 @@
+{
+  "id": 80,
+  "name": "slowbro",
+  "name_fr": "Flagadoss",
+  "genus_fr": "Pokémon Symbiose",
+  "description_fr": "Ce grand benêt connaît des éclairs de lucidité lorsque le Kokiyas de sa queue se met à mordre.",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 95,
+    "attack": 75,
+    "defense": 110,
+    "sp_attack": 100,
+    "sp_defense": 80,
+    "speed": 30
+  },
+  "height": 16,
+  "weight": 785,
+  "exp_yield": 172,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "withdraw"
+    },
+    {
+      "level": 1,
+      "move": "stomp"
+    },
+    {
+      "level": 1,
+      "move": "headbutt"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 1,
+      "move": "curse"
+    },
+    {
+      "level": 1,
+      "move": "yawn"
+    },
+    {
+      "level": 1,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "growl"
+    },
+    {
+      "level": 9,
+      "move": "water-gun"
+    },
+    {
+      "level": 9,
+      "move": "yawn"
+    },
+    {
+      "level": 11,
+      "move": "water-gun"
+    },
+    {
+      "level": 12,
+      "move": "water-gun"
+    },
+    {
+      "level": 12,
+      "move": "confusion"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 14,
+      "move": "confusion"
+    },
+    {
+      "level": 15,
+      "move": "disable"
+    },
+    {
+      "level": 15,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "confusion"
+    },
+    {
+      "level": 17,
+      "move": "confusion"
+    },
+    {
+      "level": 18,
+      "move": "disable"
+    },
+    {
+      "level": 18,
+      "move": "confusion"
+    },
+    {
+      "level": 18,
+      "move": "water-pulse"
+    },
+    {
+      "level": 19,
+      "move": "disable"
+    },
+    {
+      "level": 20,
+      "move": "disable"
+    },
+    {
+      "level": 20,
+      "move": "confusion"
+    },
+    {
+      "level": 21,
+      "move": "headbutt"
+    },
+    {
+      "level": 22,
+      "move": "headbutt"
+    },
+    {
+      "level": 23,
+      "move": "headbutt"
+    },
+    {
+      "level": 24,
+      "move": "disable"
+    },
+    {
+      "level": 24,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 25,
+      "move": "headbutt"
+    },
+    {
+      "level": 27,
+      "move": "growl"
+    },
+    {
+      "level": 27,
+      "move": "amnesia"
+    },
+    {
+      "level": 28,
+      "move": "water-pulse"
+    },
+    {
+      "level": 29,
+      "move": "headbutt"
+    },
+    {
+      "level": 29,
+      "move": "disable"
+    },
+    {
+      "level": 29,
+      "move": "water-pulse"
+    },
+    {
+      "level": 30,
+      "move": "surf"
+    },
+    {
+      "level": 30,
+      "move": "rest"
+    },
+    {
+      "level": 32,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 33,
+      "move": "water-gun"
+    },
+    {
+      "level": 33,
+      "move": "slack-off"
+    },
+    {
+      "level": 34,
+      "move": "headbutt"
+    },
+    {
+      "level": 34,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 36,
+      "move": "surf"
+    },
+    {
+      "level": 36,
+      "move": "psychic"
+    },
+    {
+      "level": 36,
+      "move": "amnesia"
+    },
+    {
+      "level": 36,
+      "move": "slack-off"
+    },
+    {
+      "level": 37,
+      "move": "withdraw"
+    },
+    {
+      "level": 41,
+      "move": "psych-up"
+    },
+    {
+      "level": 41,
+      "move": "slack-off"
+    },
+    {
+      "level": 43,
+      "move": "amnesia"
+    },
+    {
+      "level": 44,
+      "move": "psychic"
+    },
+    {
+      "level": 44,
+      "move": "amnesia"
+    },
+    {
+      "level": 46,
+      "move": "amnesia"
+    },
+    {
+      "level": 46,
+      "move": "rain-dance"
+    },
+    {
+      "level": 47,
+      "move": "amnesia"
+    },
+    {
+      "level": 49,
+      "move": "psychic"
+    },
+    {
+      "level": 51,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 54,
+      "move": "psychic"
+    },
+    {
+      "level": 55,
+      "move": "psychic"
+    },
+    {
+      "level": 55,
+      "move": "rain-dance"
+    },
+    {
+      "level": 55,
+      "move": "psych-up"
+    },
+    {
+      "level": 61,
+      "move": "rain-dance"
+    },
+    {
+      "level": 62,
+      "move": "amnesia"
+    },
+    {
+      "level": 62,
+      "move": "psych-up"
+    },
+    {
+      "level": 67,
+      "move": "psych-up"
+    },
+    {
+      "level": 68,
+      "move": "heal-pulse"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "oblivious",
+    "own-tempo"
+  ],
+  "hidden_ability": "regenerator",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0080.png",
+    "back": "res://assets/sprites/pokemon/back/0080.png",
+    "icon": "res://assets/sprites/pokemon/icon/0080.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0080.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0080.png"
+  }
+}

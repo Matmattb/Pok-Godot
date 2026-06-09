@@ -1,0 +1,178 @@
+{
+  "id": 71,
+  "name": "victreebel",
+  "name_fr": "Empiflor",
+  "genus_fr": "Pokémon Carnivore",
+  "description_fr": "Sa bouche sécrète un fluide à l’odeur de miel, qui s’avère être un acide extrêmement corrosif.",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 105,
+    "defense": 65,
+    "sp_attack": 100,
+    "sp_defense": 70,
+    "speed": 70
+  },
+  "height": 17,
+  "weight": 155,
+  "exp_yield": 221,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "leaf-storm"
+    },
+    {
+      "level": 0,
+      "move": "leaf-tornado"
+    },
+    {
+      "level": 1,
+      "move": "swords-dance"
+    },
+    {
+      "level": 1,
+      "move": "slam"
+    },
+    {
+      "level": 1,
+      "move": "vine-whip"
+    },
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 1,
+      "move": "growth"
+    },
+    {
+      "level": 1,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 1,
+      "move": "poison-powder"
+    },
+    {
+      "level": 1,
+      "move": "stun-spore"
+    },
+    {
+      "level": 1,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 1,
+      "move": "leech-life"
+    },
+    {
+      "level": 1,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 1,
+      "move": "stockpile"
+    },
+    {
+      "level": 1,
+      "move": "spit-up"
+    },
+    {
+      "level": 1,
+      "move": "swallow"
+    },
+    {
+      "level": 1,
+      "move": "knock-off"
+    },
+    {
+      "level": 1,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 1,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 1,
+      "move": "poison-jab"
+    },
+    {
+      "level": 1,
+      "move": "power-whip"
+    },
+    {
+      "level": 1,
+      "move": "clear-smog"
+    },
+    {
+      "level": 1,
+      "move": "leaf-tornado"
+    },
+    {
+      "level": 13,
+      "move": "wrap"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 18,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 27,
+      "move": "leaf-tornado"
+    },
+    {
+      "level": 32,
+      "move": "leaf-storm"
+    },
+    {
+      "level": 44,
+      "move": "leaf-blade"
+    },
+    {
+      "level": 47,
+      "move": "leaf-blade"
+    },
+    {
+      "level": 47,
+      "move": "leaf-storm"
+    },
+    {
+      "level": 54,
+      "move": "power-whip"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hidden_ability": "gluttony",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0071.png",
+    "back": "res://assets/sprites/pokemon/back/0071.png",
+    "icon": "res://assets/sprites/pokemon/icon/0071.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0071.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0071.png"
+  }
+}

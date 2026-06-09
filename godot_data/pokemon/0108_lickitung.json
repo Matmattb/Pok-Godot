@@ -1,0 +1,324 @@
+{
+  "id": 108,
+  "name": "lickitung",
+  "name_fr": "Excelangue",
+  "genus_fr": "Pokémon Lécheur",
+  "description_fr": "Quand il déploie sa langue de près de deux mètres, sa queue s’agite. Elles seraient reliées entre elles.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 55,
+    "defense": 75,
+    "sp_attack": 60,
+    "sp_defense": 75,
+    "speed": 30
+  },
+  "height": 12,
+  "weight": 655,
+  "exp_yield": 77,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 5,
+      "move": "wrap"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "rest"
+    },
+    {
+      "level": 6,
+      "move": "rollout"
+    },
+    {
+      "level": 7,
+      "move": "stomp"
+    },
+    {
+      "level": 7,
+      "move": "supersonic"
+    },
+    {
+      "level": 9,
+      "move": "defense-curl"
+    },
+    {
+      "level": 10,
+      "move": "acid"
+    },
+    {
+      "level": 11,
+      "move": "bulldoze"
+    },
+    {
+      "level": 12,
+      "move": "supersonic"
+    },
+    {
+      "level": 12,
+      "move": "defense-curl"
+    },
+    {
+      "level": 13,
+      "move": "defense-curl"
+    },
+    {
+      "level": 13,
+      "move": "knock-off"
+    },
+    {
+      "level": 15,
+      "move": "stomp"
+    },
+    {
+      "level": 15,
+      "move": "disable"
+    },
+    {
+      "level": 17,
+      "move": "wrap"
+    },
+    {
+      "level": 18,
+      "move": "wrap"
+    },
+    {
+      "level": 18,
+      "move": "knock-off"
+    },
+    {
+      "level": 18,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 19,
+      "move": "stomp"
+    },
+    {
+      "level": 20,
+      "move": "disable"
+    },
+    {
+      "level": 21,
+      "move": "stomp"
+    },
+    {
+      "level": 23,
+      "move": "stomp"
+    },
+    {
+      "level": 23,
+      "move": "defense-curl"
+    },
+    {
+      "level": 24,
+      "move": "disable"
+    },
+    {
+      "level": 25,
+      "move": "bind"
+    },
+    {
+      "level": 25,
+      "move": "wrap"
+    },
+    {
+      "level": 25,
+      "move": "double-edge"
+    },
+    {
+      "level": 25,
+      "move": "disable"
+    },
+    {
+      "level": 29,
+      "move": "slam"
+    },
+    {
+      "level": 29,
+      "move": "wrap"
+    },
+    {
+      "level": 30,
+      "move": "slam"
+    },
+    {
+      "level": 30,
+      "move": "stomp"
+    },
+    {
+      "level": 31,
+      "move": "slam"
+    },
+    {
+      "level": 31,
+      "move": "disable"
+    },
+    {
+      "level": 33,
+      "move": "rollout"
+    },
+    {
+      "level": 34,
+      "move": "disable"
+    },
+    {
+      "level": 34,
+      "move": "rollout"
+    },
+    {
+      "level": 35,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "knock-off"
+    },
+    {
+      "level": 37,
+      "move": "slam"
+    },
+    {
+      "level": 37,
+      "move": "me-first"
+    },
+    {
+      "level": 37,
+      "move": "chip-away"
+    },
+    {
+      "level": 39,
+      "move": "screech"
+    },
+    {
+      "level": 40,
+      "move": "slam"
+    },
+    {
+      "level": 40,
+      "move": "thrash"
+    },
+    {
+      "level": 41,
+      "move": "refresh"
+    },
+    {
+      "level": 41,
+      "move": "me-first"
+    },
+    {
+      "level": 42,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "giga-impact"
+    },
+    {
+      "level": 45,
+      "move": "screech"
+    },
+    {
+      "level": 45,
+      "move": "refresh"
+    },
+    {
+      "level": 45,
+      "move": "power-whip"
+    },
+    {
+      "level": 48,
+      "move": "slam"
+    },
+    {
+      "level": 49,
+      "move": "screech"
+    },
+    {
+      "level": 49,
+      "move": "power-whip"
+    },
+    {
+      "level": 51,
+      "move": "refresh"
+    },
+    {
+      "level": 53,
+      "move": "wring-out"
+    },
+    {
+      "level": 53,
+      "move": "power-whip"
+    },
+    {
+      "level": 54,
+      "move": "power-whip"
+    },
+    {
+      "level": 57,
+      "move": "wring-out"
+    },
+    {
+      "level": 60,
+      "move": "belly-drum"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 463,
+      "method": "move",
+      "condition": "rollout"
+    }
+  ],
+  "egg_groups": [
+    "monster"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "own-tempo",
+    "oblivious"
+  ],
+  "hidden_ability": "cloud-nine",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0108.png",
+    "back": "res://assets/sprites/pokemon/back/0108.png",
+    "icon": "res://assets/sprites/pokemon/icon/0108.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0108.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0108.png"
+  }
+}

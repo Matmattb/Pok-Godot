@@ -1,0 +1,298 @@
+{
+  "id": 215,
+  "name": "sneasel",
+  "name_fr": "Farfuret",
+  "genus_fr": "Pokémon Grifacérée",
+  "description_fr": "Ce Pokémon rusé agit parfois en équipe pour voler des œufs, l’un d’entre eux faisant diversion.",
+  "types": [
+    "dark",
+    "ice"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 95,
+    "defense": 55,
+    "sp_attack": 35,
+    "sp_defense": 75,
+    "speed": 115
+  },
+  "height": 9,
+  "weight": 280,
+  "exp_yield": 86,
+  "exp_curve": "medium_slow",
+  "catch_rate": 60,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "taunt"
+    },
+    {
+      "level": 6,
+      "move": "taunt"
+    },
+    {
+      "level": 6,
+      "move": "ice-shard"
+    },
+    {
+      "level": 8,
+      "move": "quick-attack"
+    },
+    {
+      "level": 9,
+      "move": "quick-attack"
+    },
+    {
+      "level": 10,
+      "move": "screech"
+    },
+    {
+      "level": 10,
+      "move": "feint-attack"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 12,
+      "move": "quick-attack"
+    },
+    {
+      "level": 14,
+      "move": "feint-attack"
+    },
+    {
+      "level": 14,
+      "move": "icy-wind"
+    },
+    {
+      "level": 15,
+      "move": "screech"
+    },
+    {
+      "level": 16,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 17,
+      "move": "screech"
+    },
+    {
+      "level": 18,
+      "move": "slash"
+    },
+    {
+      "level": 18,
+      "move": "metal-claw"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 21,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 22,
+      "move": "feint-attack"
+    },
+    {
+      "level": 22,
+      "move": "metal-claw"
+    },
+    {
+      "level": 24,
+      "move": "agility"
+    },
+    {
+      "level": 24,
+      "move": "icy-wind"
+    },
+    {
+      "level": 25,
+      "move": "feint-attack"
+    },
+    {
+      "level": 25,
+      "move": "poison-jab"
+    },
+    {
+      "level": 25,
+      "move": "hone-claws"
+    },
+    {
+      "level": 28,
+      "move": "icy-wind"
+    },
+    {
+      "level": 28,
+      "move": "beat-up"
+    },
+    {
+      "level": 29,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 30,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 32,
+      "move": "screech"
+    },
+    {
+      "level": 33,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 34,
+      "move": "swords-dance"
+    },
+    {
+      "level": 35,
+      "move": "slash"
+    },
+    {
+      "level": 35,
+      "move": "hone-claws"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 36,
+      "move": "hone-claws"
+    },
+    {
+      "level": 38,
+      "move": "slash"
+    },
+    {
+      "level": 38,
+      "move": "beat-up"
+    },
+    {
+      "level": 40,
+      "move": "snatch"
+    },
+    {
+      "level": 41,
+      "move": "agility"
+    },
+    {
+      "level": 42,
+      "move": "metal-claw"
+    },
+    {
+      "level": 42,
+      "move": "beat-up"
+    },
+    {
+      "level": 43,
+      "move": "blizzard"
+    },
+    {
+      "level": 43,
+      "move": "icy-wind"
+    },
+    {
+      "level": 44,
+      "move": "punishment"
+    },
+    {
+      "level": 47,
+      "move": "ice-shard"
+    },
+    {
+      "level": 48,
+      "move": "agility"
+    },
+    {
+      "level": 49,
+      "move": "slash"
+    },
+    {
+      "level": 49,
+      "move": "metal-claw"
+    },
+    {
+      "level": 49,
+      "move": "ice-shard"
+    },
+    {
+      "level": 50,
+      "move": "slash"
+    },
+    {
+      "level": 51,
+      "move": "ice-shard"
+    },
+    {
+      "level": 54,
+      "move": "screech"
+    },
+    {
+      "level": 57,
+      "move": "beat-up"
+    },
+    {
+      "level": 60,
+      "move": "slash"
+    },
+    {
+      "level": 64,
+      "move": "metal-claw"
+    },
+    {
+      "level": 65,
+      "move": "metal-claw"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 461,
+      "method": "held_item",
+      "condition": "razor-claw"
+    },
+    {
+      "into": 903,
+      "method": "held_item",
+      "condition": "razor-claw"
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "inner-focus",
+    "keen-eye"
+  ],
+  "hidden_ability": "pickpocket",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0215.png",
+    "back": "res://assets/sprites/pokemon/back/0215.png",
+    "icon": "res://assets/sprites/pokemon/icon/0215.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0215.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0215.png"
+  }
+}

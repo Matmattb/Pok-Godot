@@ -1,0 +1,302 @@
+{
+  "id": 105,
+  "name": "marowak",
+  "name_fr": "Ossatueur",
+  "genus_fr": "Pokémon Gard’Os",
+  "description_fr": "Ce Pokémon sauvage possède des os depuis sa naissance. Il s’en sert pour combattre avec dextérité.",
+  "types": [
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 80,
+    "defense": 110,
+    "sp_attack": 50,
+    "sp_defense": 80,
+    "speed": 45
+  },
+  "height": 10,
+  "weight": 450,
+  "exp_yield": 149,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "swords-dance"
+    },
+    {
+      "level": 1,
+      "move": "swords-dance"
+    },
+    {
+      "level": 1,
+      "move": "headbutt"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "bone-club"
+    },
+    {
+      "level": 1,
+      "move": "mud-slap"
+    },
+    {
+      "level": 1,
+      "move": "false-swipe"
+    },
+    {
+      "level": 2,
+      "move": "tail-whip"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 6,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "bone-club"
+    },
+    {
+      "level": 9,
+      "move": "bone-club"
+    },
+    {
+      "level": 10,
+      "move": "bone-club"
+    },
+    {
+      "level": 11,
+      "move": "headbutt"
+    },
+    {
+      "level": 12,
+      "move": "headbutt"
+    },
+    {
+      "level": 12,
+      "move": "bone-club"
+    },
+    {
+      "level": 13,
+      "move": "headbutt"
+    },
+    {
+      "level": 13,
+      "move": "tail-whip"
+    },
+    {
+      "level": 13,
+      "move": "leer"
+    },
+    {
+      "level": 14,
+      "move": "headbutt"
+    },
+    {
+      "level": 16,
+      "move": "retaliate"
+    },
+    {
+      "level": 17,
+      "move": "leer"
+    },
+    {
+      "level": 17,
+      "move": "focus-energy"
+    },
+    {
+      "level": 18,
+      "move": "headbutt"
+    },
+    {
+      "level": 18,
+      "move": "rage"
+    },
+    {
+      "level": 20,
+      "move": "fling"
+    },
+    {
+      "level": 21,
+      "move": "focus-energy"
+    },
+    {
+      "level": 21,
+      "move": "bonemerang"
+    },
+    {
+      "level": 23,
+      "move": "rage"
+    },
+    {
+      "level": 24,
+      "move": "focus-energy"
+    },
+    {
+      "level": 24,
+      "move": "stomping-tantrum"
+    },
+    {
+      "level": 25,
+      "move": "leer"
+    },
+    {
+      "level": 25,
+      "move": "bonemerang"
+    },
+    {
+      "level": 26,
+      "move": "bonemerang"
+    },
+    {
+      "level": 27,
+      "move": "false-swipe"
+    },
+    {
+      "level": 31,
+      "move": "bone-rush"
+    },
+    {
+      "level": 32,
+      "move": "rage"
+    },
+    {
+      "level": 33,
+      "move": "thrash"
+    },
+    {
+      "level": 33,
+      "move": "focus-energy"
+    },
+    {
+      "level": 36,
+      "move": "thrash"
+    },
+    {
+      "level": 36,
+      "move": "focus-energy"
+    },
+    {
+      "level": 37,
+      "move": "fling"
+    },
+    {
+      "level": 39,
+      "move": "false-swipe"
+    },
+    {
+      "level": 41,
+      "move": "thrash"
+    },
+    {
+      "level": 42,
+      "move": "endeavor"
+    },
+    {
+      "level": 43,
+      "move": "bone-rush"
+    },
+    {
+      "level": 43,
+      "move": "stomping-tantrum"
+    },
+    {
+      "level": 46,
+      "move": "thrash"
+    },
+    {
+      "level": 48,
+      "move": "double-edge"
+    },
+    {
+      "level": 48,
+      "move": "bonemerang"
+    },
+    {
+      "level": 49,
+      "move": "endeavor"
+    },
+    {
+      "level": 53,
+      "move": "double-edge"
+    },
+    {
+      "level": 53,
+      "move": "bone-rush"
+    },
+    {
+      "level": 54,
+      "move": "thrash"
+    },
+    {
+      "level": 55,
+      "move": "rage"
+    },
+    {
+      "level": 59,
+      "move": "retaliate"
+    },
+    {
+      "level": 60,
+      "move": "double-edge"
+    },
+    {
+      "level": 61,
+      "move": "double-edge"
+    },
+    {
+      "level": 65,
+      "move": "bone-rush"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "rock-head",
+    "lightning-rod"
+  ],
+  "hidden_ability": "battle-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0105.png",
+    "back": "res://assets/sprites/pokemon/back/0105.png",
+    "icon": "res://assets/sprites/pokemon/icon/0105.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0105.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0105.png"
+  }
+}

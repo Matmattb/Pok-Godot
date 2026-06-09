@@ -1,0 +1,298 @@
+{
+  "id": 144,
+  "name": "articuno",
+  "name_fr": "Artikodin",
+  "genus_fr": "Pokémon Glaciaire",
+  "description_fr": "Un Pokémon Oiseau légendaire. Il peut provoquer des blizzards en gelant l’humidité de l’air.",
+  "types": [
+    "ice",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 85,
+    "defense": 100,
+    "sp_attack": 95,
+    "sp_defense": 125,
+    "speed": 85
+  },
+  "height": 17,
+  "weight": 554,
+  "exp_yield": 261,
+  "exp_curve": "slow",
+  "catch_rate": 3,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "mist"
+    },
+    {
+      "level": 1,
+      "move": "ice-beam"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "powder-snow"
+    },
+    {
+      "level": 1,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 1,
+      "move": "roost"
+    },
+    {
+      "level": 1,
+      "move": "tailwind"
+    },
+    {
+      "level": 1,
+      "move": "ice-shard"
+    },
+    {
+      "level": 1,
+      "move": "hurricane"
+    },
+    {
+      "level": 1,
+      "move": "freeze-dry"
+    },
+    {
+      "level": 5,
+      "move": "powder-snow"
+    },
+    {
+      "level": 8,
+      "move": "mist"
+    },
+    {
+      "level": 10,
+      "move": "reflect"
+    },
+    {
+      "level": 13,
+      "move": "mist"
+    },
+    {
+      "level": 15,
+      "move": "ice-shard"
+    },
+    {
+      "level": 16,
+      "move": "leer"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 22,
+      "move": "mind-reader"
+    },
+    {
+      "level": 24,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 25,
+      "move": "ancient-power"
+    },
+    {
+      "level": 29,
+      "move": "ancient-power"
+    },
+    {
+      "level": 30,
+      "move": "tailwind"
+    },
+    {
+      "level": 32,
+      "move": "ice-beam"
+    },
+    {
+      "level": 35,
+      "move": "freeze-dry"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 37,
+      "move": "mind-reader"
+    },
+    {
+      "level": 40,
+      "move": "agility"
+    },
+    {
+      "level": 40,
+      "move": "roost"
+    },
+    {
+      "level": 43,
+      "move": "ice-beam"
+    },
+    {
+      "level": 43,
+      "move": "freeze-dry"
+    },
+    {
+      "level": 45,
+      "move": "ice-beam"
+    },
+    {
+      "level": 48,
+      "move": "reflect"
+    },
+    {
+      "level": 49,
+      "move": "ice-beam"
+    },
+    {
+      "level": 50,
+      "move": "reflect"
+    },
+    {
+      "level": 50,
+      "move": "hail"
+    },
+    {
+      "level": 50,
+      "move": "snowscape"
+    },
+    {
+      "level": 51,
+      "move": "blizzard"
+    },
+    {
+      "level": 55,
+      "move": "agility"
+    },
+    {
+      "level": 55,
+      "move": "hurricane"
+    },
+    {
+      "level": 56,
+      "move": "roost"
+    },
+    {
+      "level": 57,
+      "move": "hail"
+    },
+    {
+      "level": 57,
+      "move": "roost"
+    },
+    {
+      "level": 60,
+      "move": "mist"
+    },
+    {
+      "level": 60,
+      "move": "haze"
+    },
+    {
+      "level": 60,
+      "move": "mind-reader"
+    },
+    {
+      "level": 61,
+      "move": "reflect"
+    },
+    {
+      "level": 64,
+      "move": "blizzard"
+    },
+    {
+      "level": 64,
+      "move": "tailwind"
+    },
+    {
+      "level": 65,
+      "move": "blizzard"
+    },
+    {
+      "level": 70,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 71,
+      "move": "ice-beam"
+    },
+    {
+      "level": 71,
+      "move": "blizzard"
+    },
+    {
+      "level": 72,
+      "move": "sky-attack"
+    },
+    {
+      "level": 73,
+      "move": "blizzard"
+    },
+    {
+      "level": 78,
+      "move": "blizzard"
+    },
+    {
+      "level": 78,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 85,
+      "move": "hail"
+    },
+    {
+      "level": 85,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 85,
+      "move": "roost"
+    },
+    {
+      "level": 92,
+      "move": "hurricane"
+    },
+    {
+      "level": 99,
+      "move": "sheer-cold"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "pressure"
+  ],
+  "hidden_ability": "snow-cloak",
+  "is_legendary": true,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0144.png",
+    "back": "res://assets/sprites/pokemon/back/0144.png",
+    "icon": "res://assets/sprites/pokemon/icon/0144.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0144.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0144.png"
+  }
+}

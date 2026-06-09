@@ -1,0 +1,396 @@
+{
+  "id": 25,
+  "name": "pikachu",
+  "name_fr": "Pikachu",
+  "genus_fr": "Pokémon Souris",
+  "description_fr": "Il lui arrive de remettre d’aplomb un Pikachu allié en lui envoyant une décharge électrique.",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 35,
+    "attack": 55,
+    "defense": 40,
+    "sp_attack": 50,
+    "sp_defense": 50,
+    "speed": 90
+  },
+  "height": 4,
+  "weight": 60,
+  "exp_yield": 112,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 1,
+      "move": "play-nice"
+    },
+    {
+      "level": 1,
+      "move": "nuzzle"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "quick-attack"
+    },
+    {
+      "level": 6,
+      "move": "tail-whip"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 7,
+      "move": "play-nice"
+    },
+    {
+      "level": 8,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 8,
+      "move": "double-team"
+    },
+    {
+      "level": 9,
+      "move": "double-kick"
+    },
+    {
+      "level": 9,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "quick-attack"
+    },
+    {
+      "level": 12,
+      "move": "double-team"
+    },
+    {
+      "level": 12,
+      "move": "electro-ball"
+    },
+    {
+      "level": 13,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 13,
+      "move": "electro-ball"
+    },
+    {
+      "level": 15,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 15,
+      "move": "double-team"
+    },
+    {
+      "level": 15,
+      "move": "swift"
+    },
+    {
+      "level": 16,
+      "move": "quick-attack"
+    },
+    {
+      "level": 16,
+      "move": "feint"
+    },
+    {
+      "level": 18,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 18,
+      "move": "double-team"
+    },
+    {
+      "level": 18,
+      "move": "light-screen"
+    },
+    {
+      "level": 18,
+      "move": "electro-ball"
+    },
+    {
+      "level": 20,
+      "move": "slam"
+    },
+    {
+      "level": 20,
+      "move": "spark"
+    },
+    {
+      "level": 21,
+      "move": "slam"
+    },
+    {
+      "level": 21,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 21,
+      "move": "double-team"
+    },
+    {
+      "level": 21,
+      "move": "spark"
+    },
+    {
+      "level": 21,
+      "move": "feint"
+    },
+    {
+      "level": 23,
+      "move": "double-team"
+    },
+    {
+      "level": 23,
+      "move": "nuzzle"
+    },
+    {
+      "level": 24,
+      "move": "slam"
+    },
+    {
+      "level": 24,
+      "move": "agility"
+    },
+    {
+      "level": 26,
+      "move": "slam"
+    },
+    {
+      "level": 26,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 26,
+      "move": "swift"
+    },
+    {
+      "level": 26,
+      "move": "spark"
+    },
+    {
+      "level": 27,
+      "move": "agility"
+    },
+    {
+      "level": 28,
+      "move": "slam"
+    },
+    {
+      "level": 28,
+      "move": "iron-tail"
+    },
+    {
+      "level": 29,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 29,
+      "move": "feint"
+    },
+    {
+      "level": 29,
+      "move": "nuzzle"
+    },
+    {
+      "level": 30,
+      "move": "thunder"
+    },
+    {
+      "level": 32,
+      "move": "discharge"
+    },
+    {
+      "level": 33,
+      "move": "agility"
+    },
+    {
+      "level": 34,
+      "move": "agility"
+    },
+    {
+      "level": 34,
+      "move": "feint"
+    },
+    {
+      "level": 34,
+      "move": "discharge"
+    },
+    {
+      "level": 36,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 37,
+      "move": "slam"
+    },
+    {
+      "level": 37,
+      "move": "agility"
+    },
+    {
+      "level": 37,
+      "move": "iron-tail"
+    },
+    {
+      "level": 37,
+      "move": "discharge"
+    },
+    {
+      "level": 40,
+      "move": "light-screen"
+    },
+    {
+      "level": 41,
+      "move": "thunder"
+    },
+    {
+      "level": 42,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 42,
+      "move": "light-screen"
+    },
+    {
+      "level": 42,
+      "move": "discharge"
+    },
+    {
+      "level": 43,
+      "move": "thunder"
+    },
+    {
+      "level": 44,
+      "move": "thunder"
+    },
+    {
+      "level": 45,
+      "move": "thunder"
+    },
+    {
+      "level": 45,
+      "move": "agility"
+    },
+    {
+      "level": 45,
+      "move": "light-screen"
+    },
+    {
+      "level": 47,
+      "move": "thunder"
+    },
+    {
+      "level": 50,
+      "move": "thunder"
+    },
+    {
+      "level": 50,
+      "move": "light-screen"
+    },
+    {
+      "level": 50,
+      "move": "wild-charge"
+    },
+    {
+      "level": 53,
+      "move": "light-screen"
+    },
+    {
+      "level": 58,
+      "move": "thunder"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 26,
+      "method": "item",
+      "condition": "thunder-stone"
+    }
+  ],
+  "egg_groups": [
+    "ground",
+    "fairy"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "static"
+  ],
+  "hidden_ability": "lightning-rod",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0025.png",
+    "back": "res://assets/sprites/pokemon/back/0025.png",
+    "icon": "res://assets/sprites/pokemon/icon/0025.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0025.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0025.png"
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "id": 70,
+  "name": "weepinbell",
+  "name_fr": "Boustiflor",
+  "genus_fr": "Pokémon Carnivore",
+  "description_fr": "Un Pokémon végétal. Il capture les proies étourdies en les endormant à l’aide d’une poudre toxique.",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 90,
+    "defense": 50,
+    "sp_attack": 85,
+    "sp_defense": 45,
+    "speed": 55
+  },
+  "height": 10,
+  "weight": 64,
+  "exp_yield": 137,
+  "exp_curve": "medium_slow",
+  "catch_rate": 120,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "vine-whip"
+    },
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 1,
+      "move": "growth"
+    },
+    {
+      "level": 4,
+      "move": "growth"
+    },
+    {
+      "level": 6,
+      "move": "growth"
+    },
+    {
+      "level": 7,
+      "move": "growth"
+    },
+    {
+      "level": 8,
+      "move": "wrap"
+    },
+    {
+      "level": 11,
+      "move": "wrap"
+    },
+    {
+      "level": 12,
+      "move": "acid"
+    },
+    {
+      "level": 13,
+      "move": "wrap"
+    },
+    {
+      "level": 13,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 15,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 16,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 17,
+      "move": "poison-powder"
+    },
+    {
+      "level": 17,
+      "move": "stun-spore"
+    },
+    {
+      "level": 18,
+      "move": "stun-spore"
+    },
+    {
+      "level": 18,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 19,
+      "move": "stun-spore"
+    },
+    {
+      "level": 23,
+      "move": "acid"
+    },
+    {
+      "level": 23,
+      "move": "stun-spore"
+    },
+    {
+      "level": 24,
+      "move": "acid"
+    },
+    {
+      "level": 27,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 27,
+      "move": "knock-off"
+    },
+    {
+      "level": 29,
+      "move": "acid"
+    },
+    {
+      "level": 29,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 29,
+      "move": "knock-off"
+    },
+    {
+      "level": 32,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 33,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 35,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 36,
+      "move": "poison-jab"
+    },
+    {
+      "level": 38,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 39,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 39,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 41,
+      "move": "slam"
+    },
+    {
+      "level": 42,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 44,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 45,
+      "move": "slam"
+    },
+    {
+      "level": 47,
+      "move": "wring-out"
+    },
+    {
+      "level": 47,
+      "move": "poison-jab"
+    },
+    {
+      "level": 49,
+      "move": "slam"
+    },
+    {
+      "level": 54,
+      "move": "slam"
+    },
+    {
+      "level": 58,
+      "move": "wring-out"
+    },
+    {
+      "level": 58,
+      "move": "power-whip"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 71,
+      "method": "item",
+      "condition": "leaf-stone"
+    }
+  ],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hidden_ability": "gluttony",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0070.png",
+    "back": "res://assets/sprites/pokemon/back/0070.png",
+    "icon": "res://assets/sprites/pokemon/icon/0070.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0070.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0070.png"
+  }
+}

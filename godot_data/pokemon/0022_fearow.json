@@ -1,0 +1,254 @@
+{
+  "id": 22,
+  "name": "fearow",
+  "name_fr": "Rapasdepic",
+  "genus_fr": "Pokémon Bec-Oiseau",
+  "description_fr": "Il a assez d’énergie pour voler toute la journée avec ses grandes ailes. Il frappe de son bec acéré.",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 90,
+    "defense": 65,
+    "sp_attack": 61,
+    "sp_defense": 61,
+    "speed": 100
+  },
+  "height": 12,
+  "weight": 380,
+  "exp_yield": 155,
+  "exp_curve": "medium_fast",
+  "catch_rate": 90,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "fury-attack"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "sky-attack"
+    },
+    {
+      "level": 1,
+      "move": "pursuit"
+    },
+    {
+      "level": 1,
+      "move": "pluck"
+    },
+    {
+      "level": 1,
+      "move": "drill-run"
+    },
+    {
+      "level": 3,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "leer"
+    },
+    {
+      "level": 5,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "pursuit"
+    },
+    {
+      "level": 8,
+      "move": "assurance"
+    },
+    {
+      "level": 9,
+      "move": "fury-attack"
+    },
+    {
+      "level": 9,
+      "move": "leer"
+    },
+    {
+      "level": 11,
+      "move": "fury-attack"
+    },
+    {
+      "level": 11,
+      "move": "focus-energy"
+    },
+    {
+      "level": 13,
+      "move": "fury-attack"
+    },
+    {
+      "level": 13,
+      "move": "pursuit"
+    },
+    {
+      "level": 15,
+      "move": "fury-attack"
+    },
+    {
+      "level": 15,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 16,
+      "move": "fury-attack"
+    },
+    {
+      "level": 17,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 18,
+      "move": "wing-attack"
+    },
+    {
+      "level": 18,
+      "move": "mirror-move"
+    },
+    {
+      "level": 19,
+      "move": "mirror-move"
+    },
+    {
+      "level": 23,
+      "move": "take-down"
+    },
+    {
+      "level": 23,
+      "move": "mirror-move"
+    },
+    {
+      "level": 23,
+      "move": "assurance"
+    },
+    {
+      "level": 25,
+      "move": "mirror-move"
+    },
+    {
+      "level": 26,
+      "move": "pursuit"
+    },
+    {
+      "level": 27,
+      "move": "agility"
+    },
+    {
+      "level": 29,
+      "move": "agility"
+    },
+    {
+      "level": 29,
+      "move": "roost"
+    },
+    {
+      "level": 32,
+      "move": "focus-energy"
+    },
+    {
+      "level": 32,
+      "move": "mirror-move"
+    },
+    {
+      "level": 34,
+      "move": "drill-peck"
+    },
+    {
+      "level": 35,
+      "move": "assurance"
+    },
+    {
+      "level": 36,
+      "move": "roost"
+    },
+    {
+      "level": 37,
+      "move": "agility"
+    },
+    {
+      "level": 40,
+      "move": "drill-peck"
+    },
+    {
+      "level": 41,
+      "move": "drill-peck"
+    },
+    {
+      "level": 41,
+      "move": "roost"
+    },
+    {
+      "level": 43,
+      "move": "agility"
+    },
+    {
+      "level": 45,
+      "move": "drill-run"
+    },
+    {
+      "level": 47,
+      "move": "drill-peck"
+    },
+    {
+      "level": 47,
+      "move": "agility"
+    },
+    {
+      "level": 53,
+      "move": "drill-run"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "keen-eye"
+  ],
+  "hidden_ability": "sniper",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0022.png",
+    "back": "res://assets/sprites/pokemon/back/0022.png",
+    "icon": "res://assets/sprites/pokemon/icon/0022.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0022.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0022.png"
+  }
+}

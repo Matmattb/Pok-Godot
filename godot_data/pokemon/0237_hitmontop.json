@@ -1,0 +1,282 @@
+{
+  "id": 237,
+  "name": "hitmontop",
+  "name_fr": "Kapoera",
+  "genus_fr": "Pokémon Poirier",
+  "description_fr": "Il combat en tournoyant comme une toupie. La force centrifuge décuple sa puissance destructrice.",
+  "types": [
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 95,
+    "defense": 95,
+    "sp_attack": 35,
+    "sp_defense": 110,
+    "speed": 70
+  },
+  "height": 14,
+  "weight": 480,
+  "exp_yield": 159,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "rolling-kick"
+    },
+    {
+      "level": 0,
+      "move": "triple-kick"
+    },
+    {
+      "level": 1,
+      "move": "rolling-kick"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "triple-kick"
+    },
+    {
+      "level": 1,
+      "move": "detect"
+    },
+    {
+      "level": 1,
+      "move": "pursuit"
+    },
+    {
+      "level": 1,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "revenge"
+    },
+    {
+      "level": 1,
+      "move": "endeavor"
+    },
+    {
+      "level": 1,
+      "move": "feint"
+    },
+    {
+      "level": 1,
+      "move": "close-combat"
+    },
+    {
+      "level": 4,
+      "move": "quick-attack"
+    },
+    {
+      "level": 6,
+      "move": "focus-energy"
+    },
+    {
+      "level": 7,
+      "move": "focus-energy"
+    },
+    {
+      "level": 8,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 10,
+      "move": "pursuit"
+    },
+    {
+      "level": 12,
+      "move": "detect"
+    },
+    {
+      "level": 13,
+      "move": "pursuit"
+    },
+    {
+      "level": 15,
+      "move": "quick-attack"
+    },
+    {
+      "level": 16,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 16,
+      "move": "revenge"
+    },
+    {
+      "level": 19,
+      "move": "quick-attack"
+    },
+    {
+      "level": 19,
+      "move": "triple-kick"
+    },
+    {
+      "level": 19,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 20,
+      "move": "triple-kick"
+    },
+    {
+      "level": 21,
+      "move": "wide-guard"
+    },
+    {
+      "level": 21,
+      "move": "quick-guard"
+    },
+    {
+      "level": 24,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 24,
+      "move": "feint"
+    },
+    {
+      "level": 24,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 25,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 28,
+      "move": "counter"
+    },
+    {
+      "level": 28,
+      "move": "agility"
+    },
+    {
+      "level": 31,
+      "move": "counter"
+    },
+    {
+      "level": 32,
+      "move": "dig"
+    },
+    {
+      "level": 33,
+      "move": "triple-kick"
+    },
+    {
+      "level": 33,
+      "move": "feint"
+    },
+    {
+      "level": 36,
+      "move": "close-combat"
+    },
+    {
+      "level": 37,
+      "move": "agility"
+    },
+    {
+      "level": 40,
+      "move": "counter"
+    },
+    {
+      "level": 42,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 43,
+      "move": "detect"
+    },
+    {
+      "level": 44,
+      "move": "endeavor"
+    },
+    {
+      "level": 46,
+      "move": "detect"
+    },
+    {
+      "level": 46,
+      "move": "wide-guard"
+    },
+    {
+      "level": 46,
+      "move": "quick-guard"
+    },
+    {
+      "level": 49,
+      "move": "triple-kick"
+    },
+    {
+      "level": 49,
+      "move": "endeavor"
+    },
+    {
+      "level": 50,
+      "move": "detect"
+    },
+    {
+      "level": 51,
+      "move": "detect"
+    },
+    {
+      "level": 51,
+      "move": "close-combat"
+    },
+    {
+      "level": 55,
+      "move": "endeavor"
+    },
+    {
+      "level": 55,
+      "move": "close-combat"
+    },
+    {
+      "level": 60,
+      "move": "endeavor"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 1.0,
+  "abilities": [
+    "intimidate",
+    "technician"
+  ],
+  "hidden_ability": "steadfast",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0237.png",
+    "back": "res://assets/sprites/pokemon/back/0237.png",
+    "icon": "res://assets/sprites/pokemon/icon/0237.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0237.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0237.png"
+  }
+}

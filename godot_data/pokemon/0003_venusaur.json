@@ -1,0 +1,279 @@
+{
+  "id": 3,
+  "name": "venusaur",
+  "name_fr": "Florizarre",
+  "genus_fr": "Pokémon Graine",
+  "description_fr": "Le parfum de sa fleur se fait plus pénétrant les lendemains de pluie. Cela appâte les autres Pokémon.",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 82,
+    "defense": 83,
+    "sp_attack": 100,
+    "sp_defense": 100,
+    "speed": 80
+  },
+  "height": 20,
+  "weight": 1000,
+  "exp_yield": 236,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "petal-dance"
+    },
+    {
+      "level": 0,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 1,
+      "move": "vine-whip"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "leech-seed"
+    },
+    {
+      "level": 1,
+      "move": "growth"
+    },
+    {
+      "level": 1,
+      "move": "petal-dance"
+    },
+    {
+      "level": 1,
+      "move": "amnesia"
+    },
+    {
+      "level": 1,
+      "move": "power-whip"
+    },
+    {
+      "level": 1,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 3,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "vine-whip"
+    },
+    {
+      "level": 7,
+      "move": "leech-seed"
+    },
+    {
+      "level": 9,
+      "move": "vine-whip"
+    },
+    {
+      "level": 9,
+      "move": "leech-seed"
+    },
+    {
+      "level": 10,
+      "move": "vine-whip"
+    },
+    {
+      "level": 12,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 13,
+      "move": "vine-whip"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 13,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 14,
+      "move": "poison-powder"
+    },
+    {
+      "level": 14,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 15,
+      "move": "take-down"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 15,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 20,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 20,
+      "move": "seed-bomb"
+    },
+    {
+      "level": 22,
+      "move": "take-down"
+    },
+    {
+      "level": 22,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 22,
+      "move": "poison-powder"
+    },
+    {
+      "level": 23,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 25,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "growth"
+    },
+    {
+      "level": 29,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 30,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 30,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 31,
+      "move": "double-edge"
+    },
+    {
+      "level": 31,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 32,
+      "move": "petal-dance"
+    },
+    {
+      "level": 37,
+      "move": "synthesis"
+    },
+    {
+      "level": 39,
+      "move": "worry-seed"
+    },
+    {
+      "level": 41,
+      "move": "growth"
+    },
+    {
+      "level": 43,
+      "move": "growth"
+    },
+    {
+      "level": 44,
+      "move": "growth"
+    },
+    {
+      "level": 44,
+      "move": "worry-seed"
+    },
+    {
+      "level": 45,
+      "move": "synthesis"
+    },
+    {
+      "level": 50,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 51,
+      "move": "double-edge"
+    },
+    {
+      "level": 51,
+      "move": "power-whip"
+    },
+    {
+      "level": 53,
+      "move": "solar-beam"
+    },
+    {
+      "level": 53,
+      "move": "synthesis"
+    },
+    {
+      "level": 55,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 58,
+      "move": "double-edge"
+    },
+    {
+      "level": 58,
+      "move": "solar-beam"
+    },
+    {
+      "level": 65,
+      "move": "solar-beam"
+    },
+    {
+      "level": 71,
+      "move": "solar-beam"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "plant"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "overgrow"
+  ],
+  "hidden_ability": "chlorophyll",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0003.png",
+    "back": "res://assets/sprites/pokemon/back/0003.png",
+    "icon": "res://assets/sprites/pokemon/icon/0003.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0003.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0003.png"
+  }
+}

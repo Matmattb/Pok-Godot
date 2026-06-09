@@ -1,0 +1,315 @@
+{
+  "id": 6,
+  "name": "charizard",
+  "name_fr": "Dracaufeu",
+  "genus_fr": "Pokémon Flamme",
+  "description_fr": "On raconte que la flamme du Dracaufeu s’intensifie après un combat difficile.",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 78,
+    "attack": 84,
+    "defense": 78,
+    "sp_attack": 109,
+    "sp_defense": 85,
+    "speed": 100
+  },
+  "height": 17,
+  "weight": 905,
+  "exp_yield": 240,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "wing-attack"
+    },
+    {
+      "level": 0,
+      "move": "air-slash"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "wing-attack"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "counter"
+    },
+    {
+      "level": 1,
+      "move": "smokescreen"
+    },
+    {
+      "level": 1,
+      "move": "metal-claw"
+    },
+    {
+      "level": 1,
+      "move": "crunch"
+    },
+    {
+      "level": 1,
+      "move": "heat-wave"
+    },
+    {
+      "level": 1,
+      "move": "dragon-claw"
+    },
+    {
+      "level": 1,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 1,
+      "move": "air-slash"
+    },
+    {
+      "level": 1,
+      "move": "shadow-claw"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 9,
+      "move": "ember"
+    },
+    {
+      "level": 9,
+      "move": "smokescreen"
+    },
+    {
+      "level": 10,
+      "move": "smokescreen"
+    },
+    {
+      "level": 12,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 13,
+      "move": "ember"
+    },
+    {
+      "level": 13,
+      "move": "smokescreen"
+    },
+    {
+      "level": 13,
+      "move": "metal-claw"
+    },
+    {
+      "level": 15,
+      "move": "leer"
+    },
+    {
+      "level": 17,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 19,
+      "move": "fire-fang"
+    },
+    {
+      "level": 20,
+      "move": "rage"
+    },
+    {
+      "level": 20,
+      "move": "smokescreen"
+    },
+    {
+      "level": 20,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 21,
+      "move": "scary-face"
+    },
+    {
+      "level": 24,
+      "move": "rage"
+    },
+    {
+      "level": 24,
+      "move": "slash"
+    },
+    {
+      "level": 26,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 27,
+      "move": "scary-face"
+    },
+    {
+      "level": 28,
+      "move": "fire-fang"
+    },
+    {
+      "level": 30,
+      "move": "flamethrower"
+    },
+    {
+      "level": 32,
+      "move": "slash"
+    },
+    {
+      "level": 32,
+      "move": "flame-burst"
+    },
+    {
+      "level": 33,
+      "move": "fire-spin"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 36,
+      "move": "wing-attack"
+    },
+    {
+      "level": 36,
+      "move": "slash"
+    },
+    {
+      "level": 39,
+      "move": "scary-face"
+    },
+    {
+      "level": 41,
+      "move": "slash"
+    },
+    {
+      "level": 42,
+      "move": "flamethrower"
+    },
+    {
+      "level": 43,
+      "move": "slash"
+    },
+    {
+      "level": 44,
+      "move": "slash"
+    },
+    {
+      "level": 46,
+      "move": "flamethrower"
+    },
+    {
+      "level": 46,
+      "move": "fire-spin"
+    },
+    {
+      "level": 47,
+      "move": "flamethrower"
+    },
+    {
+      "level": 49,
+      "move": "fire-spin"
+    },
+    {
+      "level": 54,
+      "move": "flamethrower"
+    },
+    {
+      "level": 54,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 54,
+      "move": "inferno"
+    },
+    {
+      "level": 55,
+      "move": "fire-spin"
+    },
+    {
+      "level": 56,
+      "move": "fire-spin"
+    },
+    {
+      "level": 59,
+      "move": "heat-wave"
+    },
+    {
+      "level": 62,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 62,
+      "move": "air-slash"
+    },
+    {
+      "level": 62,
+      "move": "inferno"
+    },
+    {
+      "level": 64,
+      "move": "fire-spin"
+    },
+    {
+      "level": 66,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 71,
+      "move": "heat-wave"
+    },
+    {
+      "level": 75,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 77,
+      "move": "flare-blitz"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "dragon"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "blaze"
+  ],
+  "hidden_ability": "solar-power",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0006.png",
+    "back": "res://assets/sprites/pokemon/back/0006.png",
+    "icon": "res://assets/sprites/pokemon/icon/0006.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0006.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0006.png"
+  }
+}

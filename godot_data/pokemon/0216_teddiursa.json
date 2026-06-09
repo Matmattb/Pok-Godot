@@ -1,0 +1,232 @@
+{
+  "id": 216,
+  "name": "teddiursa",
+  "name_fr": "Teddiursa",
+  "genus_fr": "Pokémon Mini Ours",
+  "description_fr": "Il baigne ses griffes dans le miel pour les lécher. Chaque paire de pattes a un goût unique.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 80,
+    "defense": 50,
+    "sp_attack": 50,
+    "sp_defense": 50,
+    "speed": 40
+  },
+  "height": 6,
+  "weight": 88,
+  "exp_yield": 66,
+  "exp_curve": "medium_fast",
+  "catch_rate": 120,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 1,
+      "move": "fake-tears"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "fling"
+    },
+    {
+      "level": 1,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 6,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 7,
+      "move": "lick"
+    },
+    {
+      "level": 8,
+      "move": "lick"
+    },
+    {
+      "level": 8,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 11,
+      "move": "bulldoze"
+    },
+    {
+      "level": 13,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 13,
+      "move": "payback"
+    },
+    {
+      "level": 15,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 15,
+      "move": "feint-attack"
+    },
+    {
+      "level": 15,
+      "move": "payback"
+    },
+    {
+      "level": 17,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 18,
+      "move": "slash"
+    },
+    {
+      "level": 19,
+      "move": "fake-tears"
+    },
+    {
+      "level": 22,
+      "move": "slash"
+    },
+    {
+      "level": 22,
+      "move": "feint-attack"
+    },
+    {
+      "level": 22,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 25,
+      "move": "feint-attack"
+    },
+    {
+      "level": 25,
+      "move": "play-rough"
+    },
+    {
+      "level": 25,
+      "move": "play-nice"
+    },
+    {
+      "level": 29,
+      "move": "rest"
+    },
+    {
+      "level": 29,
+      "move": "slash"
+    },
+    {
+      "level": 29,
+      "move": "play-rough"
+    },
+    {
+      "level": 31,
+      "move": "rest"
+    },
+    {
+      "level": 33,
+      "move": "charm"
+    },
+    {
+      "level": 34,
+      "move": "high-horsepower"
+    },
+    {
+      "level": 36,
+      "move": "slash"
+    },
+    {
+      "level": 36,
+      "move": "charm"
+    },
+    {
+      "level": 37,
+      "move": "rest"
+    },
+    {
+      "level": 37,
+      "move": "slash"
+    },
+    {
+      "level": 37,
+      "move": "snore"
+    },
+    {
+      "level": 41,
+      "move": "thrash"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "rest"
+    },
+    {
+      "level": 43,
+      "move": "snore"
+    },
+    {
+      "level": 49,
+      "move": "thrash"
+    },
+    {
+      "level": 50,
+      "move": "thrash"
+    },
+    {
+      "level": 57,
+      "move": "fling"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 217,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "pickup",
+    "quick-feet"
+  ],
+  "hidden_ability": "honey-gather",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0216.png",
+    "back": "res://assets/sprites/pokemon/back/0216.png",
+    "icon": "res://assets/sprites/pokemon/icon/0216.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0216.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0216.png"
+  }
+}

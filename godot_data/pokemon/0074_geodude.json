@@ -1,0 +1,341 @@
+{
+  "id": 74,
+  "name": "geodude",
+  "name_fr": "Racaillou",
+  "genus_fr": "Pokémon Roche",
+  "description_fr": "Au repos, rien ne le distingue d’un vulgaire caillou. Malheur à ceux qui lui marchent dessus par mégarde!",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 80,
+    "defense": 100,
+    "sp_attack": 30,
+    "sp_defense": 30,
+    "speed": 20
+  },
+  "height": 4,
+  "weight": 200,
+  "exp_yield": 60,
+  "exp_curve": "medium_slow",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "rollout"
+    },
+    {
+      "level": 3,
+      "move": "sand-attack"
+    },
+    {
+      "level": 4,
+      "move": "sandstorm"
+    },
+    {
+      "level": 4,
+      "move": "mud-sport"
+    },
+    {
+      "level": 5,
+      "move": "tackle"
+    },
+    {
+      "level": 6,
+      "move": "defense-curl"
+    },
+    {
+      "level": 6,
+      "move": "bide"
+    },
+    {
+      "level": 6,
+      "move": "mud-sport"
+    },
+    {
+      "level": 6,
+      "move": "rock-polish"
+    },
+    {
+      "level": 8,
+      "move": "rock-polish"
+    },
+    {
+      "level": 9,
+      "move": "rock-throw"
+    },
+    {
+      "level": 9,
+      "move": "mud-slap"
+    },
+    {
+      "level": 10,
+      "move": "rollout"
+    },
+    {
+      "level": 11,
+      "move": "rock-throw"
+    },
+    {
+      "level": 11,
+      "move": "defense-curl"
+    },
+    {
+      "level": 11,
+      "move": "rollout"
+    },
+    {
+      "level": 12,
+      "move": "harden"
+    },
+    {
+      "level": 12,
+      "move": "magnitude"
+    },
+    {
+      "level": 12,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 12,
+      "move": "bulldoze"
+    },
+    {
+      "level": 15,
+      "move": "take-down"
+    },
+    {
+      "level": 15,
+      "move": "magnitude"
+    },
+    {
+      "level": 15,
+      "move": "iron-defense"
+    },
+    {
+      "level": 16,
+      "move": "rock-throw"
+    },
+    {
+      "level": 16,
+      "move": "magnitude"
+    },
+    {
+      "level": 18,
+      "move": "rock-throw"
+    },
+    {
+      "level": 18,
+      "move": "self-destruct"
+    },
+    {
+      "level": 18,
+      "move": "rollout"
+    },
+    {
+      "level": 18,
+      "move": "smack-down"
+    },
+    {
+      "level": 19,
+      "move": "self-destruct"
+    },
+    {
+      "level": 21,
+      "move": "self-destruct"
+    },
+    {
+      "level": 21,
+      "move": "rock-slide"
+    },
+    {
+      "level": 22,
+      "move": "rollout"
+    },
+    {
+      "level": 22,
+      "move": "rock-blast"
+    },
+    {
+      "level": 22,
+      "move": "bulldoze"
+    },
+    {
+      "level": 23,
+      "move": "rock-slide"
+    },
+    {
+      "level": 24,
+      "move": "self-destruct"
+    },
+    {
+      "level": 25,
+      "move": "rock-blast"
+    },
+    {
+      "level": 25,
+      "move": "smack-down"
+    },
+    {
+      "level": 26,
+      "move": "harden"
+    },
+    {
+      "level": 26,
+      "move": "rollout"
+    },
+    {
+      "level": 26,
+      "move": "bulldoze"
+    },
+    {
+      "level": 27,
+      "move": "earthquake"
+    },
+    {
+      "level": 28,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 29,
+      "move": "earthquake"
+    },
+    {
+      "level": 29,
+      "move": "self-destruct"
+    },
+    {
+      "level": 29,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 30,
+      "move": "rock-blast"
+    },
+    {
+      "level": 31,
+      "move": "double-edge"
+    },
+    {
+      "level": 31,
+      "move": "earthquake"
+    },
+    {
+      "level": 31,
+      "move": "rollout"
+    },
+    {
+      "level": 31,
+      "move": "rock-blast"
+    },
+    {
+      "level": 32,
+      "move": "explosion"
+    },
+    {
+      "level": 32,
+      "move": "bulldoze"
+    },
+    {
+      "level": 34,
+      "move": "earthquake"
+    },
+    {
+      "level": 35,
+      "move": "explosion"
+    },
+    {
+      "level": 36,
+      "move": "double-edge"
+    },
+    {
+      "level": 36,
+      "move": "earthquake"
+    },
+    {
+      "level": 36,
+      "move": "explosion"
+    },
+    {
+      "level": 36,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 37,
+      "move": "double-edge"
+    },
+    {
+      "level": 39,
+      "move": "earthquake"
+    },
+    {
+      "level": 39,
+      "move": "stone-edge"
+    },
+    {
+      "level": 40,
+      "move": "double-edge"
+    },
+    {
+      "level": 41,
+      "move": "explosion"
+    },
+    {
+      "level": 42,
+      "move": "stone-edge"
+    },
+    {
+      "level": 43,
+      "move": "explosion"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 47,
+      "move": "self-destruct"
+    },
+    {
+      "level": 50,
+      "move": "stone-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 75,
+      "method": "level",
+      "condition": 25
+    }
+  ],
+  "egg_groups": [
+    "mineral"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "rock-head",
+    "sturdy"
+  ],
+  "hidden_ability": "sand-veil",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0074.png",
+    "back": "res://assets/sprites/pokemon/back/0074.png",
+    "icon": "res://assets/sprites/pokemon/icon/0074.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0074.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0074.png"
+  }
+}

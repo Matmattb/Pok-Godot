@@ -1,0 +1,253 @@
+{
+  "id": 170,
+  "name": "chinchou",
+  "name_fr": "Loupio",
+  "genus_fr": "Pokémon Poisson",
+  "description_fr": "Il envoie des décharges électriques positives et négatives du bout des antennes pour paralyser sa proie.",
+  "types": [
+    "water",
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 75,
+    "attack": 38,
+    "defense": 38,
+    "sp_attack": 56,
+    "sp_defense": 56,
+    "speed": 67
+  },
+  "height": 5,
+  "weight": 120,
+  "exp_yield": 66,
+  "exp_curve": "slow",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 4,
+      "move": "electro-ball"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 8,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 9,
+      "move": "flail"
+    },
+    {
+      "level": 9,
+      "move": "electro-ball"
+    },
+    {
+      "level": 12,
+      "move": "water-gun"
+    },
+    {
+      "level": 12,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 12,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 12,
+      "move": "bubble"
+    },
+    {
+      "level": 13,
+      "move": "flail"
+    },
+    {
+      "level": 16,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 17,
+      "move": "water-gun"
+    },
+    {
+      "level": 17,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 20,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 20,
+      "move": "spark"
+    },
+    {
+      "level": 23,
+      "move": "take-down"
+    },
+    {
+      "level": 23,
+      "move": "spark"
+    },
+    {
+      "level": 24,
+      "move": "charge"
+    },
+    {
+      "level": 25,
+      "move": "spark"
+    },
+    {
+      "level": 28,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 28,
+      "move": "signal-beam"
+    },
+    {
+      "level": 28,
+      "move": "discharge"
+    },
+    {
+      "level": 28,
+      "move": "electro-ball"
+    },
+    {
+      "level": 29,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 31,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 31,
+      "move": "flail"
+    },
+    {
+      "level": 31,
+      "move": "signal-beam"
+    },
+    {
+      "level": 32,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 34,
+      "move": "signal-beam"
+    },
+    {
+      "level": 34,
+      "move": "discharge"
+    },
+    {
+      "level": 36,
+      "move": "flail"
+    },
+    {
+      "level": 37,
+      "move": "take-down"
+    },
+    {
+      "level": 39,
+      "move": "take-down"
+    },
+    {
+      "level": 39,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 39,
+      "move": "discharge"
+    },
+    {
+      "level": 40,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 42,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 42,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 44,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 45,
+      "move": "charge"
+    },
+    {
+      "level": 47,
+      "move": "ion-deluge"
+    },
+    {
+      "level": 49,
+      "move": "charge"
+    },
+    {
+      "level": 50,
+      "move": "charge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 171,
+      "method": "level",
+      "condition": 27
+    }
+  ],
+  "egg_groups": [
+    "water2"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "volt-absorb",
+    "illuminate"
+  ],
+  "hidden_ability": "water-absorb",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0170.png",
+    "back": "res://assets/sprites/pokemon/back/0170.png",
+    "icon": "res://assets/sprites/pokemon/icon/0170.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0170.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0170.png"
+  }
+}

@@ -1,0 +1,417 @@
+{
+  "id": 39,
+  "name": "jigglypuff",
+  "name_fr": "Rondoudou",
+  "genus_fr": "Pokémon Bouboule",
+  "description_fr": "Lorsqu’il roule ses grands yeux ronds, il entonne une berceuse qui endort son auditoire.",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 115,
+    "attack": 45,
+    "defense": 20,
+    "sp_attack": 45,
+    "sp_defense": 25,
+    "speed": 20
+  },
+  "height": 5,
+  "weight": 55,
+  "exp_yield": 95,
+  "exp_curve": "fast",
+  "catch_rate": 170,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 3,
+      "move": "defense-curl"
+    },
+    {
+      "level": 4,
+      "move": "pound"
+    },
+    {
+      "level": 4,
+      "move": "defense-curl"
+    },
+    {
+      "level": 4,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 5,
+      "move": "pound"
+    },
+    {
+      "level": 5,
+      "move": "defense-curl"
+    },
+    {
+      "level": 6,
+      "move": "defense-curl"
+    },
+    {
+      "level": 7,
+      "move": "pound"
+    },
+    {
+      "level": 8,
+      "move": "covet"
+    },
+    {
+      "level": 8,
+      "move": "play-nice"
+    },
+    {
+      "level": 9,
+      "move": "pound"
+    },
+    {
+      "level": 9,
+      "move": "play-nice"
+    },
+    {
+      "level": 10,
+      "move": "bide"
+    },
+    {
+      "level": 10,
+      "move": "play-nice"
+    },
+    {
+      "level": 11,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 12,
+      "move": "double-slap"
+    },
+    {
+      "level": 12,
+      "move": "stockpile"
+    },
+    {
+      "level": 12,
+      "move": "spit-up"
+    },
+    {
+      "level": 12,
+      "move": "swallow"
+    },
+    {
+      "level": 13,
+      "move": "disable"
+    },
+    {
+      "level": 14,
+      "move": "disable"
+    },
+    {
+      "level": 15,
+      "move": "disable"
+    },
+    {
+      "level": 16,
+      "move": "disable"
+    },
+    {
+      "level": 16,
+      "move": "round"
+    },
+    {
+      "level": 17,
+      "move": "double-slap"
+    },
+    {
+      "level": 17,
+      "move": "rollout"
+    },
+    {
+      "level": 17,
+      "move": "round"
+    },
+    {
+      "level": 18,
+      "move": "double-slap"
+    },
+    {
+      "level": 18,
+      "move": "rest"
+    },
+    {
+      "level": 19,
+      "move": "defense-curl"
+    },
+    {
+      "level": 19,
+      "move": "rollout"
+    },
+    {
+      "level": 20,
+      "move": "rest"
+    },
+    {
+      "level": 20,
+      "move": "rollout"
+    },
+    {
+      "level": 21,
+      "move": "double-slap"
+    },
+    {
+      "level": 21,
+      "move": "rollout"
+    },
+    {
+      "level": 22,
+      "move": "body-slam"
+    },
+    {
+      "level": 22,
+      "move": "round"
+    },
+    {
+      "level": 24,
+      "move": "double-slap"
+    },
+    {
+      "level": 24,
+      "move": "body-slam"
+    },
+    {
+      "level": 24,
+      "move": "mimic"
+    },
+    {
+      "level": 24,
+      "move": "round"
+    },
+    {
+      "level": 25,
+      "move": "double-slap"
+    },
+    {
+      "level": 25,
+      "move": "rest"
+    },
+    {
+      "level": 25,
+      "move": "stockpile"
+    },
+    {
+      "level": 25,
+      "move": "spit-up"
+    },
+    {
+      "level": 25,
+      "move": "swallow"
+    },
+    {
+      "level": 27,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 28,
+      "move": "double-edge"
+    },
+    {
+      "level": 28,
+      "move": "mimic"
+    },
+    {
+      "level": 28,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 29,
+      "move": "body-slam"
+    },
+    {
+      "level": 29,
+      "move": "rest"
+    },
+    {
+      "level": 30,
+      "move": "rest"
+    },
+    {
+      "level": 32,
+      "move": "body-slam"
+    },
+    {
+      "level": 32,
+      "move": "rest"
+    },
+    {
+      "level": 32,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 33,
+      "move": "body-slam"
+    },
+    {
+      "level": 33,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 34,
+      "move": "body-slam"
+    },
+    {
+      "level": 35,
+      "move": "body-slam"
+    },
+    {
+      "level": 35,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 36,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 37,
+      "move": "mimic"
+    },
+    {
+      "level": 37,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 37,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 38,
+      "move": "mimic"
+    },
+    {
+      "level": 39,
+      "move": "double-edge"
+    },
+    {
+      "level": 39,
+      "move": "mimic"
+    },
+    {
+      "level": 40,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 40,
+      "move": "play-rough"
+    },
+    {
+      "level": 41,
+      "move": "mimic"
+    },
+    {
+      "level": 41,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 41,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 44,
+      "move": "double-edge"
+    },
+    {
+      "level": 44,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 45,
+      "move": "double-edge"
+    },
+    {
+      "level": 45,
+      "move": "mimic"
+    },
+    {
+      "level": 45,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 48,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 49,
+      "move": "double-edge"
+    },
+    {
+      "level": 49,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 50,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 53,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 40,
+      "method": "item",
+      "condition": "moon-stone"
+    }
+  ],
+  "egg_groups": [
+    "fairy"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "cute-charm",
+    "competitive"
+  ],
+  "hidden_ability": "friend-guard",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0039.png",
+    "back": "res://assets/sprites/pokemon/back/0039.png",
+    "icon": "res://assets/sprites/pokemon/icon/0039.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0039.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0039.png"
+  }
+}

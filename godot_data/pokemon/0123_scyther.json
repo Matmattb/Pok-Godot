@@ -1,0 +1,338 @@
+{
+  "id": 123,
+  "name": "scyther",
+  "name_fr": "Insécateur",
+  "genus_fr": "Pokémon Mante",
+  "description_fr": "À force de trancher des objets solides, les faux de ses bras sont très aiguisées.",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 110,
+    "defense": 80,
+    "sp_attack": 55,
+    "sp_defense": 80,
+    "speed": 105
+  },
+  "height": 15,
+  "weight": 560,
+  "exp_yield": 100,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "vacuum-wave"
+    },
+    {
+      "level": 4,
+      "move": "focus-energy"
+    },
+    {
+      "level": 4,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 5,
+      "move": "focus-energy"
+    },
+    {
+      "level": 6,
+      "move": "focus-energy"
+    },
+    {
+      "level": 6,
+      "move": "silver-wind"
+    },
+    {
+      "level": 8,
+      "move": "double-team"
+    },
+    {
+      "level": 8,
+      "move": "false-swipe"
+    },
+    {
+      "level": 9,
+      "move": "pursuit"
+    },
+    {
+      "level": 11,
+      "move": "pursuit"
+    },
+    {
+      "level": 11,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 12,
+      "move": "wing-attack"
+    },
+    {
+      "level": 12,
+      "move": "pursuit"
+    },
+    {
+      "level": 12,
+      "move": "feint"
+    },
+    {
+      "level": 13,
+      "move": "false-swipe"
+    },
+    {
+      "level": 14,
+      "move": "double-hit"
+    },
+    {
+      "level": 16,
+      "move": "wing-attack"
+    },
+    {
+      "level": 16,
+      "move": "double-team"
+    },
+    {
+      "level": 16,
+      "move": "false-swipe"
+    },
+    {
+      "level": 17,
+      "move": "leer"
+    },
+    {
+      "level": 17,
+      "move": "agility"
+    },
+    {
+      "level": 18,
+      "move": "false-swipe"
+    },
+    {
+      "level": 18,
+      "move": "air-slash"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 20,
+      "move": "focus-energy"
+    },
+    {
+      "level": 20,
+      "move": "double-hit"
+    },
+    {
+      "level": 21,
+      "move": "wing-attack"
+    },
+    {
+      "level": 21,
+      "move": "agility"
+    },
+    {
+      "level": 24,
+      "move": "agility"
+    },
+    {
+      "level": 24,
+      "move": "double-team"
+    },
+    {
+      "level": 24,
+      "move": "slash"
+    },
+    {
+      "level": 25,
+      "move": "swords-dance"
+    },
+    {
+      "level": 25,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 26,
+      "move": "wing-attack"
+    },
+    {
+      "level": 26,
+      "move": "slash"
+    },
+    {
+      "level": 28,
+      "move": "focus-energy"
+    },
+    {
+      "level": 29,
+      "move": "slash"
+    },
+    {
+      "level": 30,
+      "move": "wing-attack"
+    },
+    {
+      "level": 31,
+      "move": "slash"
+    },
+    {
+      "level": 32,
+      "move": "razor-wind"
+    },
+    {
+      "level": 32,
+      "move": "agility"
+    },
+    {
+      "level": 33,
+      "move": "razor-wind"
+    },
+    {
+      "level": 34,
+      "move": "x-scissor"
+    },
+    {
+      "level": 35,
+      "move": "swords-dance"
+    },
+    {
+      "level": 36,
+      "move": "swords-dance"
+    },
+    {
+      "level": 36,
+      "move": "slash"
+    },
+    {
+      "level": 36,
+      "move": "air-slash"
+    },
+    {
+      "level": 37,
+      "move": "double-team"
+    },
+    {
+      "level": 38,
+      "move": "air-slash"
+    },
+    {
+      "level": 40,
+      "move": "x-scissor"
+    },
+    {
+      "level": 41,
+      "move": "double-team"
+    },
+    {
+      "level": 41,
+      "move": "x-scissor"
+    },
+    {
+      "level": 42,
+      "move": "swords-dance"
+    },
+    {
+      "level": 42,
+      "move": "agility"
+    },
+    {
+      "level": 43,
+      "move": "close-combat"
+    },
+    {
+      "level": 44,
+      "move": "swords-dance"
+    },
+    {
+      "level": 44,
+      "move": "laser-focus"
+    },
+    {
+      "level": 45,
+      "move": "night-slash"
+    },
+    {
+      "level": 46,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 48,
+      "move": "swords-dance"
+    },
+    {
+      "level": 48,
+      "move": "double-team"
+    },
+    {
+      "level": 49,
+      "move": "double-hit"
+    },
+    {
+      "level": 50,
+      "move": "wing-attack"
+    },
+    {
+      "level": 50,
+      "move": "air-slash"
+    },
+    {
+      "level": 50,
+      "move": "x-scissor"
+    },
+    {
+      "level": 53,
+      "move": "air-slash"
+    },
+    {
+      "level": 57,
+      "move": "swords-dance"
+    },
+    {
+      "level": 61,
+      "move": "feint"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 212,
+      "method": "held_item",
+      "condition": "metal-coat"
+    },
+    {
+      "into": 900,
+      "method": "item",
+      "condition": "black-augurite"
+    }
+  ],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swarm",
+    "technician"
+  ],
+  "hidden_ability": "steadfast",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0123.png",
+    "back": "res://assets/sprites/pokemon/back/0123.png",
+    "icon": "res://assets/sprites/pokemon/icon/0123.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0123.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0123.png"
+  }
+}

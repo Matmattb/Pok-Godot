@@ -1,0 +1,437 @@
+{
+  "id": 122,
+  "name": "mr-mime",
+  "name_fr": "M. Mime",
+  "genus_fr": "Pokémon Bloqueur",
+  "description_fr": "En modifiant les molécules de l’air du bout de ses doigts, il parvient à créer un mur invisible devant lui.",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 45,
+    "defense": 65,
+    "sp_attack": 100,
+    "sp_defense": 120,
+    "speed": 90
+  },
+  "height": 13,
+  "weight": 545,
+  "exp_yield": 161,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "barrier"
+    },
+    {
+      "level": 1,
+      "move": "baton-pass"
+    },
+    {
+      "level": 1,
+      "move": "encore"
+    },
+    {
+      "level": 1,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "power-swap"
+    },
+    {
+      "level": 1,
+      "move": "guard-swap"
+    },
+    {
+      "level": 1,
+      "move": "wide-guard"
+    },
+    {
+      "level": 1,
+      "move": "quick-guard"
+    },
+    {
+      "level": 1,
+      "move": "misty-terrain"
+    },
+    {
+      "level": 4,
+      "move": "copycat"
+    },
+    {
+      "level": 5,
+      "move": "confusion"
+    },
+    {
+      "level": 6,
+      "move": "confusion"
+    },
+    {
+      "level": 6,
+      "move": "hypnosis"
+    },
+    {
+      "level": 6,
+      "move": "meditate"
+    },
+    {
+      "level": 8,
+      "move": "meditate"
+    },
+    {
+      "level": 8,
+      "move": "substitute"
+    },
+    {
+      "level": 9,
+      "move": "substitute"
+    },
+    {
+      "level": 10,
+      "move": "double-slap"
+    },
+    {
+      "level": 11,
+      "move": "double-slap"
+    },
+    {
+      "level": 11,
+      "move": "substitute"
+    },
+    {
+      "level": 11,
+      "move": "encore"
+    },
+    {
+      "level": 11,
+      "move": "iron-defense"
+    },
+    {
+      "level": 12,
+      "move": "confusion"
+    },
+    {
+      "level": 12,
+      "move": "meditate"
+    },
+    {
+      "level": 13,
+      "move": "meditate"
+    },
+    {
+      "level": 15,
+      "move": "double-slap"
+    },
+    {
+      "level": 15,
+      "move": "confusion"
+    },
+    {
+      "level": 15,
+      "move": "mimic"
+    },
+    {
+      "level": 15,
+      "move": "psywave"
+    },
+    {
+      "level": 16,
+      "move": "meditate"
+    },
+    {
+      "level": 16,
+      "move": "mimic"
+    },
+    {
+      "level": 16,
+      "move": "role-play"
+    },
+    {
+      "level": 17,
+      "move": "double-slap"
+    },
+    {
+      "level": 18,
+      "move": "mimic"
+    },
+    {
+      "level": 18,
+      "move": "encore"
+    },
+    {
+      "level": 18,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 19,
+      "move": "light-screen"
+    },
+    {
+      "level": 19,
+      "move": "reflect"
+    },
+    {
+      "level": 20,
+      "move": "psywave"
+    },
+    {
+      "level": 20,
+      "move": "protect"
+    },
+    {
+      "level": 21,
+      "move": "double-slap"
+    },
+    {
+      "level": 21,
+      "move": "light-screen"
+    },
+    {
+      "level": 21,
+      "move": "reflect"
+    },
+    {
+      "level": 22,
+      "move": "light-screen"
+    },
+    {
+      "level": 22,
+      "move": "reflect"
+    },
+    {
+      "level": 22,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 23,
+      "move": "light-screen"
+    },
+    {
+      "level": 24,
+      "move": "recycle"
+    },
+    {
+      "level": 25,
+      "move": "psybeam"
+    },
+    {
+      "level": 25,
+      "move": "mimic"
+    },
+    {
+      "level": 25,
+      "move": "encore"
+    },
+    {
+      "level": 26,
+      "move": "light-screen"
+    },
+    {
+      "level": 26,
+      "move": "reflect"
+    },
+    {
+      "level": 26,
+      "move": "encore"
+    },
+    {
+      "level": 28,
+      "move": "psybeam"
+    },
+    {
+      "level": 29,
+      "move": "psybeam"
+    },
+    {
+      "level": 29,
+      "move": "substitute"
+    },
+    {
+      "level": 30,
+      "move": "psybeam"
+    },
+    {
+      "level": 31,
+      "move": "double-slap"
+    },
+    {
+      "level": 31,
+      "move": "encore"
+    },
+    {
+      "level": 32,
+      "move": "mimic"
+    },
+    {
+      "level": 32,
+      "move": "recycle"
+    },
+    {
+      "level": 33,
+      "move": "recycle"
+    },
+    {
+      "level": 34,
+      "move": "psychic"
+    },
+    {
+      "level": 36,
+      "move": "psybeam"
+    },
+    {
+      "level": 36,
+      "move": "light-screen"
+    },
+    {
+      "level": 36,
+      "move": "reflect"
+    },
+    {
+      "level": 36,
+      "move": "safeguard"
+    },
+    {
+      "level": 36,
+      "move": "trick"
+    },
+    {
+      "level": 37,
+      "move": "trick"
+    },
+    {
+      "level": 39,
+      "move": "psychic"
+    },
+    {
+      "level": 39,
+      "move": "meditate"
+    },
+    {
+      "level": 40,
+      "move": "substitute"
+    },
+    {
+      "level": 40,
+      "move": "role-play"
+    },
+    {
+      "level": 40,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 41,
+      "move": "baton-pass"
+    },
+    {
+      "level": 41,
+      "move": "role-play"
+    },
+    {
+      "level": 43,
+      "move": "psychic"
+    },
+    {
+      "level": 43,
+      "move": "role-play"
+    },
+    {
+      "level": 43,
+      "move": "calm-mind"
+    },
+    {
+      "level": 44,
+      "move": "dazzling-gleam"
+    },
+    {
+      "level": 45,
+      "move": "psychic"
+    },
+    {
+      "level": 46,
+      "move": "psychic"
+    },
+    {
+      "level": 46,
+      "move": "safeguard"
+    },
+    {
+      "level": 46,
+      "move": "baton-pass"
+    },
+    {
+      "level": 46,
+      "move": "dazzling-gleam"
+    },
+    {
+      "level": 47,
+      "move": "substitute"
+    },
+    {
+      "level": 47,
+      "move": "baton-pass"
+    },
+    {
+      "level": 48,
+      "move": "psychic"
+    },
+    {
+      "level": 49,
+      "move": "baton-pass"
+    },
+    {
+      "level": 50,
+      "move": "safeguard"
+    },
+    {
+      "level": 52,
+      "move": "teeter-dance"
+    },
+    {
+      "level": 53,
+      "move": "safeguard"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 866,
+      "method": "level",
+      "condition": 42
+    }
+  ],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "soundproof",
+    "filter"
+  ],
+  "hidden_ability": "technician",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0122.png",
+    "back": "res://assets/sprites/pokemon/back/0122.png",
+    "icon": "res://assets/sprites/pokemon/icon/0122.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0122.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0122.png"
+  }
+}

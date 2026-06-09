@@ -1,17 +1,11 @@
 extends Node
 
-
-# Declare member variables here. Examples:
-# var a = 2
-# var b = "text"
-
-
-# Called when the node enters the scene tree for the first time.
 func _ready():
-	pass # Replace with function body.
+	pass
 
 func get_player():
-	return get_node("/root/SceneManager/CurrentScene").get_children().back().find_child("Player")
+	# get_children().back() récupère le dernier enfant. find_child remplace find_node.
+	return get_node("/root/SceneManager/CurrentScene").get_children().back().find_child("Player", true, false)
 
 func get_scene_manager():
 	return get_node("/root/SceneManager")

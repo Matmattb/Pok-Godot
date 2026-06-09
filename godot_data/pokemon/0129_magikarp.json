@@ -1,0 +1,68 @@
+{
+  "id": 129,
+  "name": "magikarp",
+  "name_fr": "Magicarpe",
+  "genus_fr": "Pokémon Poisson",
+  "description_fr": "Un vénérable Magicarpe peut franchir une montagne en utilisant Trempette. Mais c’est tout...",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 20,
+    "attack": 10,
+    "defense": 55,
+    "sp_attack": 15,
+    "sp_defense": 20,
+    "speed": 80
+  },
+  "height": 9,
+  "weight": 100,
+  "exp_yield": 40,
+  "exp_curve": "slow",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 15,
+      "move": "tackle"
+    },
+    {
+      "level": 25,
+      "move": "flail"
+    },
+    {
+      "level": 30,
+      "move": "flail"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 130,
+      "method": "level",
+      "condition": 20
+    }
+  ],
+  "egg_groups": [
+    "water2",
+    "dragon"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swift-swim"
+  ],
+  "hidden_ability": "rattled",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0129.png",
+    "back": "res://assets/sprites/pokemon/back/0129.png",
+    "icon": "res://assets/sprites/pokemon/icon/0129.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0129.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0129.png"
+  }
+}

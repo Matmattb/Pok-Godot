@@ -1,0 +1,284 @@
+{
+  "id": 139,
+  "name": "omastar",
+  "name_fr": "Amonistar",
+  "genus_fr": "Pokémon Spirale",
+  "description_fr": "On pense que ce Pokémon a disparu parce que sa coquille en spirale était devenue trop grosse.",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 60,
+    "defense": 125,
+    "sp_attack": 115,
+    "sp_defense": 70,
+    "speed": 55
+  },
+  "height": 10,
+  "weight": 350,
+  "exp_yield": 173,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 0,
+      "move": "crunch"
+    },
+    {
+      "level": 1,
+      "move": "bind"
+    },
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "horn-attack"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 1,
+      "move": "bide"
+    },
+    {
+      "level": 1,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 1,
+      "move": "rollout"
+    },
+    {
+      "level": 1,
+      "move": "crunch"
+    },
+    {
+      "level": 4,
+      "move": "withdraw"
+    },
+    {
+      "level": 7,
+      "move": "bite"
+    },
+    {
+      "level": 10,
+      "move": "water-gun"
+    },
+    {
+      "level": 11,
+      "move": "leer"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "water-gun"
+    },
+    {
+      "level": 16,
+      "move": "rollout"
+    },
+    {
+      "level": 19,
+      "move": "leer"
+    },
+    {
+      "level": 19,
+      "move": "water-gun"
+    },
+    {
+      "level": 20,
+      "move": "leer"
+    },
+    {
+      "level": 22,
+      "move": "bite"
+    },
+    {
+      "level": 25,
+      "move": "mud-shot"
+    },
+    {
+      "level": 26,
+      "move": "rock-throw"
+    },
+    {
+      "level": 28,
+      "move": "brine"
+    },
+    {
+      "level": 30,
+      "move": "ancient-power"
+    },
+    {
+      "level": 31,
+      "move": "leer"
+    },
+    {
+      "level": 33,
+      "move": "protect"
+    },
+    {
+      "level": 34,
+      "move": "horn-attack"
+    },
+    {
+      "level": 34,
+      "move": "protect"
+    },
+    {
+      "level": 35,
+      "move": "brine"
+    },
+    {
+      "level": 37,
+      "move": "rock-slide"
+    },
+    {
+      "level": 37,
+      "move": "protect"
+    },
+    {
+      "level": 37,
+      "move": "ancient-power"
+    },
+    {
+      "level": 39,
+      "move": "leer"
+    },
+    {
+      "level": 40,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 43,
+      "move": "protect"
+    },
+    {
+      "level": 44,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 46,
+      "move": "tickle"
+    },
+    {
+      "level": 48,
+      "move": "tickle"
+    },
+    {
+      "level": 49,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 49,
+      "move": "rock-blast"
+    },
+    {
+      "level": 50,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 54,
+      "move": "ancient-power"
+    },
+    {
+      "level": 55,
+      "move": "ancient-power"
+    },
+    {
+      "level": 56,
+      "move": "surf"
+    },
+    {
+      "level": 56,
+      "move": "rock-blast"
+    },
+    {
+      "level": 60,
+      "move": "shell-smash"
+    },
+    {
+      "level": 63,
+      "move": "shell-smash"
+    },
+    {
+      "level": 65,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 67,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 67,
+      "move": "shell-smash"
+    },
+    {
+      "level": 70,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 75,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1",
+    "water3"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "swift-swim",
+    "shell-armor"
+  ],
+  "hidden_ability": "weak-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0139.png",
+    "back": "res://assets/sprites/pokemon/back/0139.png",
+    "icon": "res://assets/sprites/pokemon/icon/0139.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0139.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0139.png"
+  }
+}

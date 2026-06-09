@@ -1,0 +1,237 @@
+{
+  "id": 193,
+  "name": "yanma",
+  "name_fr": "Yanma",
+  "genus_fr": "Pokémon Translaile",
+  "description_fr": "La vitesse de ses ailes lui permet un vol stationnaire. Il surveille ainsi tout son territoire.",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 65,
+    "defense": 45,
+    "sp_attack": 75,
+    "sp_defense": 45,
+    "speed": 95
+  },
+  "height": 12,
+  "weight": 380,
+  "exp_yield": 78,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "foresight"
+    },
+    {
+      "level": 6,
+      "move": "gust"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 7,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "double-team"
+    },
+    {
+      "level": 11,
+      "move": "silver-wind"
+    },
+    {
+      "level": 12,
+      "move": "double-team"
+    },
+    {
+      "level": 13,
+      "move": "double-team"
+    },
+    {
+      "level": 14,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 14,
+      "move": "air-cutter"
+    },
+    {
+      "level": 14,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 17,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 17,
+      "move": "detect"
+    },
+    {
+      "level": 18,
+      "move": "hypnosis"
+    },
+    {
+      "level": 19,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 22,
+      "move": "supersonic"
+    },
+    {
+      "level": 23,
+      "move": "hypnosis"
+    },
+    {
+      "level": 25,
+      "move": "detect"
+    },
+    {
+      "level": 25,
+      "move": "air-slash"
+    },
+    {
+      "level": 27,
+      "move": "uproar"
+    },
+    {
+      "level": 28,
+      "move": "detect"
+    },
+    {
+      "level": 30,
+      "move": "string-shot"
+    },
+    {
+      "level": 30,
+      "move": "pursuit"
+    },
+    {
+      "level": 30,
+      "move": "bug-bite"
+    },
+    {
+      "level": 31,
+      "move": "supersonic"
+    },
+    {
+      "level": 33,
+      "move": "ancient-power"
+    },
+    {
+      "level": 34,
+      "move": "ancient-power"
+    },
+    {
+      "level": 34,
+      "move": "uproar"
+    },
+    {
+      "level": 37,
+      "move": "wing-attack"
+    },
+    {
+      "level": 37,
+      "move": "swift"
+    },
+    {
+      "level": 37,
+      "move": "uproar"
+    },
+    {
+      "level": 38,
+      "move": "hypnosis"
+    },
+    {
+      "level": 39,
+      "move": "wing-attack"
+    },
+    {
+      "level": 43,
+      "move": "wing-attack"
+    },
+    {
+      "level": 43,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 45,
+      "move": "supersonic"
+    },
+    {
+      "level": 46,
+      "move": "screech"
+    },
+    {
+      "level": 49,
+      "move": "screech"
+    },
+    {
+      "level": 49,
+      "move": "u-turn"
+    },
+    {
+      "level": 50,
+      "move": "screech"
+    },
+    {
+      "level": 54,
+      "move": "air-slash"
+    },
+    {
+      "level": 57,
+      "move": "bug-buzz"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 469,
+      "method": "move",
+      "condition": "ancient-power"
+    }
+  ],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "speed-boost",
+    "compound-eyes"
+  ],
+  "hidden_ability": "frisk",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0193.png",
+    "back": "res://assets/sprites/pokemon/back/0193.png",
+    "icon": "res://assets/sprites/pokemon/icon/0193.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0193.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0193.png"
+  }
+}

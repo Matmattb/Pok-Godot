@@ -1,0 +1,305 @@
+{
+  "id": 163,
+  "name": "hoothoot",
+  "name_fr": "Hoothoot",
+  "genus_fr": "Pokémon Hibou",
+  "description_fr": "Il hulule chaque jour à la même heure. Dans certaines cultures, il incarne la sagesse.",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 30,
+    "defense": 30,
+    "sp_attack": 36,
+    "sp_defense": 56,
+    "speed": 50
+  },
+  "height": 7,
+  "weight": 212,
+  "exp_yield": 52,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "foresight"
+    },
+    {
+      "level": 3,
+      "move": "tackle"
+    },
+    {
+      "level": 4,
+      "move": "hypnosis"
+    },
+    {
+      "level": 5,
+      "move": "hypnosis"
+    },
+    {
+      "level": 5,
+      "move": "foresight"
+    },
+    {
+      "level": 6,
+      "move": "foresight"
+    },
+    {
+      "level": 6,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 7,
+      "move": "peck"
+    },
+    {
+      "level": 9,
+      "move": "peck"
+    },
+    {
+      "level": 9,
+      "move": "confusion"
+    },
+    {
+      "level": 9,
+      "move": "hypnosis"
+    },
+    {
+      "level": 10,
+      "move": "confusion"
+    },
+    {
+      "level": 11,
+      "move": "peck"
+    },
+    {
+      "level": 12,
+      "move": "reflect"
+    },
+    {
+      "level": 13,
+      "move": "peck"
+    },
+    {
+      "level": 13,
+      "move": "uproar"
+    },
+    {
+      "level": 13,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 15,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 15,
+      "move": "defog"
+    },
+    {
+      "level": 16,
+      "move": "hypnosis"
+    },
+    {
+      "level": 16,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 17,
+      "move": "reflect"
+    },
+    {
+      "level": 18,
+      "move": "air-slash"
+    },
+    {
+      "level": 19,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 21,
+      "move": "confusion"
+    },
+    {
+      "level": 21,
+      "move": "extrasensory"
+    },
+    {
+      "level": 22,
+      "move": "reflect"
+    },
+    {
+      "level": 22,
+      "move": "extrasensory"
+    },
+    {
+      "level": 24,
+      "move": "take-down"
+    },
+    {
+      "level": 25,
+      "move": "take-down"
+    },
+    {
+      "level": 25,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 27,
+      "move": "uproar"
+    },
+    {
+      "level": 28,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "reflect"
+    },
+    {
+      "level": 29,
+      "move": "take-down"
+    },
+    {
+      "level": 29,
+      "move": "air-slash"
+    },
+    {
+      "level": 30,
+      "move": "roost"
+    },
+    {
+      "level": 31,
+      "move": "air-slash"
+    },
+    {
+      "level": 33,
+      "move": "air-slash"
+    },
+    {
+      "level": 33,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 33,
+      "move": "moonblast"
+    },
+    {
+      "level": 34,
+      "move": "confusion"
+    },
+    {
+      "level": 34,
+      "move": "uproar"
+    },
+    {
+      "level": 36,
+      "move": "hypnosis"
+    },
+    {
+      "level": 37,
+      "move": "extrasensory"
+    },
+    {
+      "level": 37,
+      "move": "roost"
+    },
+    {
+      "level": 37,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 39,
+      "move": "dream-eater"
+    },
+    {
+      "level": 40,
+      "move": "moonblast"
+    },
+    {
+      "level": 41,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 41,
+      "move": "synchronoise"
+    },
+    {
+      "level": 43,
+      "move": "synchronoise"
+    },
+    {
+      "level": 45,
+      "move": "extrasensory"
+    },
+    {
+      "level": 45,
+      "move": "roost"
+    },
+    {
+      "level": 46,
+      "move": "dream-eater"
+    },
+    {
+      "level": 48,
+      "move": "dream-eater"
+    },
+    {
+      "level": 49,
+      "move": "dream-eater"
+    },
+    {
+      "level": 49,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 53,
+      "move": "roost"
+    },
+    {
+      "level": 57,
+      "move": "dream-eater"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 164,
+      "method": "level",
+      "condition": 20
+    }
+  ],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "insomnia",
+    "keen-eye"
+  ],
+  "hidden_ability": "tinted-lens",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0163.png",
+    "back": "res://assets/sprites/pokemon/back/0163.png",
+    "icon": "res://assets/sprites/pokemon/icon/0163.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0163.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0163.png"
+  }
+}

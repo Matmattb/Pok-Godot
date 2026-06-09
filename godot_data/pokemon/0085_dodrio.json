@@ -1,0 +1,343 @@
+{
+  "id": 85,
+  "name": "dodrio",
+  "name_fr": "Dodrio",
+  "genus_fr": "Pokémon Trioiseau",
+  "description_fr": "Quand Doduo connaît cette étrange évolution, l’une de ses têtes se dédouble. Il atteint les 60 km/h.",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 110,
+    "defense": 70,
+    "sp_attack": 60,
+    "sp_defense": 60,
+    "speed": 110
+  },
+  "height": 18,
+  "weight": 852,
+  "exp_yield": 165,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "tri-attack"
+    },
+    {
+      "level": 1,
+      "move": "fury-attack"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "rage"
+    },
+    {
+      "level": 1,
+      "move": "mirror-move"
+    },
+    {
+      "level": 1,
+      "move": "tri-attack"
+    },
+    {
+      "level": 1,
+      "move": "pursuit"
+    },
+    {
+      "level": 1,
+      "move": "pluck"
+    },
+    {
+      "level": 5,
+      "move": "quick-attack"
+    },
+    {
+      "level": 8,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "rage"
+    },
+    {
+      "level": 9,
+      "move": "rage"
+    },
+    {
+      "level": 9,
+      "move": "pursuit"
+    },
+    {
+      "level": 10,
+      "move": "rage"
+    },
+    {
+      "level": 12,
+      "move": "fury-attack"
+    },
+    {
+      "level": 13,
+      "move": "fury-attack"
+    },
+    {
+      "level": 14,
+      "move": "fury-attack"
+    },
+    {
+      "level": 15,
+      "move": "wing-attack"
+    },
+    {
+      "level": 15,
+      "move": "pursuit"
+    },
+    {
+      "level": 15,
+      "move": "pluck"
+    },
+    {
+      "level": 16,
+      "move": "fury-attack"
+    },
+    {
+      "level": 17,
+      "move": "pursuit"
+    },
+    {
+      "level": 19,
+      "move": "pursuit"
+    },
+    {
+      "level": 19,
+      "move": "pluck"
+    },
+    {
+      "level": 19,
+      "move": "double-hit"
+    },
+    {
+      "level": 20,
+      "move": "growl"
+    },
+    {
+      "level": 21,
+      "move": "tri-attack"
+    },
+    {
+      "level": 21,
+      "move": "pluck"
+    },
+    {
+      "level": 22,
+      "move": "agility"
+    },
+    {
+      "level": 22,
+      "move": "double-hit"
+    },
+    {
+      "level": 23,
+      "move": "agility"
+    },
+    {
+      "level": 23,
+      "move": "uproar"
+    },
+    {
+      "level": 24,
+      "move": "fury-attack"
+    },
+    {
+      "level": 25,
+      "move": "rage"
+    },
+    {
+      "level": 25,
+      "move": "tri-attack"
+    },
+    {
+      "level": 26,
+      "move": "agility"
+    },
+    {
+      "level": 26,
+      "move": "uproar"
+    },
+    {
+      "level": 27,
+      "move": "drill-peck"
+    },
+    {
+      "level": 28,
+      "move": "acupressure"
+    },
+    {
+      "level": 29,
+      "move": "uproar"
+    },
+    {
+      "level": 29,
+      "move": "acupressure"
+    },
+    {
+      "level": 30,
+      "move": "drill-peck"
+    },
+    {
+      "level": 30,
+      "move": "acupressure"
+    },
+    {
+      "level": 34,
+      "move": "swords-dance"
+    },
+    {
+      "level": 34,
+      "move": "tri-attack"
+    },
+    {
+      "level": 34,
+      "move": "acupressure"
+    },
+    {
+      "level": 35,
+      "move": "agility"
+    },
+    {
+      "level": 37,
+      "move": "swords-dance"
+    },
+    {
+      "level": 38,
+      "move": "swords-dance"
+    },
+    {
+      "level": 38,
+      "move": "drill-peck"
+    },
+    {
+      "level": 38,
+      "move": "uproar"
+    },
+    {
+      "level": 39,
+      "move": "rage"
+    },
+    {
+      "level": 41,
+      "move": "drill-peck"
+    },
+    {
+      "level": 41,
+      "move": "agility"
+    },
+    {
+      "level": 43,
+      "move": "jump-kick"
+    },
+    {
+      "level": 43,
+      "move": "endeavor"
+    },
+    {
+      "level": 43,
+      "move": "lunge"
+    },
+    {
+      "level": 45,
+      "move": "tri-attack"
+    },
+    {
+      "level": 47,
+      "move": "drill-peck"
+    },
+    {
+      "level": 47,
+      "move": "agility"
+    },
+    {
+      "level": 47,
+      "move": "uproar"
+    },
+    {
+      "level": 48,
+      "move": "jump-kick"
+    },
+    {
+      "level": 50,
+      "move": "thrash"
+    },
+    {
+      "level": 51,
+      "move": "agility"
+    },
+    {
+      "level": 52,
+      "move": "endeavor"
+    },
+    {
+      "level": 53,
+      "move": "endeavor"
+    },
+    {
+      "level": 54,
+      "move": "endeavor"
+    },
+    {
+      "level": 56,
+      "move": "thrash"
+    },
+    {
+      "level": 59,
+      "move": "thrash"
+    },
+    {
+      "level": 60,
+      "move": "thrash"
+    },
+    {
+      "level": 60,
+      "move": "agility"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "run-away",
+    "early-bird"
+  ],
+  "hidden_ability": "tangled-feet",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0085.png",
+    "back": "res://assets/sprites/pokemon/back/0085.png",
+    "icon": "res://assets/sprites/pokemon/icon/0085.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0085.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0085.png"
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "id": 111,
+  "name": "rhyhorn",
+  "name_fr": "Rhinocorne",
+  "genus_fr": "Pokémon Piquant",
+  "description_fr": "Ses puissantes charges pourraient démolir n’importe quel bâtiment. Dommage qu’il soit stupide.",
+  "types": [
+    "ground",
+    "rock"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 85,
+    "defense": 95,
+    "sp_attack": 30,
+    "sp_defense": 30,
+    "speed": 25
+  },
+  "height": 10,
+  "weight": 1150,
+  "exp_yield": 69,
+  "exp_curve": "slow",
+  "catch_rate": 120,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "stomp"
+    },
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "horn-attack"
+    },
+    {
+      "level": 1,
+      "move": "fury-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "fury-attack"
+    },
+    {
+      "level": 5,
+      "move": "smack-down"
+    },
+    {
+      "level": 6,
+      "move": "bulldoze"
+    },
+    {
+      "level": 7,
+      "move": "fury-attack"
+    },
+    {
+      "level": 8,
+      "move": "stomp"
+    },
+    {
+      "level": 9,
+      "move": "stomp"
+    },
+    {
+      "level": 9,
+      "move": "scary-face"
+    },
+    {
+      "level": 10,
+      "move": "stomp"
+    },
+    {
+      "level": 10,
+      "move": "bulldoze"
+    },
+    {
+      "level": 11,
+      "move": "rock-smash"
+    },
+    {
+      "level": 12,
+      "move": "stomp"
+    },
+    {
+      "level": 12,
+      "move": "fury-attack"
+    },
+    {
+      "level": 13,
+      "move": "stomp"
+    },
+    {
+      "level": 13,
+      "move": "fury-attack"
+    },
+    {
+      "level": 13,
+      "move": "smack-down"
+    },
+    {
+      "level": 15,
+      "move": "horn-attack"
+    },
+    {
+      "level": 15,
+      "move": "fury-attack"
+    },
+    {
+      "level": 17,
+      "move": "stomp"
+    },
+    {
+      "level": 18,
+      "move": "stealth-rock"
+    },
+    {
+      "level": 19,
+      "move": "fury-attack"
+    },
+    {
+      "level": 19,
+      "move": "rock-throw"
+    },
+    {
+      "level": 19,
+      "move": "scary-face"
+    },
+    {
+      "level": 20,
+      "move": "scary-face"
+    },
+    {
+      "level": 21,
+      "move": "scary-face"
+    },
+    {
+      "level": 21,
+      "move": "bulldoze"
+    },
+    {
+      "level": 23,
+      "move": "rock-blast"
+    },
+    {
+      "level": 24,
+      "move": "scary-face"
+    },
+    {
+      "level": 24,
+      "move": "drill-run"
+    },
+    {
+      "level": 25,
+      "move": "stomp"
+    },
+    {
+      "level": 25,
+      "move": "rock-slide"
+    },
+    {
+      "level": 25,
+      "move": "rock-blast"
+    },
+    {
+      "level": 25,
+      "move": "chip-away"
+    },
+    {
+      "level": 29,
+      "move": "rock-blast"
+    },
+    {
+      "level": 30,
+      "move": "stomp"
+    },
+    {
+      "level": 30,
+      "move": "rock-blast"
+    },
+    {
+      "level": 30,
+      "move": "bulldoze"
+    },
+    {
+      "level": 31,
+      "move": "take-down"
+    },
+    {
+      "level": 31,
+      "move": "scary-face"
+    },
+    {
+      "level": 33,
+      "move": "take-down"
+    },
+    {
+      "level": 33,
+      "move": "drill-run"
+    },
+    {
+      "level": 34,
+      "move": "chip-away"
+    },
+    {
+      "level": 34,
+      "move": "high-horsepower"
+    },
+    {
+      "level": 35,
+      "move": "tail-whip"
+    },
+    {
+      "level": 35,
+      "move": "drill-run"
+    },
+    {
+      "level": 36,
+      "move": "megahorn"
+    },
+    {
+      "level": 37,
+      "move": "horn-drill"
+    },
+    {
+      "level": 37,
+      "move": "take-down"
+    },
+    {
+      "level": 38,
+      "move": "horn-drill"
+    },
+    {
+      "level": 40,
+      "move": "fury-attack"
+    },
+    {
+      "level": 40,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "stone-edge"
+    },
+    {
+      "level": 43,
+      "move": "take-down"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "rock-slide"
+    },
+    {
+      "level": 45,
+      "move": "horn-drill"
+    },
+    {
+      "level": 45,
+      "move": "earthquake"
+    },
+    {
+      "level": 45,
+      "move": "stone-edge"
+    },
+    {
+      "level": 45,
+      "move": "drill-run"
+    },
+    {
+      "level": 48,
+      "move": "earthquake"
+    },
+    {
+      "level": 49,
+      "move": "take-down"
+    },
+    {
+      "level": 49,
+      "move": "earthquake"
+    },
+    {
+      "level": 49,
+      "move": "megahorn"
+    },
+    {
+      "level": 50,
+      "move": "leer"
+    },
+    {
+      "level": 50,
+      "move": "stone-edge"
+    },
+    {
+      "level": 52,
+      "move": "earthquake"
+    },
+    {
+      "level": 52,
+      "move": "giga-impact"
+    },
+    {
+      "level": 52,
+      "move": "stone-edge"
+    },
+    {
+      "level": 53,
+      "move": "horn-drill"
+    },
+    {
+      "level": 55,
+      "move": "horn-drill"
+    },
+    {
+      "level": 55,
+      "move": "take-down"
+    },
+    {
+      "level": 55,
+      "move": "earthquake"
+    },
+    {
+      "level": 55,
+      "move": "megahorn"
+    },
+    {
+      "level": 56,
+      "move": "earthquake"
+    },
+    {
+      "level": 57,
+      "move": "megahorn"
+    },
+    {
+      "level": 60,
+      "move": "horn-drill"
+    },
+    {
+      "level": 63,
+      "move": "horn-drill"
+    },
+    {
+      "level": 67,
+      "move": "megahorn"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 112,
+      "method": "level",
+      "condition": 42
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "lightning-rod",
+    "rock-head"
+  ],
+  "hidden_ability": "reckless",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0111.png",
+    "back": "res://assets/sprites/pokemon/back/0111.png",
+    "icon": "res://assets/sprites/pokemon/icon/0111.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0111.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0111.png"
+  }
+}

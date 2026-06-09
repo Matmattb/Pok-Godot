@@ -1,0 +1,182 @@
+{
+  "id": 154,
+  "name": "meganium",
+  "name_fr": "Méganium",
+  "genus_fr": "Pokémon Herbe",
+  "description_fr": "Son souffle a l’incroyable capacité de ranimer les plantes et les fleurs flétries.",
+  "types": [
+    "grass"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 82,
+    "defense": 100,
+    "sp_attack": 83,
+    "sp_defense": 100,
+    "speed": 80
+  },
+  "height": 18,
+  "weight": 1005,
+  "exp_yield": 236,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "petal-dance"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 1,
+      "move": "poison-powder"
+    },
+    {
+      "level": 1,
+      "move": "petal-dance"
+    },
+    {
+      "level": 1,
+      "move": "reflect"
+    },
+    {
+      "level": 1,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 6,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 8,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 9,
+      "move": "poison-powder"
+    },
+    {
+      "level": 12,
+      "move": "reflect"
+    },
+    {
+      "level": 12,
+      "move": "synthesis"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 18,
+      "move": "reflect"
+    },
+    {
+      "level": 22,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 23,
+      "move": "synthesis"
+    },
+    {
+      "level": 26,
+      "move": "leech-seed"
+    },
+    {
+      "level": 26,
+      "move": "nature-power"
+    },
+    {
+      "level": 26,
+      "move": "natural-gift"
+    },
+    {
+      "level": 31,
+      "move": "body-slam"
+    },
+    {
+      "level": 32,
+      "move": "petal-dance"
+    },
+    {
+      "level": 34,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 40,
+      "move": "light-screen"
+    },
+    {
+      "level": 41,
+      "move": "light-screen"
+    },
+    {
+      "level": 46,
+      "move": "body-slam"
+    },
+    {
+      "level": 51,
+      "move": "safeguard"
+    },
+    {
+      "level": 54,
+      "move": "safeguard"
+    },
+    {
+      "level": 60,
+      "move": "giga-drain"
+    },
+    {
+      "level": 60,
+      "move": "aromatherapy"
+    },
+    {
+      "level": 61,
+      "move": "solar-beam"
+    },
+    {
+      "level": 65,
+      "move": "solar-beam"
+    },
+    {
+      "level": 66,
+      "move": "solar-beam"
+    },
+    {
+      "level": 70,
+      "move": "petal-blizzard"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "plant"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "overgrow"
+  ],
+  "hidden_ability": "leaf-guard",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0154.png",
+    "back": "res://assets/sprites/pokemon/back/0154.png",
+    "icon": "res://assets/sprites/pokemon/icon/0154.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0154.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0154.png"
+  }
+}

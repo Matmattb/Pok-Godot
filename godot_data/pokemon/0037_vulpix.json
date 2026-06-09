@@ -1,0 +1,455 @@
+{
+  "id": 37,
+  "name": "vulpix",
+  "name_fr": "Goupix",
+  "genus_fr": "Pokémon Renard",
+  "description_fr": "Il envoie des boules de feu. Avec l’âge, ses six queues en forment de nouvelles.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 38,
+    "attack": 41,
+    "defense": 40,
+    "sp_attack": 50,
+    "sp_defense": 65,
+    "speed": 65
+  },
+  "height": 6,
+  "weight": 99,
+  "exp_yield": 60,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "disable"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "quick-attack"
+    },
+    {
+      "level": 7,
+      "move": "roar"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 7,
+      "move": "quick-attack"
+    },
+    {
+      "level": 8,
+      "move": "quick-attack"
+    },
+    {
+      "level": 9,
+      "move": "roar"
+    },
+    {
+      "level": 9,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "quick-attack"
+    },
+    {
+      "level": 12,
+      "move": "fire-spin"
+    },
+    {
+      "level": 12,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 12,
+      "move": "spite"
+    },
+    {
+      "level": 13,
+      "move": "roar"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 14,
+      "move": "fire-spin"
+    },
+    {
+      "level": 14,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 14,
+      "move": "will-o-wisp"
+    },
+    {
+      "level": 15,
+      "move": "fire-spin"
+    },
+    {
+      "level": 15,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 15,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 16,
+      "move": "quick-attack"
+    },
+    {
+      "level": 16,
+      "move": "incinerate"
+    },
+    {
+      "level": 17,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 17,
+      "move": "will-o-wisp"
+    },
+    {
+      "level": 18,
+      "move": "imprison"
+    },
+    {
+      "level": 18,
+      "move": "payback"
+    },
+    {
+      "level": 19,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 20,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 20,
+      "move": "feint-attack"
+    },
+    {
+      "level": 20,
+      "move": "will-o-wisp"
+    },
+    {
+      "level": 21,
+      "move": "roar"
+    },
+    {
+      "level": 21,
+      "move": "fire-spin"
+    },
+    {
+      "level": 21,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 21,
+      "move": "imprison"
+    },
+    {
+      "level": 21,
+      "move": "hex"
+    },
+    {
+      "level": 23,
+      "move": "feint-attack"
+    },
+    {
+      "level": 23,
+      "move": "flame-burst"
+    },
+    {
+      "level": 24,
+      "move": "flamethrower"
+    },
+    {
+      "level": 24,
+      "move": "will-o-wisp"
+    },
+    {
+      "level": 24,
+      "move": "flame-burst"
+    },
+    {
+      "level": 25,
+      "move": "safeguard"
+    },
+    {
+      "level": 25,
+      "move": "imprison"
+    },
+    {
+      "level": 26,
+      "move": "will-o-wisp"
+    },
+    {
+      "level": 26,
+      "move": "hex"
+    },
+    {
+      "level": 27,
+      "move": "safeguard"
+    },
+    {
+      "level": 28,
+      "move": "roar"
+    },
+    {
+      "level": 28,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 28,
+      "move": "extrasensory"
+    },
+    {
+      "level": 28,
+      "move": "flame-burst"
+    },
+    {
+      "level": 28,
+      "move": "hex"
+    },
+    {
+      "level": 29,
+      "move": "flamethrower"
+    },
+    {
+      "level": 29,
+      "move": "extrasensory"
+    },
+    {
+      "level": 31,
+      "move": "flamethrower"
+    },
+    {
+      "level": 31,
+      "move": "fire-blast"
+    },
+    {
+      "level": 31,
+      "move": "will-o-wisp"
+    },
+    {
+      "level": 31,
+      "move": "extrasensory"
+    },
+    {
+      "level": 31,
+      "move": "payback"
+    },
+    {
+      "level": 32,
+      "move": "flamethrower"
+    },
+    {
+      "level": 33,
+      "move": "safeguard"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 34,
+      "move": "fire-spin"
+    },
+    {
+      "level": 34,
+      "move": "safeguard"
+    },
+    {
+      "level": 34,
+      "move": "payback"
+    },
+    {
+      "level": 35,
+      "move": "flamethrower"
+    },
+    {
+      "level": 36,
+      "move": "flamethrower"
+    },
+    {
+      "level": 36,
+      "move": "safeguard"
+    },
+    {
+      "level": 36,
+      "move": "imprison"
+    },
+    {
+      "level": 37,
+      "move": "flamethrower"
+    },
+    {
+      "level": 37,
+      "move": "fire-spin"
+    },
+    {
+      "level": 37,
+      "move": "grudge"
+    },
+    {
+      "level": 37,
+      "move": "captivate"
+    },
+    {
+      "level": 39,
+      "move": "imprison"
+    },
+    {
+      "level": 39,
+      "move": "extrasensory"
+    },
+    {
+      "level": 40,
+      "move": "fire-spin"
+    },
+    {
+      "level": 41,
+      "move": "fire-spin"
+    },
+    {
+      "level": 41,
+      "move": "grudge"
+    },
+    {
+      "level": 41,
+      "move": "captivate"
+    },
+    {
+      "level": 42,
+      "move": "fire-spin"
+    },
+    {
+      "level": 42,
+      "move": "fire-blast"
+    },
+    {
+      "level": 44,
+      "move": "safeguard"
+    },
+    {
+      "level": 44,
+      "move": "grudge"
+    },
+    {
+      "level": 44,
+      "move": "extrasensory"
+    },
+    {
+      "level": 44,
+      "move": "inferno"
+    },
+    {
+      "level": 47,
+      "move": "fire-blast"
+    },
+    {
+      "level": 47,
+      "move": "grudge"
+    },
+    {
+      "level": 47,
+      "move": "captivate"
+    },
+    {
+      "level": 48,
+      "move": "inferno"
+    },
+    {
+      "level": 50,
+      "move": "inferno"
+    },
+    {
+      "level": 51,
+      "move": "extrasensory"
+    },
+    {
+      "level": 52,
+      "move": "fire-blast"
+    },
+    {
+      "level": 52,
+      "move": "grudge"
+    },
+    {
+      "level": 54,
+      "move": "fire-blast"
+    },
+    {
+      "level": 56,
+      "move": "fire-blast"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 38,
+      "method": "item",
+      "condition": "fire-stone"
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "flash-fire"
+  ],
+  "hidden_ability": "drought",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0037.png",
+    "back": "res://assets/sprites/pokemon/back/0037.png",
+    "icon": "res://assets/sprites/pokemon/icon/0037.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0037.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0037.png"
+  }
+}

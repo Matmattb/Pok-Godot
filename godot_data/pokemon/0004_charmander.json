@@ -1,0 +1,244 @@
+{
+  "id": 4,
+  "name": "charmander",
+  "name_fr": "Salamèche",
+  "genus_fr": "Pokémon Lézard",
+  "description_fr": "La flamme de sa queue symbolise sa vitalité. Elle est intense quand il est en bonne santé.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 39,
+    "attack": 52,
+    "defense": 43,
+    "sp_attack": 60,
+    "sp_defense": 50,
+    "speed": 65
+  },
+  "height": 6,
+  "weight": 85,
+  "exp_yield": 62,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "ember"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "smokescreen"
+    },
+    {
+      "level": 9,
+      "move": "ember"
+    },
+    {
+      "level": 9,
+      "move": "smokescreen"
+    },
+    {
+      "level": 10,
+      "move": "smokescreen"
+    },
+    {
+      "level": 12,
+      "move": "dragon-breath"
+    },
+    {
+      "level": 13,
+      "move": "ember"
+    },
+    {
+      "level": 13,
+      "move": "smokescreen"
+    },
+    {
+      "level": 13,
+      "move": "metal-claw"
+    },
+    {
+      "level": 15,
+      "move": "leer"
+    },
+    {
+      "level": 16,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 17,
+      "move": "fire-fang"
+    },
+    {
+      "level": 18,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 19,
+      "move": "rage"
+    },
+    {
+      "level": 19,
+      "move": "smokescreen"
+    },
+    {
+      "level": 19,
+      "move": "scary-face"
+    },
+    {
+      "level": 20,
+      "move": "slash"
+    },
+    {
+      "level": 22,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 22,
+      "move": "rage"
+    },
+    {
+      "level": 24,
+      "move": "flamethrower"
+    },
+    {
+      "level": 25,
+      "move": "scary-face"
+    },
+    {
+      "level": 25,
+      "move": "fire-fang"
+    },
+    {
+      "level": 27,
+      "move": "fire-spin"
+    },
+    {
+      "level": 28,
+      "move": "slash"
+    },
+    {
+      "level": 28,
+      "move": "scary-face"
+    },
+    {
+      "level": 28,
+      "move": "flame-burst"
+    },
+    {
+      "level": 30,
+      "move": "slash"
+    },
+    {
+      "level": 31,
+      "move": "flamethrower"
+    },
+    {
+      "level": 31,
+      "move": "slash"
+    },
+    {
+      "level": 32,
+      "move": "fire-spin"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 34,
+      "move": "slash"
+    },
+    {
+      "level": 36,
+      "move": "flamethrower"
+    },
+    {
+      "level": 36,
+      "move": "inferno"
+    },
+    {
+      "level": 37,
+      "move": "flamethrower"
+    },
+    {
+      "level": 37,
+      "move": "fire-spin"
+    },
+    {
+      "level": 37,
+      "move": "slash"
+    },
+    {
+      "level": 38,
+      "move": "flamethrower"
+    },
+    {
+      "level": 40,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 43,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 43,
+      "move": "fire-spin"
+    },
+    {
+      "level": 46,
+      "move": "fire-spin"
+    },
+    {
+      "level": 46,
+      "move": "inferno"
+    },
+    {
+      "level": 49,
+      "move": "fire-spin"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 5,
+      "method": "level",
+      "condition": 16
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "dragon"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "blaze"
+  ],
+  "hidden_ability": "solar-power",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0004.png",
+    "back": "res://assets/sprites/pokemon/back/0004.png",
+    "icon": "res://assets/sprites/pokemon/icon/0004.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0004.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0004.png"
+  }
+}

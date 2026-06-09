@@ -1,0 +1,267 @@
+{
+  "id": 239,
+  "name": "elekid",
+  "name_fr": "Élekid",
+  "genus_fr": "Pokémon Électrique",
+  "description_fr": "Un faible courant électrique circule entre ses cornes. Attention à ne pas y mettre la main!",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 63,
+    "defense": 37,
+    "sp_attack": 65,
+    "sp_defense": 55,
+    "speed": 95
+  },
+  "height": 6,
+  "weight": 235,
+  "exp_yield": 72,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 4,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 5,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 6,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 7,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 8,
+      "move": "low-kick"
+    },
+    {
+      "level": 8,
+      "move": "charge"
+    },
+    {
+      "level": 9,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 10,
+      "move": "low-kick"
+    },
+    {
+      "level": 11,
+      "move": "low-kick"
+    },
+    {
+      "level": 11,
+      "move": "spark"
+    },
+    {
+      "level": 12,
+      "move": "swift"
+    },
+    {
+      "level": 15,
+      "move": "shock-wave"
+    },
+    {
+      "level": 16,
+      "move": "swift"
+    },
+    {
+      "level": 16,
+      "move": "shock-wave"
+    },
+    {
+      "level": 17,
+      "move": "light-screen"
+    },
+    {
+      "level": 18,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 19,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 19,
+      "move": "shock-wave"
+    },
+    {
+      "level": 20,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 21,
+      "move": "shock-wave"
+    },
+    {
+      "level": 22,
+      "move": "electro-ball"
+    },
+    {
+      "level": 24,
+      "move": "screech"
+    },
+    {
+      "level": 25,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 25,
+      "move": "light-screen"
+    },
+    {
+      "level": 25,
+      "move": "swift"
+    },
+    {
+      "level": 26,
+      "move": "light-screen"
+    },
+    {
+      "level": 28,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 29,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 31,
+      "move": "electro-ball"
+    },
+    {
+      "level": 32,
+      "move": "discharge"
+    },
+    {
+      "level": 33,
+      "move": "screech"
+    },
+    {
+      "level": 33,
+      "move": "discharge"
+    },
+    {
+      "level": 34,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 34,
+      "move": "discharge"
+    },
+    {
+      "level": 36,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 36,
+      "move": "low-kick"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 37,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 40,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 41,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 41,
+      "move": "discharge"
+    },
+    {
+      "level": 43,
+      "move": "thunder"
+    },
+    {
+      "level": 43,
+      "move": "screech"
+    },
+    {
+      "level": 44,
+      "move": "light-screen"
+    },
+    {
+      "level": 46,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 46,
+      "move": "thunder"
+    },
+    {
+      "level": 48,
+      "move": "thunder"
+    },
+    {
+      "level": 49,
+      "move": "thunder"
+    },
+    {
+      "level": 51,
+      "move": "screech"
+    },
+    {
+      "level": 56,
+      "move": "thunder"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 125,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "static"
+  ],
+  "hidden_ability": "vital-spirit",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0239.png",
+    "back": "res://assets/sprites/pokemon/back/0239.png",
+    "icon": "res://assets/sprites/pokemon/icon/0239.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0239.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0239.png"
+  }
+}

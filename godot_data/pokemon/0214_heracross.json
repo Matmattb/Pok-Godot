@@ -1,0 +1,299 @@
+{
+  "id": 214,
+  "name": "heracross",
+  "name_fr": "Scarhino",
+  "genus_fr": "Pokémon Unicorne",
+  "description_fr": "Il défend vaillamment sa réserve de miel personnelle à grand renfort de coups de corne.",
+  "types": [
+    "bug",
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 125,
+    "defense": 75,
+    "sp_attack": 40,
+    "sp_defense": 95,
+    "speed": 85
+  },
+  "height": 15,
+  "weight": 540,
+  "exp_yield": 175,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "horn-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "endure"
+    },
+    {
+      "level": 1,
+      "move": "arm-thrust"
+    },
+    {
+      "level": 1,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 1,
+      "move": "night-slash"
+    },
+    {
+      "level": 5,
+      "move": "fury-attack"
+    },
+    {
+      "level": 5,
+      "move": "rock-smash"
+    },
+    {
+      "level": 6,
+      "move": "horn-attack"
+    },
+    {
+      "level": 7,
+      "move": "fury-attack"
+    },
+    {
+      "level": 7,
+      "move": "feint"
+    },
+    {
+      "level": 9,
+      "move": "pin-missile"
+    },
+    {
+      "level": 10,
+      "move": "endure"
+    },
+    {
+      "level": 10,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 11,
+      "move": "endure"
+    },
+    {
+      "level": 12,
+      "move": "endure"
+    },
+    {
+      "level": 13,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 15,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 16,
+      "move": "chip-away"
+    },
+    {
+      "level": 17,
+      "move": "fury-attack"
+    },
+    {
+      "level": 19,
+      "move": "fury-attack"
+    },
+    {
+      "level": 19,
+      "move": "counter"
+    },
+    {
+      "level": 19,
+      "move": "brick-break"
+    },
+    {
+      "level": 20,
+      "move": "horn-attack"
+    },
+    {
+      "level": 21,
+      "move": "slash"
+    },
+    {
+      "level": 23,
+      "move": "brick-break"
+    },
+    {
+      "level": 25,
+      "move": "fury-attack"
+    },
+    {
+      "level": 25,
+      "move": "counter"
+    },
+    {
+      "level": 25,
+      "move": "brick-break"
+    },
+    {
+      "level": 27,
+      "move": "counter"
+    },
+    {
+      "level": 28,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "brick-break"
+    },
+    {
+      "level": 29,
+      "move": "swords-dance"
+    },
+    {
+      "level": 30,
+      "move": "counter"
+    },
+    {
+      "level": 30,
+      "move": "brick-break"
+    },
+    {
+      "level": 31,
+      "move": "take-down"
+    },
+    {
+      "level": 31,
+      "move": "pin-missile"
+    },
+    {
+      "level": 34,
+      "move": "take-down"
+    },
+    {
+      "level": 34,
+      "move": "close-combat"
+    },
+    {
+      "level": 35,
+      "move": "take-down"
+    },
+    {
+      "level": 35,
+      "move": "pin-missile"
+    },
+    {
+      "level": 37,
+      "move": "take-down"
+    },
+    {
+      "level": 37,
+      "move": "double-edge"
+    },
+    {
+      "level": 37,
+      "move": "megahorn"
+    },
+    {
+      "level": 37,
+      "move": "feint"
+    },
+    {
+      "level": 37,
+      "move": "close-combat"
+    },
+    {
+      "level": 40,
+      "move": "throat-chop"
+    },
+    {
+      "level": 43,
+      "move": "reversal"
+    },
+    {
+      "level": 43,
+      "move": "close-combat"
+    },
+    {
+      "level": 44,
+      "move": "reversal"
+    },
+    {
+      "level": 45,
+      "move": "thrash"
+    },
+    {
+      "level": 45,
+      "move": "reversal"
+    },
+    {
+      "level": 46,
+      "move": "reversal"
+    },
+    {
+      "level": 46,
+      "move": "megahorn"
+    },
+    {
+      "level": 47,
+      "move": "close-combat"
+    },
+    {
+      "level": 49,
+      "move": "feint"
+    },
+    {
+      "level": 50,
+      "move": "swords-dance"
+    },
+    {
+      "level": 53,
+      "move": "megahorn"
+    },
+    {
+      "level": 54,
+      "move": "megahorn"
+    },
+    {
+      "level": 55,
+      "move": "megahorn"
+    },
+    {
+      "level": 57,
+      "move": "megahorn"
+    },
+    {
+      "level": 60,
+      "move": "close-combat"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swarm",
+    "guts"
+  ],
+  "hidden_ability": "moxie",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0214.png",
+    "back": "res://assets/sprites/pokemon/back/0214.png",
+    "icon": "res://assets/sprites/pokemon/icon/0214.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0214.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0214.png"
+  }
+}

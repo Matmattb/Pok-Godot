@@ -1,0 +1,291 @@
+{
+  "id": 213,
+  "name": "shuckle",
+  "name_fr": "Caratroc",
+  "genus_fr": "Pokémon Pourri",
+  "description_fr": "Il stocke des Baies sous sa carapace. Elles fermentent et produisent des jus délicieux.",
+  "types": [
+    "bug",
+    "rock"
+  ],
+  "base_stats": {
+    "hp": 20,
+    "attack": 10,
+    "defense": 230,
+    "sp_attack": 10,
+    "sp_defense": 230,
+    "speed": 5
+  },
+  "height": 6,
+  "weight": 205,
+  "exp_yield": 177,
+  "exp_curve": "medium_slow",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 1,
+      "move": "bide"
+    },
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 1,
+      "move": "rollout"
+    },
+    {
+      "level": 1,
+      "move": "struggle-bug"
+    },
+    {
+      "level": 1,
+      "move": "sticky-web"
+    },
+    {
+      "level": 5,
+      "move": "rollout"
+    },
+    {
+      "level": 5,
+      "move": "encore"
+    },
+    {
+      "level": 7,
+      "move": "encore"
+    },
+    {
+      "level": 9,
+      "move": "wrap"
+    },
+    {
+      "level": 9,
+      "move": "bide"
+    },
+    {
+      "level": 9,
+      "move": "encore"
+    },
+    {
+      "level": 10,
+      "move": "struggle-bug"
+    },
+    {
+      "level": 12,
+      "move": "struggle-bug"
+    },
+    {
+      "level": 13,
+      "move": "wrap"
+    },
+    {
+      "level": 14,
+      "move": "safeguard"
+    },
+    {
+      "level": 14,
+      "move": "encore"
+    },
+    {
+      "level": 15,
+      "move": "rock-throw"
+    },
+    {
+      "level": 16,
+      "move": "safeguard"
+    },
+    {
+      "level": 19,
+      "move": "safeguard"
+    },
+    {
+      "level": 20,
+      "move": "rest"
+    },
+    {
+      "level": 20,
+      "move": "safeguard"
+    },
+    {
+      "level": 22,
+      "move": "wrap"
+    },
+    {
+      "level": 22,
+      "move": "safeguard"
+    },
+    {
+      "level": 23,
+      "move": "rock-throw"
+    },
+    {
+      "level": 23,
+      "move": "safeguard"
+    },
+    {
+      "level": 25,
+      "move": "rest"
+    },
+    {
+      "level": 27,
+      "move": "wrap"
+    },
+    {
+      "level": 27,
+      "move": "rest"
+    },
+    {
+      "level": 27,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 28,
+      "move": "bide"
+    },
+    {
+      "level": 30,
+      "move": "bug-bite"
+    },
+    {
+      "level": 31,
+      "move": "power-trick"
+    },
+    {
+      "level": 31,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 34,
+      "move": "shell-smash"
+    },
+    {
+      "level": 35,
+      "move": "rest"
+    },
+    {
+      "level": 35,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 35,
+      "move": "guard-split"
+    },
+    {
+      "level": 35,
+      "move": "power-split"
+    },
+    {
+      "level": 37,
+      "move": "rest"
+    },
+    {
+      "level": 37,
+      "move": "rollout"
+    },
+    {
+      "level": 38,
+      "move": "rock-slide"
+    },
+    {
+      "level": 40,
+      "move": "rock-slide"
+    },
+    {
+      "level": 40,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 40,
+      "move": "bug-bite"
+    },
+    {
+      "level": 42,
+      "move": "bug-bite"
+    },
+    {
+      "level": 43,
+      "move": "power-trick"
+    },
+    {
+      "level": 45,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 45,
+      "move": "guard-split"
+    },
+    {
+      "level": 45,
+      "move": "power-split"
+    },
+    {
+      "level": 48,
+      "move": "power-trick"
+    },
+    {
+      "level": 49,
+      "move": "stone-edge"
+    },
+    {
+      "level": 49,
+      "move": "bug-bite"
+    },
+    {
+      "level": 50,
+      "move": "sticky-web"
+    },
+    {
+      "level": 53,
+      "move": "sticky-web"
+    },
+    {
+      "level": 55,
+      "move": "power-trick"
+    },
+    {
+      "level": 55,
+      "move": "guard-split"
+    },
+    {
+      "level": 55,
+      "move": "power-split"
+    },
+    {
+      "level": 60,
+      "move": "stone-edge"
+    },
+    {
+      "level": 65,
+      "move": "shell-smash"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "sturdy",
+    "gluttony"
+  ],
+  "hidden_ability": "contrary",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0213.png",
+    "back": "res://assets/sprites/pokemon/back/0213.png",
+    "icon": "res://assets/sprites/pokemon/icon/0213.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0213.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0213.png"
+  }
+}

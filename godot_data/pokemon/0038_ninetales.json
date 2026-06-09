@@ -1,0 +1,161 @@
+{
+  "id": 38,
+  "name": "ninetales",
+  "name_fr": "Feunard",
+  "genus_fr": "Pokémon Renard",
+  "description_fr": "On raconte que ses neuf queues détiennent un pouvoir mystique. Il peut vivre pendant mille ans.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 73,
+    "attack": 76,
+    "defense": 75,
+    "sp_attack": 81,
+    "sp_defense": 100,
+    "speed": 100
+  },
+  "height": 11,
+  "weight": 199,
+  "exp_yield": 177,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "roar"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "flamethrower"
+    },
+    {
+      "level": 1,
+      "move": "fire-spin"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 1,
+      "move": "fire-blast"
+    },
+    {
+      "level": 1,
+      "move": "spite"
+    },
+    {
+      "level": 1,
+      "move": "safeguard"
+    },
+    {
+      "level": 1,
+      "move": "will-o-wisp"
+    },
+    {
+      "level": 1,
+      "move": "imprison"
+    },
+    {
+      "level": 1,
+      "move": "grudge"
+    },
+    {
+      "level": 1,
+      "move": "extrasensory"
+    },
+    {
+      "level": 1,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 1,
+      "move": "incinerate"
+    },
+    {
+      "level": 1,
+      "move": "inferno"
+    },
+    {
+      "level": 5,
+      "move": "quick-attack"
+    },
+    {
+      "level": 9,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 15,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 21,
+      "move": "hex"
+    },
+    {
+      "level": 29,
+      "move": "extrasensory"
+    },
+    {
+      "level": 37,
+      "move": "flamethrower"
+    },
+    {
+      "level": 43,
+      "move": "fire-spin"
+    },
+    {
+      "level": 45,
+      "move": "fire-spin"
+    },
+    {
+      "level": 47,
+      "move": "fire-blast"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "flash-fire"
+  ],
+  "hidden_ability": "drought",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0038.png",
+    "back": "res://assets/sprites/pokemon/back/0038.png",
+    "icon": "res://assets/sprites/pokemon/icon/0038.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0038.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0038.png"
+  }
+}

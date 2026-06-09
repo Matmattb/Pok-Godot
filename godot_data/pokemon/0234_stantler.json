@@ -1,0 +1,256 @@
+{
+  "id": 234,
+  "name": "stantler",
+  "name_fr": "Cerfrousse",
+  "genus_fr": "Pokémon Maxi Corne",
+  "description_fr": "Quiconque observe ses antennes ressent une sensation étrange, comme si leur centre l’attirait.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 73,
+    "attack": 95,
+    "defense": 62,
+    "sp_attack": 85,
+    "sp_defense": 65,
+    "speed": 85
+  },
+  "height": 14,
+  "weight": 712,
+  "exp_yield": 163,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "me-first"
+    },
+    {
+      "level": 3,
+      "move": "leer"
+    },
+    {
+      "level": 5,
+      "move": "confusion"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "astonish"
+    },
+    {
+      "level": 8,
+      "move": "leer"
+    },
+    {
+      "level": 9,
+      "move": "hypnosis"
+    },
+    {
+      "level": 10,
+      "move": "hypnosis"
+    },
+    {
+      "level": 11,
+      "move": "astonish"
+    },
+    {
+      "level": 13,
+      "move": "stomp"
+    },
+    {
+      "level": 13,
+      "move": "astonish"
+    },
+    {
+      "level": 15,
+      "move": "hypnosis"
+    },
+    {
+      "level": 15,
+      "move": "calm-mind"
+    },
+    {
+      "level": 16,
+      "move": "sand-attack"
+    },
+    {
+      "level": 17,
+      "move": "hypnosis"
+    },
+    {
+      "level": 19,
+      "move": "hypnosis"
+    },
+    {
+      "level": 21,
+      "move": "stomp"
+    },
+    {
+      "level": 21,
+      "move": "take-down"
+    },
+    {
+      "level": 21,
+      "move": "psyshield-bash"
+    },
+    {
+      "level": 23,
+      "move": "stomp"
+    },
+    {
+      "level": 23,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 25,
+      "move": "stomp"
+    },
+    {
+      "level": 27,
+      "move": "sand-attack"
+    },
+    {
+      "level": 27,
+      "move": "calm-mind"
+    },
+    {
+      "level": 29,
+      "move": "extrasensory"
+    },
+    {
+      "level": 31,
+      "move": "sand-attack"
+    },
+    {
+      "level": 31,
+      "move": "role-play"
+    },
+    {
+      "level": 32,
+      "move": "role-play"
+    },
+    {
+      "level": 33,
+      "move": "role-play"
+    },
+    {
+      "level": 37,
+      "move": "take-down"
+    },
+    {
+      "level": 37,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 38,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 40,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 43,
+      "move": "jump-kick"
+    },
+    {
+      "level": 43,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 43,
+      "move": "imprison"
+    },
+    {
+      "level": 43,
+      "move": "lunge"
+    },
+    {
+      "level": 47,
+      "move": "double-edge"
+    },
+    {
+      "level": 47,
+      "move": "calm-mind"
+    },
+    {
+      "level": 49,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 49,
+      "move": "imprison"
+    },
+    {
+      "level": 49,
+      "move": "calm-mind"
+    },
+    {
+      "level": 49,
+      "move": "captivate"
+    },
+    {
+      "level": 50,
+      "move": "captivate"
+    },
+    {
+      "level": 50,
+      "move": "entrainment"
+    },
+    {
+      "level": 53,
+      "move": "me-first"
+    },
+    {
+      "level": 53,
+      "move": "captivate"
+    },
+    {
+      "level": 55,
+      "move": "double-edge"
+    },
+    {
+      "level": 55,
+      "move": "me-first"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 899,
+      "method": "unknown",
+      "condition": null
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "intimidate",
+    "frisk"
+  ],
+  "hidden_ability": "sap-sipper",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0234.png",
+    "back": "res://assets/sprites/pokemon/back/0234.png",
+    "icon": "res://assets/sprites/pokemon/icon/0234.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0234.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0234.png"
+  }
+}

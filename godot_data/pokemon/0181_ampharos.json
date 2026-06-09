@@ -1,0 +1,246 @@
+{
+  "id": 181,
+  "name": "ampharos",
+  "name_fr": "Pharamp",
+  "genus_fr": "Pokémon Lumière",
+  "description_fr": "Le bout de sa queue brille avec intensité. Jadis, on s’en servait pour envoyer des signaux.",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 75,
+    "defense": 85,
+    "sp_attack": 115,
+    "sp_defense": 90,
+    "speed": 55
+  },
+  "height": 14,
+  "weight": 615,
+  "exp_yield": 230,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 1,
+      "move": "fire-punch"
+    },
+    {
+      "level": 1,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 1,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 1,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 1,
+      "move": "ion-deluge"
+    },
+    {
+      "level": 1,
+      "move": "magnetic-flux"
+    },
+    {
+      "level": 4,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 8,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 9,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 10,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 11,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 14,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 16,
+      "move": "charge"
+    },
+    {
+      "level": 18,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 20,
+      "move": "take-down"
+    },
+    {
+      "level": 20,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 25,
+      "move": "charge"
+    },
+    {
+      "level": 25,
+      "move": "electro-ball"
+    },
+    {
+      "level": 27,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 29,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 30,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 33,
+      "move": "electro-ball"
+    },
+    {
+      "level": 34,
+      "move": "discharge"
+    },
+    {
+      "level": 35,
+      "move": "power-gem"
+    },
+    {
+      "level": 40,
+      "move": "discharge"
+    },
+    {
+      "level": 40,
+      "move": "cotton-guard"
+    },
+    {
+      "level": 42,
+      "move": "light-screen"
+    },
+    {
+      "level": 42,
+      "move": "signal-beam"
+    },
+    {
+      "level": 46,
+      "move": "cotton-guard"
+    },
+    {
+      "level": 48,
+      "move": "discharge"
+    },
+    {
+      "level": 51,
+      "move": "light-screen"
+    },
+    {
+      "level": 51,
+      "move": "signal-beam"
+    },
+    {
+      "level": 51,
+      "move": "charge-beam"
+    },
+    {
+      "level": 51,
+      "move": "dazzling-gleam"
+    },
+    {
+      "level": 55,
+      "move": "signal-beam"
+    },
+    {
+      "level": 57,
+      "move": "thunder"
+    },
+    {
+      "level": 57,
+      "move": "light-screen"
+    },
+    {
+      "level": 59,
+      "move": "power-gem"
+    },
+    {
+      "level": 62,
+      "move": "thunder"
+    },
+    {
+      "level": 63,
+      "move": "light-screen"
+    },
+    {
+      "level": 65,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 68,
+      "move": "thunder"
+    },
+    {
+      "level": 71,
+      "move": "power-gem"
+    },
+    {
+      "level": 79,
+      "move": "thunder"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "static"
+  ],
+  "hidden_ability": "plus",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0181.png",
+    "back": "res://assets/sprites/pokemon/back/0181.png",
+    "icon": "res://assets/sprites/pokemon/icon/0181.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0181.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0181.png"
+  }
+}

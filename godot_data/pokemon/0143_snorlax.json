@@ -1,0 +1,486 @@
+{
+  "id": 143,
+  "name": "snorlax",
+  "name_fr": "Ronflex",
+  "genus_fr": "Pokémon Pionceur",
+  "description_fr": "Une fois le ventre plein, il est trop amorphe pour lever le petit doigt. Sautez sur son ventre!",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 160,
+    "attack": 110,
+    "defense": 65,
+    "sp_attack": 65,
+    "sp_defense": 110,
+    "speed": 30
+  },
+  "height": 21,
+  "weight": 4600,
+  "exp_yield": 189,
+  "exp_curve": "slow",
+  "catch_rate": 25,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "headbutt"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "metronome"
+    },
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 1,
+      "move": "amnesia"
+    },
+    {
+      "level": 1,
+      "move": "rest"
+    },
+    {
+      "level": 1,
+      "move": "flail"
+    },
+    {
+      "level": 1,
+      "move": "rollout"
+    },
+    {
+      "level": 1,
+      "move": "stockpile"
+    },
+    {
+      "level": 1,
+      "move": "swallow"
+    },
+    {
+      "level": 1,
+      "move": "recycle"
+    },
+    {
+      "level": 1,
+      "move": "block"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "fling"
+    },
+    {
+      "level": 1,
+      "move": "last-resort"
+    },
+    {
+      "level": 4,
+      "move": "defense-curl"
+    },
+    {
+      "level": 5,
+      "move": "tackle"
+    },
+    {
+      "level": 5,
+      "move": "amnesia"
+    },
+    {
+      "level": 6,
+      "move": "defense-curl"
+    },
+    {
+      "level": 6,
+      "move": "amnesia"
+    },
+    {
+      "level": 8,
+      "move": "amnesia"
+    },
+    {
+      "level": 9,
+      "move": "defense-curl"
+    },
+    {
+      "level": 9,
+      "move": "amnesia"
+    },
+    {
+      "level": 9,
+      "move": "rest"
+    },
+    {
+      "level": 10,
+      "move": "defense-curl"
+    },
+    {
+      "level": 12,
+      "move": "lick"
+    },
+    {
+      "level": 12,
+      "move": "yawn"
+    },
+    {
+      "level": 13,
+      "move": "belly-drum"
+    },
+    {
+      "level": 13,
+      "move": "yawn"
+    },
+    {
+      "level": 15,
+      "move": "defense-curl"
+    },
+    {
+      "level": 15,
+      "move": "belly-drum"
+    },
+    {
+      "level": 15,
+      "move": "bulldoze"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "headbutt"
+    },
+    {
+      "level": 17,
+      "move": "belly-drum"
+    },
+    {
+      "level": 17,
+      "move": "chip-away"
+    },
+    {
+      "level": 19,
+      "move": "headbutt"
+    },
+    {
+      "level": 19,
+      "move": "lick"
+    },
+    {
+      "level": 20,
+      "move": "rest"
+    },
+    {
+      "level": 20,
+      "move": "snore"
+    },
+    {
+      "level": 20,
+      "move": "sleep-talk"
+    },
+    {
+      "level": 20,
+      "move": "yawn"
+    },
+    {
+      "level": 21,
+      "move": "bite"
+    },
+    {
+      "level": 21,
+      "move": "yawn"
+    },
+    {
+      "level": 22,
+      "move": "belly-drum"
+    },
+    {
+      "level": 24,
+      "move": "crunch"
+    },
+    {
+      "level": 24,
+      "move": "yawn"
+    },
+    {
+      "level": 25,
+      "move": "body-slam"
+    },
+    {
+      "level": 25,
+      "move": "rest"
+    },
+    {
+      "level": 25,
+      "move": "chip-away"
+    },
+    {
+      "level": 26,
+      "move": "headbutt"
+    },
+    {
+      "level": 28,
+      "move": "body-slam"
+    },
+    {
+      "level": 28,
+      "move": "rest"
+    },
+    {
+      "level": 28,
+      "move": "snore"
+    },
+    {
+      "level": 28,
+      "move": "sleep-talk"
+    },
+    {
+      "level": 29,
+      "move": "headbutt"
+    },
+    {
+      "level": 29,
+      "move": "snore"
+    },
+    {
+      "level": 29,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 32,
+      "move": "rest"
+    },
+    {
+      "level": 32,
+      "move": "heavy-slam"
+    },
+    {
+      "level": 33,
+      "move": "body-slam"
+    },
+    {
+      "level": 33,
+      "move": "sleep-talk"
+    },
+    {
+      "level": 35,
+      "move": "body-slam"
+    },
+    {
+      "level": 35,
+      "move": "crunch"
+    },
+    {
+      "level": 35,
+      "move": "giga-impact"
+    },
+    {
+      "level": 36,
+      "move": "body-slam"
+    },
+    {
+      "level": 36,
+      "move": "amnesia"
+    },
+    {
+      "level": 36,
+      "move": "rest"
+    },
+    {
+      "level": 36,
+      "move": "snore"
+    },
+    {
+      "level": 36,
+      "move": "rollout"
+    },
+    {
+      "level": 36,
+      "move": "block"
+    },
+    {
+      "level": 37,
+      "move": "sleep-talk"
+    },
+    {
+      "level": 37,
+      "move": "block"
+    },
+    {
+      "level": 37,
+      "move": "high-horsepower"
+    },
+    {
+      "level": 39,
+      "move": "screech"
+    },
+    {
+      "level": 40,
+      "move": "high-horsepower"
+    },
+    {
+      "level": 41,
+      "move": "harden"
+    },
+    {
+      "level": 41,
+      "move": "rollout"
+    },
+    {
+      "level": 41,
+      "move": "block"
+    },
+    {
+      "level": 42,
+      "move": "covet"
+    },
+    {
+      "level": 43,
+      "move": "body-slam"
+    },
+    {
+      "level": 44,
+      "move": "belly-drum"
+    },
+    {
+      "level": 44,
+      "move": "rollout"
+    },
+    {
+      "level": 44,
+      "move": "crunch"
+    },
+    {
+      "level": 44,
+      "move": "hammer-arm"
+    },
+    {
+      "level": 45,
+      "move": "amnesia"
+    },
+    {
+      "level": 45,
+      "move": "covet"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "rollout"
+    },
+    {
+      "level": 48,
+      "move": "double-edge"
+    },
+    {
+      "level": 48,
+      "move": "belly-drum"
+    },
+    {
+      "level": 49,
+      "move": "rollout"
+    },
+    {
+      "level": 49,
+      "move": "crunch"
+    },
+    {
+      "level": 49,
+      "move": "giga-impact"
+    },
+    {
+      "level": 50,
+      "move": "rollout"
+    },
+    {
+      "level": 50,
+      "move": "heavy-slam"
+    },
+    {
+      "level": 51,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 52,
+      "move": "body-slam"
+    },
+    {
+      "level": 52,
+      "move": "heavy-slam"
+    },
+    {
+      "level": 52,
+      "move": "belch"
+    },
+    {
+      "level": 53,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 56,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 56,
+      "move": "giga-impact"
+    },
+    {
+      "level": 57,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 57,
+      "move": "giga-impact"
+    },
+    {
+      "level": 57,
+      "move": "high-horsepower"
+    },
+    {
+      "level": 58,
+      "move": "crunch"
+    },
+    {
+      "level": 65,
+      "move": "superpower"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "immunity",
+    "thick-fat"
+  ],
+  "hidden_ability": "gluttony",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0143.png",
+    "back": "res://assets/sprites/pokemon/back/0143.png",
+    "icon": "res://assets/sprites/pokemon/icon/0143.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0143.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0143.png"
+  }
+}

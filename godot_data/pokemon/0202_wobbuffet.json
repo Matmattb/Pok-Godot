@@ -1,0 +1,93 @@
+{
+  "id": 202,
+  "name": "wobbuffet",
+  "name_fr": "Qulbutoké",
+  "genus_fr": "Pokémon Patient",
+  "description_fr": "Il cherche désespérément à cacher sa queue noire. Certains pensent qu’elle renferme un secret.",
+  "types": [
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 190,
+    "attack": 33,
+    "defense": 58,
+    "sp_attack": 33,
+    "sp_defense": 58,
+    "speed": 33
+  },
+  "height": 13,
+  "weight": 285,
+  "exp_yield": 142,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "counter"
+    },
+    {
+      "level": 0,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 0,
+      "move": "safeguard"
+    },
+    {
+      "level": 0,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 1,
+      "move": "counter"
+    },
+    {
+      "level": 1,
+      "move": "amnesia"
+    },
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 1,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "safeguard"
+    },
+    {
+      "level": 1,
+      "move": "encore"
+    },
+    {
+      "level": 1,
+      "move": "mirror-coat"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "indeterminate"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "shadow-tag"
+  ],
+  "hidden_ability": "telepathy",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0202.png",
+    "back": "res://assets/sprites/pokemon/back/0202.png",
+    "icon": "res://assets/sprites/pokemon/icon/0202.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0202.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0202.png"
+  }
+}

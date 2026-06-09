@@ -1,0 +1,175 @@
+{
+  "id": 31,
+  "name": "nidoqueen",
+  "name_fr": "Nidoqueen",
+  "genus_fr": "Pokémon Perceur",
+  "description_fr": "Son corps est recouvert d’écailles solides. Il donnera sa vie pour secourir les petits de son terrier.",
+  "types": [
+    "poison",
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 92,
+    "defense": 87,
+    "sp_attack": 75,
+    "sp_defense": 85,
+    "speed": 76
+  },
+  "height": 13,
+  "weight": 600,
+  "exp_yield": 227,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "body-slam"
+    },
+    {
+      "level": 0,
+      "move": "superpower"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "double-kick"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "body-slam"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "counter"
+    },
+    {
+      "level": 1,
+      "move": "toxic"
+    },
+    {
+      "level": 1,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 1,
+      "move": "crunch"
+    },
+    {
+      "level": 1,
+      "move": "flatter"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "superpower"
+    },
+    {
+      "level": 1,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 1,
+      "move": "earth-power"
+    },
+    {
+      "level": 1,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 8,
+      "move": "scratch"
+    },
+    {
+      "level": 12,
+      "move": "double-kick"
+    },
+    {
+      "level": 14,
+      "move": "poison-sting"
+    },
+    {
+      "level": 22,
+      "move": "body-slam"
+    },
+    {
+      "level": 23,
+      "move": "body-slam"
+    },
+    {
+      "level": 23,
+      "move": "chip-away"
+    },
+    {
+      "level": 35,
+      "move": "body-slam"
+    },
+    {
+      "level": 43,
+      "move": "superpower"
+    },
+    {
+      "level": 43,
+      "move": "earth-power"
+    },
+    {
+      "level": 55,
+      "move": "superpower"
+    },
+    {
+      "level": 58,
+      "move": "superpower"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 0.0,
+  "abilities": [
+    "poison-point",
+    "rivalry"
+  ],
+  "hidden_ability": "sheer-force",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0031.png",
+    "back": "res://assets/sprites/pokemon/back/0031.png",
+    "icon": "res://assets/sprites/pokemon/icon/0031.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0031.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0031.png"
+  }
+}

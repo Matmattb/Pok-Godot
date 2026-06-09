@@ -1,0 +1,221 @@
+{
+  "id": 177,
+  "name": "natu",
+  "name_fr": "Natu",
+  "genus_fr": "Pokémon Minoiseau",
+  "description_fr": "Il mange des cactus en prenant soin d’éviter les bourgeons et les épines. Il ne tient pas en place.",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 50,
+    "defense": 45,
+    "sp_attack": 70,
+    "sp_defense": 45,
+    "speed": 70
+  },
+  "height": 2,
+  "weight": 20,
+  "exp_yield": 64,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 5,
+      "move": "stored-power"
+    },
+    {
+      "level": 6,
+      "move": "night-shade"
+    },
+    {
+      "level": 9,
+      "move": "teleport"
+    },
+    {
+      "level": 10,
+      "move": "teleport"
+    },
+    {
+      "level": 10,
+      "move": "night-shade"
+    },
+    {
+      "level": 12,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 15,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 17,
+      "move": "miracle-eye"
+    },
+    {
+      "level": 17,
+      "move": "stored-power"
+    },
+    {
+      "level": 20,
+      "move": "teleport"
+    },
+    {
+      "level": 20,
+      "move": "night-shade"
+    },
+    {
+      "level": 20,
+      "move": "me-first"
+    },
+    {
+      "level": 20,
+      "move": "ominous-wind"
+    },
+    {
+      "level": 23,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 26,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 28,
+      "move": "wish"
+    },
+    {
+      "level": 30,
+      "move": "future-sight"
+    },
+    {
+      "level": 30,
+      "move": "wish"
+    },
+    {
+      "level": 30,
+      "move": "power-swap"
+    },
+    {
+      "level": 33,
+      "move": "psychic"
+    },
+    {
+      "level": 33,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 35,
+      "move": "psychic"
+    },
+    {
+      "level": 35,
+      "move": "guard-swap"
+    },
+    {
+      "level": 36,
+      "move": "future-sight"
+    },
+    {
+      "level": 36,
+      "move": "miracle-eye"
+    },
+    {
+      "level": 39,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 39,
+      "move": "ominous-wind"
+    },
+    {
+      "level": 39,
+      "move": "stored-power"
+    },
+    {
+      "level": 40,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 40,
+      "move": "wish"
+    },
+    {
+      "level": 44,
+      "move": "future-sight"
+    },
+    {
+      "level": 44,
+      "move": "power-swap"
+    },
+    {
+      "level": 44,
+      "move": "guard-swap"
+    },
+    {
+      "level": 44,
+      "move": "ominous-wind"
+    },
+    {
+      "level": 45,
+      "move": "future-sight"
+    },
+    {
+      "level": 47,
+      "move": "psychic"
+    },
+    {
+      "level": 47,
+      "move": "power-swap"
+    },
+    {
+      "level": 47,
+      "move": "guard-swap"
+    },
+    {
+      "level": 50,
+      "move": "psychic"
+    },
+    {
+      "level": 50,
+      "move": "me-first"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 178,
+      "method": "level",
+      "condition": 25
+    }
+  ],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "synchronize",
+    "early-bird"
+  ],
+  "hidden_ability": "magic-bounce",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0177.png",
+    "back": "res://assets/sprites/pokemon/back/0177.png",
+    "icon": "res://assets/sprites/pokemon/icon/0177.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0177.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0177.png"
+  }
+}

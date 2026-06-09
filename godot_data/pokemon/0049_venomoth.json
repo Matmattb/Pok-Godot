@@ -1,0 +1,295 @@
+{
+  "id": 49,
+  "name": "venomoth",
+  "name_fr": "Aéromite",
+  "genus_fr": "Pokémon Papipoison",
+  "description_fr": "Il répand ses écailles poudreuses en battant des ailes. Elles sont toxiques au toucher.",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 65,
+    "defense": 60,
+    "sp_attack": 90,
+    "sp_defense": 75,
+    "speed": 90
+  },
+  "height": 15,
+  "weight": 125,
+  "exp_yield": 158,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "gust"
+    },
+    {
+      "level": 0,
+      "move": "air-slash"
+    },
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "whirlwind"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "poison-powder"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "leech-life"
+    },
+    {
+      "level": 1,
+      "move": "foresight"
+    },
+    {
+      "level": 1,
+      "move": "silver-wind"
+    },
+    {
+      "level": 1,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 1,
+      "move": "quiver-dance"
+    },
+    {
+      "level": 1,
+      "move": "struggle-bug"
+    },
+    {
+      "level": 4,
+      "move": "disable"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 8,
+      "move": "supersonic"
+    },
+    {
+      "level": 9,
+      "move": "supersonic"
+    },
+    {
+      "level": 11,
+      "move": "confusion"
+    },
+    {
+      "level": 12,
+      "move": "confusion"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 14,
+      "move": "poison-powder"
+    },
+    {
+      "level": 16,
+      "move": "stun-spore"
+    },
+    {
+      "level": 17,
+      "move": "psybeam"
+    },
+    {
+      "level": 17,
+      "move": "confusion"
+    },
+    {
+      "level": 17,
+      "move": "leech-life"
+    },
+    {
+      "level": 20,
+      "move": "psybeam"
+    },
+    {
+      "level": 20,
+      "move": "poison-powder"
+    },
+    {
+      "level": 22,
+      "move": "poison-powder"
+    },
+    {
+      "level": 23,
+      "move": "stun-spore"
+    },
+    {
+      "level": 24,
+      "move": "poison-powder"
+    },
+    {
+      "level": 24,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 25,
+      "move": "psybeam"
+    },
+    {
+      "level": 25,
+      "move": "mega-drain"
+    },
+    {
+      "level": 25,
+      "move": "leech-life"
+    },
+    {
+      "level": 25,
+      "move": "signal-beam"
+    },
+    {
+      "level": 25,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 27,
+      "move": "leech-life"
+    },
+    {
+      "level": 28,
+      "move": "stun-spore"
+    },
+    {
+      "level": 28,
+      "move": "leech-life"
+    },
+    {
+      "level": 29,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 30,
+      "move": "stun-spore"
+    },
+    {
+      "level": 31,
+      "move": "gust"
+    },
+    {
+      "level": 36,
+      "move": "psybeam"
+    },
+    {
+      "level": 37,
+      "move": "psychic"
+    },
+    {
+      "level": 37,
+      "move": "leech-life"
+    },
+    {
+      "level": 37,
+      "move": "signal-beam"
+    },
+    {
+      "level": 38,
+      "move": "psybeam"
+    },
+    {
+      "level": 41,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 42,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 43,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 46,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 47,
+      "move": "poison-fang"
+    },
+    {
+      "level": 50,
+      "move": "psychic"
+    },
+    {
+      "level": 52,
+      "move": "psychic"
+    },
+    {
+      "level": 55,
+      "move": "psychic"
+    },
+    {
+      "level": 55,
+      "move": "quiver-dance"
+    },
+    {
+      "level": 59,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 63,
+      "move": "quiver-dance"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "shield-dust",
+    "tinted-lens"
+  ],
+  "hidden_ability": "wonder-skin",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0049.png",
+    "back": "res://assets/sprites/pokemon/back/0049.png",
+    "icon": "res://assets/sprites/pokemon/icon/0049.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0049.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0049.png"
+  }
+}

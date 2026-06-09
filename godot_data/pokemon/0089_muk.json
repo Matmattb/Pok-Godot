@@ -1,0 +1,354 @@
+{
+  "id": 89,
+  "name": "muk",
+  "name_fr": "Grotadmorv",
+  "genus_fr": "Pokémon Dégueu",
+  "description_fr": "Son corps exsude un fluide toxique qui tue instantanément les plantes et les arbres au contact.",
+  "types": [
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 105,
+    "attack": 105,
+    "defense": 75,
+    "sp_attack": 65,
+    "sp_defense": 100,
+    "speed": 50
+  },
+  "height": 12,
+  "weight": 300,
+  "exp_yield": 175,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "venom-drench"
+    },
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "minimize"
+    },
+    {
+      "level": 1,
+      "move": "haze"
+    },
+    {
+      "level": 1,
+      "move": "poison-gas"
+    },
+    {
+      "level": 1,
+      "move": "mud-slap"
+    },
+    {
+      "level": 1,
+      "move": "moonblast"
+    },
+    {
+      "level": 1,
+      "move": "venom-drench"
+    },
+    {
+      "level": 4,
+      "move": "harden"
+    },
+    {
+      "level": 6,
+      "move": "harden"
+    },
+    {
+      "level": 7,
+      "move": "mud-slap"
+    },
+    {
+      "level": 8,
+      "move": "disable"
+    },
+    {
+      "level": 12,
+      "move": "disable"
+    },
+    {
+      "level": 12,
+      "move": "minimize"
+    },
+    {
+      "level": 13,
+      "move": "sludge"
+    },
+    {
+      "level": 15,
+      "move": "sludge"
+    },
+    {
+      "level": 17,
+      "move": "minimize"
+    },
+    {
+      "level": 18,
+      "move": "disable"
+    },
+    {
+      "level": 18,
+      "move": "minimize"
+    },
+    {
+      "level": 18,
+      "move": "smog"
+    },
+    {
+      "level": 18,
+      "move": "mud-shot"
+    },
+    {
+      "level": 18,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 19,
+      "move": "minimize"
+    },
+    {
+      "level": 20,
+      "move": "sludge"
+    },
+    {
+      "level": 21,
+      "move": "minimize"
+    },
+    {
+      "level": 21,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 23,
+      "move": "minimize"
+    },
+    {
+      "level": 23,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 24,
+      "move": "sludge"
+    },
+    {
+      "level": 26,
+      "move": "toxic"
+    },
+    {
+      "level": 26,
+      "move": "screech"
+    },
+    {
+      "level": 26,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 26,
+      "move": "fling"
+    },
+    {
+      "level": 28,
+      "move": "fling"
+    },
+    {
+      "level": 29,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 29,
+      "move": "fling"
+    },
+    {
+      "level": 30,
+      "move": "screech"
+    },
+    {
+      "level": 30,
+      "move": "poison-gas"
+    },
+    {
+      "level": 31,
+      "move": "screech"
+    },
+    {
+      "level": 32,
+      "move": "screech"
+    },
+    {
+      "level": 32,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 33,
+      "move": "screech"
+    },
+    {
+      "level": 33,
+      "move": "harden"
+    },
+    {
+      "level": 33,
+      "move": "minimize"
+    },
+    {
+      "level": 34,
+      "move": "acid-armor"
+    },
+    {
+      "level": 36,
+      "move": "toxic"
+    },
+    {
+      "level": 36,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 37,
+      "move": "disable"
+    },
+    {
+      "level": 37,
+      "move": "screech"
+    },
+    {
+      "level": 37,
+      "move": "sludge"
+    },
+    {
+      "level": 37,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 38,
+      "move": "venom-drench"
+    },
+    {
+      "level": 40,
+      "move": "gunk-shot"
+    },
+    {
+      "level": 42,
+      "move": "acid-armor"
+    },
+    {
+      "level": 43,
+      "move": "acid-armor"
+    },
+    {
+      "level": 44,
+      "move": "acid-armor"
+    },
+    {
+      "level": 45,
+      "move": "harden"
+    },
+    {
+      "level": 45,
+      "move": "sludge"
+    },
+    {
+      "level": 45,
+      "move": "acid-armor"
+    },
+    {
+      "level": 46,
+      "move": "acid-armor"
+    },
+    {
+      "level": 47,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 48,
+      "move": "acid-armor"
+    },
+    {
+      "level": 49,
+      "move": "gunk-shot"
+    },
+    {
+      "level": 50,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 52,
+      "move": "belch"
+    },
+    {
+      "level": 53,
+      "move": "screech"
+    },
+    {
+      "level": 53,
+      "move": "belch"
+    },
+    {
+      "level": 54,
+      "move": "gunk-shot"
+    },
+    {
+      "level": 57,
+      "move": "memento"
+    },
+    {
+      "level": 58,
+      "move": "gunk-shot"
+    },
+    {
+      "level": 60,
+      "move": "acid-armor"
+    },
+    {
+      "level": 60,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 61,
+      "move": "memento"
+    },
+    {
+      "level": 64,
+      "move": "memento"
+    },
+    {
+      "level": 65,
+      "move": "memento"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "indeterminate"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "stench",
+    "sticky-hold"
+  ],
+  "hidden_ability": "poison-touch",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0089.png",
+    "back": "res://assets/sprites/pokemon/back/0089.png",
+    "icon": "res://assets/sprites/pokemon/icon/0089.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0089.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0089.png"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "id": 23,
+  "name": "ekans",
+  "name_fr": "Abo",
+  "genus_fr": "Pokémon Serpent",
+  "description_fr": "Il se faufile dans l’herbe sans un bruit et frappe dans le dos quand sa proie s’y attend le moins.",
+  "types": [
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 35,
+    "attack": 60,
+    "defense": 44,
+    "sp_attack": 40,
+    "sp_defense": 54,
+    "speed": 55
+  },
+  "height": 20,
+  "weight": 69,
+  "exp_yield": 58,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 4,
+      "move": "poison-sting"
+    },
+    {
+      "level": 4,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "poison-sting"
+    },
+    {
+      "level": 8,
+      "move": "acid"
+    },
+    {
+      "level": 9,
+      "move": "poison-sting"
+    },
+    {
+      "level": 9,
+      "move": "bite"
+    },
+    {
+      "level": 10,
+      "move": "poison-sting"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 12,
+      "move": "glare"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "bite"
+    },
+    {
+      "level": 16,
+      "move": "haze"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "screech"
+    },
+    {
+      "level": 20,
+      "move": "acid"
+    },
+    {
+      "level": 20,
+      "move": "glare"
+    },
+    {
+      "level": 23,
+      "move": "glare"
+    },
+    {
+      "level": 24,
+      "move": "glare"
+    },
+    {
+      "level": 24,
+      "move": "poison-jab"
+    },
+    {
+      "level": 25,
+      "move": "screech"
+    },
+    {
+      "level": 25,
+      "move": "stockpile"
+    },
+    {
+      "level": 25,
+      "move": "spit-up"
+    },
+    {
+      "level": 25,
+      "move": "swallow"
+    },
+    {
+      "level": 28,
+      "move": "slam"
+    },
+    {
+      "level": 28,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 28,
+      "move": "acid-spray"
+    },
+    {
+      "level": 29,
+      "move": "screech"
+    },
+    {
+      "level": 31,
+      "move": "screech"
+    },
+    {
+      "level": 32,
+      "move": "acid"
+    },
+    {
+      "level": 32,
+      "move": "screech"
+    },
+    {
+      "level": 33,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 33,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 33,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 36,
+      "move": "toxic"
+    },
+    {
+      "level": 36,
+      "move": "haze"
+    },
+    {
+      "level": 36,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 37,
+      "move": "acid"
+    },
+    {
+      "level": 37,
+      "move": "stockpile"
+    },
+    {
+      "level": 37,
+      "move": "spit-up"
+    },
+    {
+      "level": 37,
+      "move": "swallow"
+    },
+    {
+      "level": 38,
+      "move": "acid"
+    },
+    {
+      "level": 38,
+      "move": "belch"
+    },
+    {
+      "level": 41,
+      "move": "haze"
+    },
+    {
+      "level": 41,
+      "move": "gunk-shot"
+    },
+    {
+      "level": 43,
+      "move": "haze"
+    },
+    {
+      "level": 44,
+      "move": "haze"
+    },
+    {
+      "level": 44,
+      "move": "coil"
+    },
+    {
+      "level": 49,
+      "move": "gunk-shot"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 24,
+      "method": "level",
+      "condition": 22
+    }
+  ],
+  "egg_groups": [
+    "ground",
+    "dragon"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "intimidate",
+    "shed-skin"
+  ],
+  "hidden_ability": "unnerve",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0023.png",
+    "back": "res://assets/sprites/pokemon/back/0023.png",
+    "icon": "res://assets/sprites/pokemon/icon/0023.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0023.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0023.png"
+  }
+}

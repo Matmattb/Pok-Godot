@@ -1,0 +1,294 @@
+{
+  "id": 128,
+  "name": "tauros",
+  "name_fr": "Tauros",
+  "genus_fr": "Pokémon Buffle",
+  "description_fr": "Après avoir choisi sa cible, il fonce dessus tête baissée. Il est réputé pour sa nature violente.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 75,
+    "attack": 100,
+    "defense": 95,
+    "sp_attack": 40,
+    "sp_defense": 70,
+    "speed": 110
+  },
+  "height": 14,
+  "weight": 884,
+  "exp_yield": 172,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "rage"
+    },
+    {
+      "level": 5,
+      "move": "rage"
+    },
+    {
+      "level": 5,
+      "move": "work-up"
+    },
+    {
+      "level": 6,
+      "move": "tail-whip"
+    },
+    {
+      "level": 8,
+      "move": "horn-attack"
+    },
+    {
+      "level": 8,
+      "move": "rage"
+    },
+    {
+      "level": 10,
+      "move": "payback"
+    },
+    {
+      "level": 11,
+      "move": "scary-face"
+    },
+    {
+      "level": 12,
+      "move": "rage"
+    },
+    {
+      "level": 13,
+      "move": "horn-attack"
+    },
+    {
+      "level": 13,
+      "move": "scary-face"
+    },
+    {
+      "level": 15,
+      "move": "pursuit"
+    },
+    {
+      "level": 15,
+      "move": "assurance"
+    },
+    {
+      "level": 18,
+      "move": "horn-attack"
+    },
+    {
+      "level": 19,
+      "move": "rest"
+    },
+    {
+      "level": 19,
+      "move": "scary-face"
+    },
+    {
+      "level": 19,
+      "move": "pursuit"
+    },
+    {
+      "level": 20,
+      "move": "horn-attack"
+    },
+    {
+      "level": 21,
+      "move": "stomp"
+    },
+    {
+      "level": 24,
+      "move": "leer"
+    },
+    {
+      "level": 24,
+      "move": "payback"
+    },
+    {
+      "level": 25,
+      "move": "scary-face"
+    },
+    {
+      "level": 26,
+      "move": "swagger"
+    },
+    {
+      "level": 26,
+      "move": "pursuit"
+    },
+    {
+      "level": 28,
+      "move": "tail-whip"
+    },
+    {
+      "level": 29,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 29,
+      "move": "work-up"
+    },
+    {
+      "level": 30,
+      "move": "rest"
+    },
+    {
+      "level": 30,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 34,
+      "move": "take-down"
+    },
+    {
+      "level": 34,
+      "move": "rest"
+    },
+    {
+      "level": 35,
+      "move": "take-down"
+    },
+    {
+      "level": 35,
+      "move": "leer"
+    },
+    {
+      "level": 35,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 35,
+      "move": "raging-bull"
+    },
+    {
+      "level": 38,
+      "move": "focus-energy"
+    },
+    {
+      "level": 40,
+      "move": "rest"
+    },
+    {
+      "level": 41,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "swagger"
+    },
+    {
+      "level": 41,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 42,
+      "move": "thrash"
+    },
+    {
+      "level": 43,
+      "move": "thrash"
+    },
+    {
+      "level": 44,
+      "move": "rage"
+    },
+    {
+      "level": 45,
+      "move": "swagger"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 48,
+      "move": "thrash"
+    },
+    {
+      "level": 48,
+      "move": "swagger"
+    },
+    {
+      "level": 50,
+      "move": "thrash"
+    },
+    {
+      "level": 50,
+      "move": "outrage"
+    },
+    {
+      "level": 51,
+      "move": "take-down"
+    },
+    {
+      "level": 53,
+      "move": "take-down"
+    },
+    {
+      "level": 55,
+      "move": "thrash"
+    },
+    {
+      "level": 55,
+      "move": "double-edge"
+    },
+    {
+      "level": 55,
+      "move": "giga-impact"
+    },
+    {
+      "level": 60,
+      "move": "giga-impact"
+    },
+    {
+      "level": 63,
+      "move": "double-edge"
+    },
+    {
+      "level": 63,
+      "move": "giga-impact"
+    },
+    {
+      "level": 71,
+      "move": "giga-impact"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 1.0,
+  "abilities": [
+    "intimidate",
+    "anger-point"
+  ],
+  "hidden_ability": "sheer-force",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0128.png",
+    "back": "res://assets/sprites/pokemon/back/0128.png",
+    "icon": "res://assets/sprites/pokemon/icon/0128.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0128.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0128.png"
+  }
+}

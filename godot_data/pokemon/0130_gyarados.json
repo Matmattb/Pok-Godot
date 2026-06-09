@@ -1,0 +1,351 @@
+{
+  "id": 130,
+  "name": "gyarados",
+  "name_fr": "Léviator",
+  "genus_fr": "Pokémon Terrifiant",
+  "description_fr": "Quand il se laisse emporter par la rage, il ne se calme qu’après avoir détruit tout ce qui l’entoure.",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 95,
+    "attack": 125,
+    "defense": 79,
+    "sp_attack": 60,
+    "sp_defense": 100,
+    "speed": 81
+  },
+  "height": 65,
+  "weight": 2350,
+  "exp_yield": 189,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "bite"
+    },
+    {
+      "level": 0,
+      "move": "water-pulse"
+    },
+    {
+      "level": 1,
+      "move": "bind"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "thrash"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 1,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 1,
+      "move": "flail"
+    },
+    {
+      "level": 1,
+      "move": "twister"
+    },
+    {
+      "level": 4,
+      "move": "whirlpool"
+    },
+    {
+      "level": 5,
+      "move": "twister"
+    },
+    {
+      "level": 6,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "ice-fang"
+    },
+    {
+      "level": 9,
+      "move": "bite"
+    },
+    {
+      "level": 11,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 12,
+      "move": "brine"
+    },
+    {
+      "level": 15,
+      "move": "focus-energy"
+    },
+    {
+      "level": 16,
+      "move": "bind"
+    },
+    {
+      "level": 16,
+      "move": "scary-face"
+    },
+    {
+      "level": 20,
+      "move": "bite"
+    },
+    {
+      "level": 21,
+      "move": "leer"
+    },
+    {
+      "level": 21,
+      "move": "rage"
+    },
+    {
+      "level": 21,
+      "move": "waterfall"
+    },
+    {
+      "level": 21,
+      "move": "crunch"
+    },
+    {
+      "level": 23,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 24,
+      "move": "twister"
+    },
+    {
+      "level": 24,
+      "move": "crunch"
+    },
+    {
+      "level": 25,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 26,
+      "move": "leer"
+    },
+    {
+      "level": 26,
+      "move": "dragon-tail"
+    },
+    {
+      "level": 27,
+      "move": "ice-fang"
+    },
+    {
+      "level": 28,
+      "move": "rain-dance"
+    },
+    {
+      "level": 29,
+      "move": "twister"
+    },
+    {
+      "level": 29,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 30,
+      "move": "leer"
+    },
+    {
+      "level": 30,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 31,
+      "move": "waterfall"
+    },
+    {
+      "level": 32,
+      "move": "leer"
+    },
+    {
+      "level": 32,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 32,
+      "move": "ice-fang"
+    },
+    {
+      "level": 33,
+      "move": "scary-face"
+    },
+    {
+      "level": 35,
+      "move": "twister"
+    },
+    {
+      "level": 35,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 36,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 36,
+      "move": "crunch"
+    },
+    {
+      "level": 36,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 37,
+      "move": "hurricane"
+    },
+    {
+      "level": 38,
+      "move": "rain-dance"
+    },
+    {
+      "level": 39,
+      "move": "crunch"
+    },
+    {
+      "level": 40,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 41,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 41,
+      "move": "outrage"
+    },
+    {
+      "level": 41,
+      "move": "crunch"
+    },
+    {
+      "level": 42,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 44,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 44,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 44,
+      "move": "hurricane"
+    },
+    {
+      "level": 45,
+      "move": "rain-dance"
+    },
+    {
+      "level": 45,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 46,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 47,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 47,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 47,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 48,
+      "move": "thrash"
+    },
+    {
+      "level": 48,
+      "move": "hurricane"
+    },
+    {
+      "level": 50,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 50,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 51,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 51,
+      "move": "rain-dance"
+    },
+    {
+      "level": 52,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 54,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 55,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 57,
+      "move": "hyper-beam"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water2",
+    "dragon"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "intimidate"
+  ],
+  "hidden_ability": "moxie",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0130.png",
+    "back": "res://assets/sprites/pokemon/back/0130.png",
+    "icon": "res://assets/sprites/pokemon/icon/0130.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0130.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0130.png"
+  }
+}

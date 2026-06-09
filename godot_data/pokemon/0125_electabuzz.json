@@ -1,0 +1,323 @@
+{
+  "id": 125,
+  "name": "electabuzz",
+  "name_fr": "Élektek",
+  "genus_fr": "Pokémon Électrique",
+  "description_fr": "Il fait tournoyer ses bras pour donner de la force à ses coups. Profitez-en pour filer!",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 83,
+    "defense": 57,
+    "sp_attack": 95,
+    "sp_defense": 85,
+    "speed": 105
+  },
+  "height": 11,
+  "weight": 300,
+  "exp_yield": 172,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "charge"
+    },
+    {
+      "level": 5,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 6,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 7,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 8,
+      "move": "low-kick"
+    },
+    {
+      "level": 9,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 10,
+      "move": "low-kick"
+    },
+    {
+      "level": 11,
+      "move": "low-kick"
+    },
+    {
+      "level": 11,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 11,
+      "move": "spark"
+    },
+    {
+      "level": 12,
+      "move": "swift"
+    },
+    {
+      "level": 15,
+      "move": "shock-wave"
+    },
+    {
+      "level": 16,
+      "move": "swift"
+    },
+    {
+      "level": 16,
+      "move": "shock-wave"
+    },
+    {
+      "level": 17,
+      "move": "light-screen"
+    },
+    {
+      "level": 17,
+      "move": "swift"
+    },
+    {
+      "level": 18,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 19,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 19,
+      "move": "shock-wave"
+    },
+    {
+      "level": 20,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 21,
+      "move": "shock-wave"
+    },
+    {
+      "level": 22,
+      "move": "low-kick"
+    },
+    {
+      "level": 22,
+      "move": "electro-ball"
+    },
+    {
+      "level": 24,
+      "move": "screech"
+    },
+    {
+      "level": 25,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 25,
+      "move": "light-screen"
+    },
+    {
+      "level": 25,
+      "move": "swift"
+    },
+    {
+      "level": 26,
+      "move": "light-screen"
+    },
+    {
+      "level": 28,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 28,
+      "move": "light-screen"
+    },
+    {
+      "level": 29,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 32,
+      "move": "electro-ball"
+    },
+    {
+      "level": 33,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 34,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 34,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 34,
+      "move": "discharge"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "discharge"
+    },
+    {
+      "level": 37,
+      "move": "screech"
+    },
+    {
+      "level": 37,
+      "move": "discharge"
+    },
+    {
+      "level": 38,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 39,
+      "move": "screech"
+    },
+    {
+      "level": 40,
+      "move": "low-kick"
+    },
+    {
+      "level": 42,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 42,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 43,
+      "move": "thunder"
+    },
+    {
+      "level": 44,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 44,
+      "move": "discharge"
+    },
+    {
+      "level": 46,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 47,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 49,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 49,
+      "move": "light-screen"
+    },
+    {
+      "level": 50,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 50,
+      "move": "thunder"
+    },
+    {
+      "level": 52,
+      "move": "screech"
+    },
+    {
+      "level": 52,
+      "move": "light-screen"
+    },
+    {
+      "level": 54,
+      "move": "thunder"
+    },
+    {
+      "level": 55,
+      "move": "thunder"
+    },
+    {
+      "level": 56,
+      "move": "screech"
+    },
+    {
+      "level": 58,
+      "move": "thunder"
+    },
+    {
+      "level": 62,
+      "move": "thunder"
+    },
+    {
+      "level": 64,
+      "move": "giga-impact"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 466,
+      "method": "held_item",
+      "condition": "electirizer"
+    }
+  ],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "static"
+  ],
+  "hidden_ability": "vital-spirit",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0125.png",
+    "back": "res://assets/sprites/pokemon/back/0125.png",
+    "icon": "res://assets/sprites/pokemon/icon/0125.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0125.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0125.png"
+  }
+}

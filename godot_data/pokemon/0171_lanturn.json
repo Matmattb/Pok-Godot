@@ -1,0 +1,307 @@
+{
+  "id": 171,
+  "name": "lanturn",
+  "name_fr": "Lanturn",
+  "genus_fr": "Pokémon Lumière",
+  "description_fr": "La lumière de Lanturn surgit des profondeurs. On le surnomme “étoile des profondeurs”.",
+  "types": [
+    "water",
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 125,
+    "attack": 58,
+    "defense": 58,
+    "sp_attack": 76,
+    "sp_defense": 76,
+    "speed": 67
+  },
+  "height": 12,
+  "weight": 225,
+  "exp_yield": 161,
+  "exp_curve": "slow",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "stockpile"
+    },
+    {
+      "level": 0,
+      "move": "spit-up"
+    },
+    {
+      "level": 0,
+      "move": "swallow"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "stockpile"
+    },
+    {
+      "level": 1,
+      "move": "spit-up"
+    },
+    {
+      "level": 1,
+      "move": "swallow"
+    },
+    {
+      "level": 1,
+      "move": "electro-ball"
+    },
+    {
+      "level": 1,
+      "move": "eerie-impulse"
+    },
+    {
+      "level": 1,
+      "move": "spotlight"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 9,
+      "move": "flail"
+    },
+    {
+      "level": 9,
+      "move": "electro-ball"
+    },
+    {
+      "level": 12,
+      "move": "water-gun"
+    },
+    {
+      "level": 12,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 12,
+      "move": "bubble"
+    },
+    {
+      "level": 13,
+      "move": "flail"
+    },
+    {
+      "level": 16,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 17,
+      "move": "water-gun"
+    },
+    {
+      "level": 17,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 20,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 20,
+      "move": "spark"
+    },
+    {
+      "level": 23,
+      "move": "take-down"
+    },
+    {
+      "level": 23,
+      "move": "spark"
+    },
+    {
+      "level": 24,
+      "move": "charge"
+    },
+    {
+      "level": 25,
+      "move": "spark"
+    },
+    {
+      "level": 27,
+      "move": "stockpile"
+    },
+    {
+      "level": 27,
+      "move": "spit-up"
+    },
+    {
+      "level": 27,
+      "move": "swallow"
+    },
+    {
+      "level": 29,
+      "move": "signal-beam"
+    },
+    {
+      "level": 30,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 30,
+      "move": "discharge"
+    },
+    {
+      "level": 30,
+      "move": "electro-ball"
+    },
+    {
+      "level": 32,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 33,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 33,
+      "move": "flail"
+    },
+    {
+      "level": 35,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 35,
+      "move": "signal-beam"
+    },
+    {
+      "level": 36,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 37,
+      "move": "discharge"
+    },
+    {
+      "level": 40,
+      "move": "signal-beam"
+    },
+    {
+      "level": 40,
+      "move": "discharge"
+    },
+    {
+      "level": 42,
+      "move": "flail"
+    },
+    {
+      "level": 43,
+      "move": "take-down"
+    },
+    {
+      "level": 45,
+      "move": "take-down"
+    },
+    {
+      "level": 47,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 47,
+      "move": "discharge"
+    },
+    {
+      "level": 48,
+      "move": "take-down"
+    },
+    {
+      "level": 50,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 51,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 53,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 54,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 54,
+      "move": "ion-deluge"
+    },
+    {
+      "level": 57,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 57,
+      "move": "charge"
+    },
+    {
+      "level": 58,
+      "move": "charge"
+    },
+    {
+      "level": 60,
+      "move": "ion-deluge"
+    },
+    {
+      "level": 61,
+      "move": "charge"
+    },
+    {
+      "level": 64,
+      "move": "charge"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water2"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "volt-absorb",
+    "illuminate"
+  ],
+  "hidden_ability": "water-absorb",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0171.png",
+    "back": "res://assets/sprites/pokemon/back/0171.png",
+    "icon": "res://assets/sprites/pokemon/icon/0171.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0171.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0171.png"
+  }
+}

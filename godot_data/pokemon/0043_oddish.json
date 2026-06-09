@@ -1,0 +1,276 @@
+{
+  "id": 43,
+  "name": "oddish",
+  "name_fr": "Mystherbe",
+  "genus_fr": "Pokémon Racine",
+  "description_fr": "En journée, il plante ses pieds-racines dans le sol. La nuit, il se promène en semant des graines.",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 50,
+    "defense": 55,
+    "sp_attack": 75,
+    "sp_defense": 65,
+    "speed": 30
+  },
+  "height": 5,
+  "weight": 54,
+  "exp_yield": 64,
+  "exp_curve": "medium_slow",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "growth"
+    },
+    {
+      "level": 4,
+      "move": "acid"
+    },
+    {
+      "level": 4,
+      "move": "growth"
+    },
+    {
+      "level": 5,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 7,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 8,
+      "move": "acid"
+    },
+    {
+      "level": 8,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 9,
+      "move": "acid"
+    },
+    {
+      "level": 12,
+      "move": "mega-drain"
+    },
+    {
+      "level": 12,
+      "move": "poison-powder"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 13,
+      "move": "stun-spore"
+    },
+    {
+      "level": 14,
+      "move": "poison-powder"
+    },
+    {
+      "level": 14,
+      "move": "stun-spore"
+    },
+    {
+      "level": 14,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 15,
+      "move": "stun-spore"
+    },
+    {
+      "level": 15,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 16,
+      "move": "stun-spore"
+    },
+    {
+      "level": 17,
+      "move": "stun-spore"
+    },
+    {
+      "level": 17,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 18,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 18,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 19,
+      "move": "mega-drain"
+    },
+    {
+      "level": 19,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 20,
+      "move": "giga-drain"
+    },
+    {
+      "level": 21,
+      "move": "mega-drain"
+    },
+    {
+      "level": 22,
+      "move": "mega-drain"
+    },
+    {
+      "level": 23,
+      "move": "acid"
+    },
+    {
+      "level": 23,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 24,
+      "move": "acid"
+    },
+    {
+      "level": 24,
+      "move": "toxic"
+    },
+    {
+      "level": 25,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 26,
+      "move": "toxic"
+    },
+    {
+      "level": 27,
+      "move": "moonlight"
+    },
+    {
+      "level": 28,
+      "move": "moonblast"
+    },
+    {
+      "level": 29,
+      "move": "natural-gift"
+    },
+    {
+      "level": 30,
+      "move": "moonblast"
+    },
+    {
+      "level": 31,
+      "move": "giga-drain"
+    },
+    {
+      "level": 32,
+      "move": "moonlight"
+    },
+    {
+      "level": 32,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 33,
+      "move": "petal-dance"
+    },
+    {
+      "level": 33,
+      "move": "moonlight"
+    },
+    {
+      "level": 35,
+      "move": "toxic"
+    },
+    {
+      "level": 36,
+      "move": "moonlight"
+    },
+    {
+      "level": 37,
+      "move": "giga-drain"
+    },
+    {
+      "level": 39,
+      "move": "petal-dance"
+    },
+    {
+      "level": 39,
+      "move": "natural-gift"
+    },
+    {
+      "level": 40,
+      "move": "petal-dance"
+    },
+    {
+      "level": 41,
+      "move": "petal-dance"
+    },
+    {
+      "level": 43,
+      "move": "moonblast"
+    },
+    {
+      "level": 45,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 46,
+      "move": "solar-beam"
+    },
+    {
+      "level": 47,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 51,
+      "move": "petal-dance"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 44,
+      "method": "level",
+      "condition": 21
+    }
+  ],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hidden_ability": "run-away",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0043.png",
+    "back": "res://assets/sprites/pokemon/back/0043.png",
+    "icon": "res://assets/sprites/pokemon/icon/0043.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0043.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0043.png"
+  }
+}

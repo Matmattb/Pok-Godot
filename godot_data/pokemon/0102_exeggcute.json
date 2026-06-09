@@ -1,0 +1,248 @@
+{
+  "id": 102,
+  "name": "exeggcute",
+  "name_fr": "Noeunoeuf",
+  "genus_fr": "Pokémon Œuf",
+  "description_fr": "Ces six œufs communiquent par télépathie. Ils peuvent se réunir rapidement si on les sépare.",
+  "types": [
+    "grass",
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 40,
+    "defense": 80,
+    "sp_attack": 60,
+    "sp_defense": 45,
+    "speed": 40
+  },
+  "height": 4,
+  "weight": 25,
+  "exp_yield": 65,
+  "exp_curve": "slow",
+  "catch_rate": 90,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "barrage"
+    },
+    {
+      "level": 1,
+      "move": "uproar"
+    },
+    {
+      "level": 5,
+      "move": "reflect"
+    },
+    {
+      "level": 7,
+      "move": "hypnosis"
+    },
+    {
+      "level": 7,
+      "move": "reflect"
+    },
+    {
+      "level": 10,
+      "move": "leech-seed"
+    },
+    {
+      "level": 11,
+      "move": "leech-seed"
+    },
+    {
+      "level": 13,
+      "move": "leech-seed"
+    },
+    {
+      "level": 14,
+      "move": "confusion"
+    },
+    {
+      "level": 15,
+      "move": "mega-drain"
+    },
+    {
+      "level": 16,
+      "move": "stun-spore"
+    },
+    {
+      "level": 17,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 18,
+      "move": "poison-powder"
+    },
+    {
+      "level": 19,
+      "move": "stun-spore"
+    },
+    {
+      "level": 19,
+      "move": "confusion"
+    },
+    {
+      "level": 20,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 20,
+      "move": "confusion"
+    },
+    {
+      "level": 21,
+      "move": "poison-powder"
+    },
+    {
+      "level": 23,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 25,
+      "move": "stun-spore"
+    },
+    {
+      "level": 25,
+      "move": "reflect"
+    },
+    {
+      "level": 25,
+      "move": "synthesis"
+    },
+    {
+      "level": 27,
+      "move": "psybeam"
+    },
+    {
+      "level": 27,
+      "move": "confusion"
+    },
+    {
+      "level": 28,
+      "move": "leech-seed"
+    },
+    {
+      "level": 30,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 31,
+      "move": "poison-powder"
+    },
+    {
+      "level": 32,
+      "move": "stun-spore"
+    },
+    {
+      "level": 33,
+      "move": "worry-seed"
+    },
+    {
+      "level": 34,
+      "move": "leech-seed"
+    },
+    {
+      "level": 35,
+      "move": "giga-drain"
+    },
+    {
+      "level": 37,
+      "move": "poison-powder"
+    },
+    {
+      "level": 37,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 37,
+      "move": "natural-gift"
+    },
+    {
+      "level": 40,
+      "move": "extrasensory"
+    },
+    {
+      "level": 41,
+      "move": "reflect"
+    },
+    {
+      "level": 42,
+      "move": "solar-beam"
+    },
+    {
+      "level": 43,
+      "move": "solar-beam"
+    },
+    {
+      "level": 45,
+      "move": "uproar"
+    },
+    {
+      "level": 47,
+      "move": "psychic"
+    },
+    {
+      "level": 47,
+      "move": "extrasensory"
+    },
+    {
+      "level": 48,
+      "move": "solar-beam"
+    },
+    {
+      "level": 48,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 50,
+      "move": "worry-seed"
+    },
+    {
+      "level": 50,
+      "move": "bestow"
+    },
+    {
+      "level": 53,
+      "move": "bestow"
+    },
+    {
+      "level": 55,
+      "move": "solar-beam"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 103,
+      "method": "item",
+      "condition": "leaf-stone"
+    }
+  ],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hidden_ability": "harvest",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0102.png",
+    "back": "res://assets/sprites/pokemon/back/0102.png",
+    "icon": "res://assets/sprites/pokemon/icon/0102.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0102.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0102.png"
+  }
+}

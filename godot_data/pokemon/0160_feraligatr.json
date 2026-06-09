@@ -1,0 +1,226 @@
+{
+  "id": 160,
+  "name": "feraligatr",
+  "name_fr": "Aligatueur",
+  "genus_fr": "Pokémon Mâchoire",
+  "description_fr": "Ce Pokémon à l’air pataud est capable d’attaquer à la vitesse de l’éclair pour mordre sa proie.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 85,
+    "attack": 105,
+    "defense": 100,
+    "sp_attack": 79,
+    "sp_defense": 83,
+    "speed": 78
+  },
+  "height": 23,
+  "weight": 888,
+  "exp_yield": 239,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "rage"
+    },
+    {
+      "level": 1,
+      "move": "mud-slap"
+    },
+    {
+      "level": 6,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "rage"
+    },
+    {
+      "level": 8,
+      "move": "rage"
+    },
+    {
+      "level": 8,
+      "move": "mud-slap"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "scary-face"
+    },
+    {
+      "level": 21,
+      "move": "bite"
+    },
+    {
+      "level": 21,
+      "move": "ice-fang"
+    },
+    {
+      "level": 24,
+      "move": "thrash"
+    },
+    {
+      "level": 24,
+      "move": "flail"
+    },
+    {
+      "level": 28,
+      "move": "scary-face"
+    },
+    {
+      "level": 30,
+      "move": "agility"
+    },
+    {
+      "level": 32,
+      "move": "crunch"
+    },
+    {
+      "level": 37,
+      "move": "low-kick"
+    },
+    {
+      "level": 37,
+      "move": "slash"
+    },
+    {
+      "level": 37,
+      "move": "chip-away"
+    },
+    {
+      "level": 38,
+      "move": "slash"
+    },
+    {
+      "level": 44,
+      "move": "screech"
+    },
+    {
+      "level": 45,
+      "move": "screech"
+    },
+    {
+      "level": 45,
+      "move": "slash"
+    },
+    {
+      "level": 47,
+      "move": "screech"
+    },
+    {
+      "level": 50,
+      "move": "thrash"
+    },
+    {
+      "level": 50,
+      "move": "screech"
+    },
+    {
+      "level": 50,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 51,
+      "move": "thrash"
+    },
+    {
+      "level": 58,
+      "move": "thrash"
+    },
+    {
+      "level": 58,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 58,
+      "move": "superpower"
+    },
+    {
+      "level": 58,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 59,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 63,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 63,
+      "move": "superpower"
+    },
+    {
+      "level": 63,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 65,
+      "move": "superpower"
+    },
+    {
+      "level": 70,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 71,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 71,
+      "move": "superpower"
+    },
+    {
+      "level": 76,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "torrent"
+  ],
+  "hidden_ability": "sheer-force",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0160.png",
+    "back": "res://assets/sprites/pokemon/back/0160.png",
+    "icon": "res://assets/sprites/pokemon/icon/0160.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0160.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0160.png"
+  }
+}

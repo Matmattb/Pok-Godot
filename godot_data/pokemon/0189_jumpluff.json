@@ -1,0 +1,252 @@
+{
+  "id": 189,
+  "name": "jumpluff",
+  "name_fr": "Cotovol",
+  "genus_fr": "Pokémon Pissenlit",
+  "description_fr": "Poussé par les vents saisonniers, il fait le tour du globe en semant des spores de coton.",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 75,
+    "attack": 55,
+    "defense": 70,
+    "sp_attack": 55,
+    "sp_defense": 95,
+    "speed": 110
+  },
+  "height": 8,
+  "weight": 30,
+  "exp_yield": 207,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 1,
+      "move": "synthesis"
+    },
+    {
+      "level": 4,
+      "move": "synthesis"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "synthesis"
+    },
+    {
+      "level": 6,
+      "move": "tail-whip"
+    },
+    {
+      "level": 7,
+      "move": "tail-whip"
+    },
+    {
+      "level": 8,
+      "move": "tackle"
+    },
+    {
+      "level": 10,
+      "move": "tackle"
+    },
+    {
+      "level": 10,
+      "move": "fairy-wind"
+    },
+    {
+      "level": 12,
+      "move": "poison-powder"
+    },
+    {
+      "level": 12,
+      "move": "stun-spore"
+    },
+    {
+      "level": 12,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 14,
+      "move": "stun-spore"
+    },
+    {
+      "level": 15,
+      "move": "stun-spore"
+    },
+    {
+      "level": 15,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 16,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 17,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 20,
+      "move": "leech-seed"
+    },
+    {
+      "level": 20,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 22,
+      "move": "leech-seed"
+    },
+    {
+      "level": 24,
+      "move": "mega-drain"
+    },
+    {
+      "level": 24,
+      "move": "leech-seed"
+    },
+    {
+      "level": 28,
+      "move": "mega-drain"
+    },
+    {
+      "level": 29,
+      "move": "mega-drain"
+    },
+    {
+      "level": 30,
+      "move": "acrobatics"
+    },
+    {
+      "level": 32,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 33,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 34,
+      "move": "acrobatics"
+    },
+    {
+      "level": 35,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 36,
+      "move": "u-turn"
+    },
+    {
+      "level": 39,
+      "move": "u-turn"
+    },
+    {
+      "level": 39,
+      "move": "rage-powder"
+    },
+    {
+      "level": 40,
+      "move": "worry-seed"
+    },
+    {
+      "level": 43,
+      "move": "giga-drain"
+    },
+    {
+      "level": 44,
+      "move": "mega-drain"
+    },
+    {
+      "level": 44,
+      "move": "cotton-spore"
+    },
+    {
+      "level": 44,
+      "move": "giga-drain"
+    },
+    {
+      "level": 48,
+      "move": "bounce"
+    },
+    {
+      "level": 49,
+      "move": "bounce"
+    },
+    {
+      "level": 49,
+      "move": "u-turn"
+    },
+    {
+      "level": 52,
+      "move": "memento"
+    },
+    {
+      "level": 54,
+      "move": "worry-seed"
+    },
+    {
+      "level": 55,
+      "move": "memento"
+    },
+    {
+      "level": 59,
+      "move": "giga-drain"
+    },
+    {
+      "level": 64,
+      "move": "bounce"
+    },
+    {
+      "level": 69,
+      "move": "memento"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "fairy",
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll",
+    "leaf-guard"
+  ],
+  "hidden_ability": "infiltrator",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0189.png",
+    "back": "res://assets/sprites/pokemon/back/0189.png",
+    "icon": "res://assets/sprites/pokemon/icon/0189.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0189.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0189.png"
+  }
+}

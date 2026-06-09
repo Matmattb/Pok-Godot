@@ -1,0 +1,342 @@
+{
+  "id": 127,
+  "name": "pinsir",
+  "name_fr": "Scarabrute",
+  "genus_fr": "Pokémon Scarabée",
+  "description_fr": "Il serre les proies dans ses pinces pour les trancher en deux. S’il n’y arrive pas, il les jette au loin.",
+  "types": [
+    "bug"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 125,
+    "defense": 100,
+    "sp_attack": 55,
+    "sp_defense": 70,
+    "speed": 85
+  },
+  "height": 15,
+  "weight": 550,
+  "exp_yield": 175,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "vice-grip"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 4,
+      "move": "bind"
+    },
+    {
+      "level": 4,
+      "move": "focus-energy"
+    },
+    {
+      "level": 7,
+      "move": "bind"
+    },
+    {
+      "level": 7,
+      "move": "focus-energy"
+    },
+    {
+      "level": 8,
+      "move": "bind"
+    },
+    {
+      "level": 8,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 11,
+      "move": "harden"
+    },
+    {
+      "level": 12,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 12,
+      "move": "harden"
+    },
+    {
+      "level": 13,
+      "move": "bind"
+    },
+    {
+      "level": 13,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 13,
+      "move": "harden"
+    },
+    {
+      "level": 15,
+      "move": "revenge"
+    },
+    {
+      "level": 16,
+      "move": "brick-break"
+    },
+    {
+      "level": 16,
+      "move": "bug-bite"
+    },
+    {
+      "level": 18,
+      "move": "vital-throw"
+    },
+    {
+      "level": 18,
+      "move": "revenge"
+    },
+    {
+      "level": 18,
+      "move": "brick-break"
+    },
+    {
+      "level": 19,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 19,
+      "move": "harden"
+    },
+    {
+      "level": 20,
+      "move": "x-scissor"
+    },
+    {
+      "level": 20,
+      "move": "storm-throw"
+    },
+    {
+      "level": 21,
+      "move": "bind"
+    },
+    {
+      "level": 21,
+      "move": "brick-break"
+    },
+    {
+      "level": 22,
+      "move": "vital-throw"
+    },
+    {
+      "level": 22,
+      "move": "double-hit"
+    },
+    {
+      "level": 24,
+      "move": "double-hit"
+    },
+    {
+      "level": 25,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 25,
+      "move": "harden"
+    },
+    {
+      "level": 25,
+      "move": "vital-throw"
+    },
+    {
+      "level": 25,
+      "move": "revenge"
+    },
+    {
+      "level": 26,
+      "move": "submission"
+    },
+    {
+      "level": 26,
+      "move": "brick-break"
+    },
+    {
+      "level": 28,
+      "move": "vital-throw"
+    },
+    {
+      "level": 29,
+      "move": "submission"
+    },
+    {
+      "level": 29,
+      "move": "x-scissor"
+    },
+    {
+      "level": 30,
+      "move": "guillotine"
+    },
+    {
+      "level": 30,
+      "move": "x-scissor"
+    },
+    {
+      "level": 31,
+      "move": "guillotine"
+    },
+    {
+      "level": 31,
+      "move": "brick-break"
+    },
+    {
+      "level": 32,
+      "move": "swords-dance"
+    },
+    {
+      "level": 32,
+      "move": "x-scissor"
+    },
+    {
+      "level": 33,
+      "move": "submission"
+    },
+    {
+      "level": 33,
+      "move": "x-scissor"
+    },
+    {
+      "level": 33,
+      "move": "storm-throw"
+    },
+    {
+      "level": 35,
+      "move": "thrash"
+    },
+    {
+      "level": 36,
+      "move": "thrash"
+    },
+    {
+      "level": 36,
+      "move": "strength"
+    },
+    {
+      "level": 36,
+      "move": "focus-energy"
+    },
+    {
+      "level": 36,
+      "move": "storm-throw"
+    },
+    {
+      "level": 37,
+      "move": "guillotine"
+    },
+    {
+      "level": 37,
+      "move": "submission"
+    },
+    {
+      "level": 38,
+      "move": "swords-dance"
+    },
+    {
+      "level": 38,
+      "move": "thrash"
+    },
+    {
+      "level": 40,
+      "move": "swords-dance"
+    },
+    {
+      "level": 42,
+      "move": "submission"
+    },
+    {
+      "level": 43,
+      "move": "swords-dance"
+    },
+    {
+      "level": 43,
+      "move": "thrash"
+    },
+    {
+      "level": 43,
+      "move": "submission"
+    },
+    {
+      "level": 43,
+      "move": "harden"
+    },
+    {
+      "level": 43,
+      "move": "superpower"
+    },
+    {
+      "level": 44,
+      "move": "submission"
+    },
+    {
+      "level": 44,
+      "move": "superpower"
+    },
+    {
+      "level": 47,
+      "move": "guillotine"
+    },
+    {
+      "level": 47,
+      "move": "superpower"
+    },
+    {
+      "level": 48,
+      "move": "guillotine"
+    },
+    {
+      "level": 49,
+      "move": "swords-dance"
+    },
+    {
+      "level": 49,
+      "move": "slash"
+    },
+    {
+      "level": 50,
+      "move": "guillotine"
+    },
+    {
+      "level": 52,
+      "move": "superpower"
+    },
+    {
+      "level": 54,
+      "move": "swords-dance"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "hyper-cutter",
+    "mold-breaker"
+  ],
+  "hidden_ability": "moxie",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0127.png",
+    "back": "res://assets/sprites/pokemon/back/0127.png",
+    "icon": "res://assets/sprites/pokemon/icon/0127.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0127.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0127.png"
+  }
+}

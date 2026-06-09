@@ -1,0 +1,205 @@
+{
+  "id": 232,
+  "name": "donphan",
+  "name_fr": "Donphan",
+  "genus_fr": "Pokémon Armure",
+  "description_fr": "Il attaque en se roulant en boule pour percuter l’ennemi. Il peut abattre une maison d’un seul coup.",
+  "types": [
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 120,
+    "defense": 120,
+    "sp_attack": 60,
+    "sp_defense": 60,
+    "speed": 50
+  },
+  "height": 11,
+  "weight": 1200,
+  "exp_yield": 175,
+  "exp_curve": "medium_fast",
+  "catch_rate": 60,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "fury-attack"
+    },
+    {
+      "level": 1,
+      "move": "horn-attack"
+    },
+    {
+      "level": 1,
+      "move": "fury-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "take-down"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "flail"
+    },
+    {
+      "level": 1,
+      "move": "endure"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 1,
+      "move": "last-resort"
+    },
+    {
+      "level": 1,
+      "move": "thunder-fang"
+    },
+    {
+      "level": 1,
+      "move": "fire-fang"
+    },
+    {
+      "level": 1,
+      "move": "bulldoze"
+    },
+    {
+      "level": 6,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 9,
+      "move": "defense-curl"
+    },
+    {
+      "level": 10,
+      "move": "rollout"
+    },
+    {
+      "level": 10,
+      "move": "knock-off"
+    },
+    {
+      "level": 15,
+      "move": "rollout"
+    },
+    {
+      "level": 15,
+      "move": "assurance"
+    },
+    {
+      "level": 17,
+      "move": "flail"
+    },
+    {
+      "level": 19,
+      "move": "magnitude"
+    },
+    {
+      "level": 19,
+      "move": "knock-off"
+    },
+    {
+      "level": 24,
+      "move": "slam"
+    },
+    {
+      "level": 25,
+      "move": "fury-attack"
+    },
+    {
+      "level": 30,
+      "move": "magnitude"
+    },
+    {
+      "level": 30,
+      "move": "rock-tomb"
+    },
+    {
+      "level": 30,
+      "move": "stomping-tantrum"
+    },
+    {
+      "level": 31,
+      "move": "assurance"
+    },
+    {
+      "level": 33,
+      "move": "rollout"
+    },
+    {
+      "level": 37,
+      "move": "scary-face"
+    },
+    {
+      "level": 39,
+      "move": "scary-face"
+    },
+    {
+      "level": 41,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 43,
+      "move": "earthquake"
+    },
+    {
+      "level": 46,
+      "move": "earthquake"
+    },
+    {
+      "level": 49,
+      "move": "earthquake"
+    },
+    {
+      "level": 50,
+      "move": "giga-impact"
+    },
+    {
+      "level": 54,
+      "move": "giga-impact"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "sturdy"
+  ],
+  "hidden_ability": "sand-veil",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0232.png",
+    "back": "res://assets/sprites/pokemon/back/0232.png",
+    "icon": "res://assets/sprites/pokemon/icon/0232.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0232.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0232.png"
+  }
+}

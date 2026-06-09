@@ -1,0 +1,297 @@
+{
+  "id": 197,
+  "name": "umbreon",
+  "name_fr": "Noctali",
+  "genus_fr": "Pokémon Lune",
+  "description_fr": "Quand il s’expose à la lumière de la lune, ses anneaux brillent et il obtient un mystérieux pouvoir.",
+  "types": [
+    "dark"
+  ],
+  "base_stats": {
+    "hp": 95,
+    "attack": 65,
+    "defense": 110,
+    "sp_attack": 60,
+    "sp_defense": 130,
+    "speed": 65
+  },
+  "height": 10,
+  "weight": 270,
+  "exp_yield": 184,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "pursuit"
+    },
+    {
+      "level": 0,
+      "move": "snarl"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "take-down"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "swift"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "baton-pass"
+    },
+    {
+      "level": 1,
+      "move": "pursuit"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "foul-play"
+    },
+    {
+      "level": 1,
+      "move": "snarl"
+    },
+    {
+      "level": 5,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 8,
+      "move": "sand-attack"
+    },
+    {
+      "level": 9,
+      "move": "pursuit"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 15,
+      "move": "pursuit"
+    },
+    {
+      "level": 15,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 16,
+      "move": "pursuit"
+    },
+    {
+      "level": 17,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 18,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 20,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 20,
+      "move": "feint-attack"
+    },
+    {
+      "level": 21,
+      "move": "feint-attack"
+    },
+    {
+      "level": 22,
+      "move": "quick-attack"
+    },
+    {
+      "level": 23,
+      "move": "quick-attack"
+    },
+    {
+      "level": 25,
+      "move": "mimic"
+    },
+    {
+      "level": 25,
+      "move": "assurance"
+    },
+    {
+      "level": 25,
+      "move": "dark-pulse"
+    },
+    {
+      "level": 29,
+      "move": "screech"
+    },
+    {
+      "level": 29,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 30,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 30,
+      "move": "moonlight"
+    },
+    {
+      "level": 33,
+      "move": "moonlight"
+    },
+    {
+      "level": 34,
+      "move": "calm-mind"
+    },
+    {
+      "level": 35,
+      "move": "guard-swap"
+    },
+    {
+      "level": 36,
+      "move": "feint-attack"
+    },
+    {
+      "level": 37,
+      "move": "mean-look"
+    },
+    {
+      "level": 40,
+      "move": "dark-pulse"
+    },
+    {
+      "level": 41,
+      "move": "last-resort"
+    },
+    {
+      "level": 42,
+      "move": "mean-look"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "assurance"
+    },
+    {
+      "level": 45,
+      "move": "screech"
+    },
+    {
+      "level": 45,
+      "move": "guard-swap"
+    },
+    {
+      "level": 47,
+      "move": "screech"
+    },
+    {
+      "level": 50,
+      "move": "mean-look"
+    },
+    {
+      "level": 50,
+      "move": "last-resort"
+    },
+    {
+      "level": 52,
+      "move": "moonlight"
+    },
+    {
+      "level": 55,
+      "move": "last-resort"
+    },
+    {
+      "level": 57,
+      "move": "mean-look"
+    },
+    {
+      "level": 64,
+      "move": "screech"
+    },
+    {
+      "level": 71,
+      "move": "moonlight"
+    },
+    {
+      "level": 78,
+      "move": "guard-swap"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "synchronize"
+  ],
+  "hidden_ability": "inner-focus",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0197.png",
+    "back": "res://assets/sprites/pokemon/back/0197.png",
+    "icon": "res://assets/sprites/pokemon/icon/0197.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0197.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0197.png"
+  }
+}

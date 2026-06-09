@@ -1,0 +1,221 @@
+{
+  "id": 203,
+  "name": "girafarig",
+  "name_fr": "Girafarig",
+  "genus_fr": "Pokémon Long-Cou",
+  "description_fr": "La tête qu’il a sur la queue dispose de son propre cerveau et lui permet de couvrir ses arrières.",
+  "types": [
+    "normal",
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 80,
+    "defense": 65,
+    "sp_attack": 90,
+    "sp_defense": 65,
+    "speed": 85
+  },
+  "height": 15,
+  "weight": 415,
+  "exp_yield": 159,
+  "exp_curve": "medium_fast",
+  "catch_rate": 60,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "stomp"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "astonish"
+    },
+    {
+      "level": 1,
+      "move": "power-swap"
+    },
+    {
+      "level": 1,
+      "move": "guard-swap"
+    },
+    {
+      "level": 5,
+      "move": "confusion"
+    },
+    {
+      "level": 5,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 7,
+      "move": "confusion"
+    },
+    {
+      "level": 7,
+      "move": "astonish"
+    },
+    {
+      "level": 10,
+      "move": "stomp"
+    },
+    {
+      "level": 10,
+      "move": "assurance"
+    },
+    {
+      "level": 13,
+      "move": "stomp"
+    },
+    {
+      "level": 13,
+      "move": "confusion"
+    },
+    {
+      "level": 14,
+      "move": "stomp"
+    },
+    {
+      "level": 14,
+      "move": "agility"
+    },
+    {
+      "level": 19,
+      "move": "stomp"
+    },
+    {
+      "level": 19,
+      "move": "psybeam"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 23,
+      "move": "agility"
+    },
+    {
+      "level": 23,
+      "move": "baton-pass"
+    },
+    {
+      "level": 25,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 28,
+      "move": "assurance"
+    },
+    {
+      "level": 28,
+      "move": "double-hit"
+    },
+    {
+      "level": 30,
+      "move": "baton-pass"
+    },
+    {
+      "level": 31,
+      "move": "agility"
+    },
+    {
+      "level": 32,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 32,
+      "move": "double-hit"
+    },
+    {
+      "level": 32,
+      "move": "twin-beam"
+    },
+    {
+      "level": 37,
+      "move": "psychic"
+    },
+    {
+      "level": 37,
+      "move": "baton-pass"
+    },
+    {
+      "level": 37,
+      "move": "crunch"
+    },
+    {
+      "level": 41,
+      "move": "psybeam"
+    },
+    {
+      "level": 41,
+      "move": "baton-pass"
+    },
+    {
+      "level": 41,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 43,
+      "move": "psybeam"
+    },
+    {
+      "level": 46,
+      "move": "crunch"
+    },
+    {
+      "level": 46,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 49,
+      "move": "crunch"
+    },
+    {
+      "level": 50,
+      "move": "psychic"
+    },
+    {
+      "level": 54,
+      "move": "crunch"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 981,
+      "method": "move",
+      "condition": "twin-beam"
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "inner-focus",
+    "early-bird"
+  ],
+  "hidden_ability": "sap-sipper",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0203.png",
+    "back": "res://assets/sprites/pokemon/back/0203.png",
+    "icon": "res://assets/sprites/pokemon/icon/0203.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0203.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0203.png"
+  }
+}

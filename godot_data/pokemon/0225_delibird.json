@@ -1,0 +1,56 @@
+{
+  "id": 225,
+  "name": "delibird",
+  "name_fr": "Cadoizo",
+  "genus_fr": "Pokémon Livraison",
+  "description_fr": "Il dépose sa nourriture dans sa queue enroulée. Il l’offre souvent aux gens égarés en montagne.",
+  "types": [
+    "ice",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 55,
+    "defense": 45,
+    "sp_attack": 65,
+    "sp_defense": 45,
+    "speed": 75
+  },
+  "height": 9,
+  "weight": 160,
+  "exp_yield": 116,
+  "exp_curve": "fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "present"
+    },
+    {
+      "level": 25,
+      "move": "drill-peck"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "vital-spirit",
+    "hustle"
+  ],
+  "hidden_ability": "insomnia",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0225.png",
+    "back": "res://assets/sprites/pokemon/back/0225.png",
+    "icon": "res://assets/sprites/pokemon/icon/0225.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0225.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0225.png"
+  }
+}

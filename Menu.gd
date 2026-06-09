@@ -12,14 +12,13 @@ var selected_option: int = 0
 
 func _ready():
 	menu.visible = false
-	select_arrow.position.y = 6 + (selected_option % 6) * 15
+	select_arrow.position.y = 6 + (selected_option % 6) * 15 # rect_position remplacé par position
 
 func load_party_screen():
 	menu.visible = false
 	screen_loaded = ScreenLoaded.PARTY_SCREEN
-	var party_screen = PokemonPartyScreen.instantiate()
+	var party_screen = PokemonPartyScreen.instantiate() # instance() remplacé par instantiate()
 	add_child(party_screen)
-	
 	
 func unload_party_screen():
 	menu.visible = true

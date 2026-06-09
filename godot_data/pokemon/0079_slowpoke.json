@@ -1,0 +1,323 @@
+{
+  "id": 79,
+  "name": "slowpoke",
+  "name_fr": "Ramoloss",
+  "genus_fr": "Pokémon Crétin",
+  "description_fr": "Bien que lent, c’est un pêcheur adroit qui utilise sa queue. Elle est insensible aux morsures.",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 65,
+    "defense": 65,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 15
+  },
+  "height": 12,
+  "weight": 360,
+  "exp_yield": 63,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "curse"
+    },
+    {
+      "level": 1,
+      "move": "yawn"
+    },
+    {
+      "level": 3,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "water-gun"
+    },
+    {
+      "level": 9,
+      "move": "water-gun"
+    },
+    {
+      "level": 9,
+      "move": "yawn"
+    },
+    {
+      "level": 11,
+      "move": "water-gun"
+    },
+    {
+      "level": 12,
+      "move": "water-gun"
+    },
+    {
+      "level": 12,
+      "move": "confusion"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 14,
+      "move": "confusion"
+    },
+    {
+      "level": 15,
+      "move": "disable"
+    },
+    {
+      "level": 15,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "confusion"
+    },
+    {
+      "level": 17,
+      "move": "confusion"
+    },
+    {
+      "level": 18,
+      "move": "disable"
+    },
+    {
+      "level": 18,
+      "move": "confusion"
+    },
+    {
+      "level": 18,
+      "move": "water-pulse"
+    },
+    {
+      "level": 19,
+      "move": "disable"
+    },
+    {
+      "level": 20,
+      "move": "disable"
+    },
+    {
+      "level": 20,
+      "move": "confusion"
+    },
+    {
+      "level": 21,
+      "move": "headbutt"
+    },
+    {
+      "level": 22,
+      "move": "headbutt"
+    },
+    {
+      "level": 23,
+      "move": "headbutt"
+    },
+    {
+      "level": 24,
+      "move": "disable"
+    },
+    {
+      "level": 24,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 25,
+      "move": "headbutt"
+    },
+    {
+      "level": 27,
+      "move": "growl"
+    },
+    {
+      "level": 27,
+      "move": "amnesia"
+    },
+    {
+      "level": 28,
+      "move": "water-pulse"
+    },
+    {
+      "level": 29,
+      "move": "headbutt"
+    },
+    {
+      "level": 29,
+      "move": "disable"
+    },
+    {
+      "level": 29,
+      "move": "water-pulse"
+    },
+    {
+      "level": 30,
+      "move": "surf"
+    },
+    {
+      "level": 30,
+      "move": "rest"
+    },
+    {
+      "level": 32,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 33,
+      "move": "water-gun"
+    },
+    {
+      "level": 33,
+      "move": "slack-off"
+    },
+    {
+      "level": 34,
+      "move": "headbutt"
+    },
+    {
+      "level": 34,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 36,
+      "move": "surf"
+    },
+    {
+      "level": 36,
+      "move": "psychic"
+    },
+    {
+      "level": 36,
+      "move": "amnesia"
+    },
+    {
+      "level": 36,
+      "move": "slack-off"
+    },
+    {
+      "level": 39,
+      "move": "psych-up"
+    },
+    {
+      "level": 39,
+      "move": "slack-off"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 40,
+      "move": "amnesia"
+    },
+    {
+      "level": 41,
+      "move": "amnesia"
+    },
+    {
+      "level": 42,
+      "move": "psychic"
+    },
+    {
+      "level": 42,
+      "move": "rain-dance"
+    },
+    {
+      "level": 43,
+      "move": "amnesia"
+    },
+    {
+      "level": 45,
+      "move": "psychic"
+    },
+    {
+      "level": 45,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 47,
+      "move": "psych-up"
+    },
+    {
+      "level": 48,
+      "move": "psychic"
+    },
+    {
+      "level": 48,
+      "move": "amnesia"
+    },
+    {
+      "level": 49,
+      "move": "rain-dance"
+    },
+    {
+      "level": 53,
+      "move": "rain-dance"
+    },
+    {
+      "level": 54,
+      "move": "psych-up"
+    },
+    {
+      "level": 57,
+      "move": "psych-up"
+    },
+    {
+      "level": 58,
+      "move": "heal-pulse"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 80,
+      "method": "level",
+      "condition": 37
+    },
+    {
+      "into": 199,
+      "method": "held_item",
+      "condition": "kings-rock"
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "oblivious",
+    "own-tempo"
+  ],
+  "hidden_ability": "regenerator",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0079.png",
+    "back": "res://assets/sprites/pokemon/back/0079.png",
+    "icon": "res://assets/sprites/pokemon/icon/0079.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0079.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0079.png"
+  }
+}

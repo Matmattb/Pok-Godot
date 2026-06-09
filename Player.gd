@@ -1,8 +1,7 @@
-extends CharacterBody2D
+extends CharacterBody2D # Remplacement de KinematicBody2D
 
 signal player_moving_signal
 signal player_stopped_signal
-
 signal player_entering_door_signal
 signal player_entered_door_signal
 
@@ -33,9 +32,8 @@ var is_moving = false
 var stop_input: bool = false
 var percent_moved_to_next_tile = 0.0
 
-# Called when the node enters the scene tree for the first time.
 func _ready():
-	$Sprite2D.visible = true
+	$Sprite.visible = true
 	anim_tree.active = true
 	initial_position = position
 	shadow.visible = false
@@ -102,11 +100,11 @@ func finished_turning():
 	player_state = PlayerState.IDLE
 	
 func entered_door():
-	emit_signal("player_entered_door_signal")
+	player_entered_door_signal.emit()
 
 func move(delta):
 	var desired_step: Vector2 = input_direction * TILE_SIZE / 2
-	ray.target_position = desired_step
+	ray.target_position = desired_step # cast_to devient target_position
 	ray.force_raycast_update()
 	
 	ledge_ray.target_position = desired_step
@@ -117,7 +115,7 @@ func move(delta):
 	
 	if door_ray.is_colliding():
 		if percent_moved_to_next_tile == 0.0:
-			emit_signal("player_entering_door_signal")
+			player_entering_door_signal.emit() # Nouvelle syntaxe d'émission de signal
 		percent_moved_to_next_tile += walk_speed * delta
 		if percent_moved_to_next_tile >= 1.0:
 			position = initial_position + (input_direction * TILE_SIZE)
@@ -125,7 +123,7 @@ func move(delta):
 			is_moving = false
 			stop_input = true
 			$AnimationPlayer.play("Disappear")
-			$Camera2D.clear_current()
+			$Camera2D.enabled = false # clear_current() n'est plus utilisé de cette manière dans Godot 4
 		else:
 			position = initial_position + (input_direction * TILE_SIZE * percent_moved_to_next_tile)
 		
@@ -150,13 +148,13 @@ func move(delta):
 		
 	elif !ray.is_colliding():
 		if percent_moved_to_next_tile == 0:
-			emit_signal("player_moving_signal")
+			player_moving_signal.emit()
 		percent_moved_to_next_tile += walk_speed * delta
 		if percent_moved_to_next_tile >= 1.0:
 			position = initial_position + (input_direction * TILE_SIZE)
 			percent_moved_to_next_tile = 0.0
 			is_moving = false
-			emit_signal("player_stopped_signal")
+			player_stopped_signal.emit()
 		else:
 			position = initial_position + (input_direction * TILE_SIZE * percent_moved_to_next_tile)
 	else:

@@ -1,0 +1,214 @@
+{
+  "id": 20,
+  "name": "raticate",
+  "name_fr": "Rattatac",
+  "genus_fr": "Pokémon Souris",
+  "description_fr": "Ses pattes arrière lui permettent de traverser les rivières. Il est toujours en quête de nourriture.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 81,
+    "defense": 60,
+    "sp_attack": 50,
+    "sp_defense": 70,
+    "speed": 97
+  },
+  "height": 7,
+  "weight": 185,
+  "exp_yield": 145,
+  "exp_curve": "medium_fast",
+  "catch_rate": 127,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "scary-face"
+    },
+    {
+      "level": 1,
+      "move": "swords-dance"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "counter"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 1,
+      "move": "scary-face"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "quick-attack"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 7,
+      "move": "quick-attack"
+    },
+    {
+      "level": 7,
+      "move": "focus-energy"
+    },
+    {
+      "level": 9,
+      "move": "focus-energy"
+    },
+    {
+      "level": 10,
+      "move": "bite"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "hyper-fang"
+    },
+    {
+      "level": 13,
+      "move": "pursuit"
+    },
+    {
+      "level": 13,
+      "move": "laser-focus"
+    },
+    {
+      "level": 14,
+      "move": "hyper-fang"
+    },
+    {
+      "level": 15,
+      "move": "super-fang"
+    },
+    {
+      "level": 16,
+      "move": "take-down"
+    },
+    {
+      "level": 16,
+      "move": "hyper-fang"
+    },
+    {
+      "level": 18,
+      "move": "crunch"
+    },
+    {
+      "level": 19,
+      "move": "assurance"
+    },
+    {
+      "level": 19,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 20,
+      "move": "scary-face"
+    },
+    {
+      "level": 24,
+      "move": "crunch"
+    },
+    {
+      "level": 26,
+      "move": "hyper-fang"
+    },
+    {
+      "level": 27,
+      "move": "focus-energy"
+    },
+    {
+      "level": 29,
+      "move": "assurance"
+    },
+    {
+      "level": 29,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 30,
+      "move": "pursuit"
+    },
+    {
+      "level": 34,
+      "move": "super-fang"
+    },
+    {
+      "level": 34,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 39,
+      "move": "double-edge"
+    },
+    {
+      "level": 40,
+      "move": "super-fang"
+    },
+    {
+      "level": 41,
+      "move": "super-fang"
+    },
+    {
+      "level": 42,
+      "move": "double-edge"
+    },
+    {
+      "level": 44,
+      "move": "endeavor"
+    },
+    {
+      "level": 50,
+      "move": "endeavor"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "run-away",
+    "guts"
+  ],
+  "hidden_ability": "hustle",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0020.png",
+    "back": "res://assets/sprites/pokemon/back/0020.png",
+    "icon": "res://assets/sprites/pokemon/icon/0020.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0020.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0020.png"
+  }
+}

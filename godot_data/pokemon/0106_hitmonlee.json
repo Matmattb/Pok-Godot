@@ -1,0 +1,334 @@
+{
+  "id": 106,
+  "name": "hitmonlee",
+  "name_fr": "Kicklee",
+  "genus_fr": "Pokémon Latteur",
+  "description_fr": "Ses pattes élastiques s’allongent, ce qui ne manque jamais de surprendre au premier combat.",
+  "types": [
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 120,
+    "defense": 53,
+    "sp_attack": 35,
+    "sp_defense": 110,
+    "speed": 87
+  },
+  "height": 15,
+  "weight": 498,
+  "exp_yield": 159,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "double-kick"
+    },
+    {
+      "level": 0,
+      "move": "brick-break"
+    },
+    {
+      "level": 1,
+      "move": "double-kick"
+    },
+    {
+      "level": 1,
+      "move": "mega-kick"
+    },
+    {
+      "level": 1,
+      "move": "jump-kick"
+    },
+    {
+      "level": 1,
+      "move": "rolling-kick"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "meditate"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "reversal"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "revenge"
+    },
+    {
+      "level": 1,
+      "move": "brick-break"
+    },
+    {
+      "level": 1,
+      "move": "feint"
+    },
+    {
+      "level": 1,
+      "move": "close-combat"
+    },
+    {
+      "level": 1,
+      "move": "low-sweep"
+    },
+    {
+      "level": 4,
+      "move": "double-kick"
+    },
+    {
+      "level": 5,
+      "move": "meditate"
+    },
+    {
+      "level": 6,
+      "move": "meditate"
+    },
+    {
+      "level": 8,
+      "move": "low-kick"
+    },
+    {
+      "level": 9,
+      "move": "rolling-kick"
+    },
+    {
+      "level": 10,
+      "move": "double-kick"
+    },
+    {
+      "level": 11,
+      "move": "rolling-kick"
+    },
+    {
+      "level": 12,
+      "move": "endure"
+    },
+    {
+      "level": 13,
+      "move": "jump-kick"
+    },
+    {
+      "level": 15,
+      "move": "feint"
+    },
+    {
+      "level": 16,
+      "move": "jump-kick"
+    },
+    {
+      "level": 16,
+      "move": "revenge"
+    },
+    {
+      "level": 16,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 17,
+      "move": "brick-break"
+    },
+    {
+      "level": 20,
+      "move": "brick-break"
+    },
+    {
+      "level": 21,
+      "move": "focus-energy"
+    },
+    {
+      "level": 21,
+      "move": "wide-guard"
+    },
+    {
+      "level": 24,
+      "move": "blaze-kick"
+    },
+    {
+      "level": 25,
+      "move": "facade"
+    },
+    {
+      "level": 25,
+      "move": "feint"
+    },
+    {
+      "level": 26,
+      "move": "high-jump-kick"
+    },
+    {
+      "level": 28,
+      "move": "mind-reader"
+    },
+    {
+      "level": 28,
+      "move": "feint"
+    },
+    {
+      "level": 29,
+      "move": "high-jump-kick"
+    },
+    {
+      "level": 30,
+      "move": "jump-kick"
+    },
+    {
+      "level": 31,
+      "move": "mind-reader"
+    },
+    {
+      "level": 32,
+      "move": "mega-kick"
+    },
+    {
+      "level": 33,
+      "move": "rolling-kick"
+    },
+    {
+      "level": 33,
+      "move": "mind-reader"
+    },
+    {
+      "level": 35,
+      "move": "focus-energy"
+    },
+    {
+      "level": 36,
+      "move": "foresight"
+    },
+    {
+      "level": 36,
+      "move": "close-combat"
+    },
+    {
+      "level": 37,
+      "move": "foresight"
+    },
+    {
+      "level": 38,
+      "move": "jump-kick"
+    },
+    {
+      "level": 40,
+      "move": "mega-kick"
+    },
+    {
+      "level": 40,
+      "move": "reversal"
+    },
+    {
+      "level": 41,
+      "move": "endure"
+    },
+    {
+      "level": 41,
+      "move": "blaze-kick"
+    },
+    {
+      "level": 41,
+      "move": "wide-guard"
+    },
+    {
+      "level": 43,
+      "move": "focus-energy"
+    },
+    {
+      "level": 44,
+      "move": "high-jump-kick"
+    },
+    {
+      "level": 45,
+      "move": "high-jump-kick"
+    },
+    {
+      "level": 45,
+      "move": "endure"
+    },
+    {
+      "level": 45,
+      "move": "blaze-kick"
+    },
+    {
+      "level": 46,
+      "move": "mega-kick"
+    },
+    {
+      "level": 48,
+      "move": "high-jump-kick"
+    },
+    {
+      "level": 49,
+      "move": "mega-kick"
+    },
+    {
+      "level": 49,
+      "move": "endure"
+    },
+    {
+      "level": 50,
+      "move": "axe-kick"
+    },
+    {
+      "level": 51,
+      "move": "reversal"
+    },
+    {
+      "level": 53,
+      "move": "mega-kick"
+    },
+    {
+      "level": 53,
+      "move": "close-combat"
+    },
+    {
+      "level": 57,
+      "move": "reversal"
+    },
+    {
+      "level": 57,
+      "move": "close-combat"
+    },
+    {
+      "level": 61,
+      "move": "reversal"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 1.0,
+  "abilities": [
+    "limber",
+    "reckless"
+  ],
+  "hidden_ability": "unburden",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0106.png",
+    "back": "res://assets/sprites/pokemon/back/0106.png",
+    "icon": "res://assets/sprites/pokemon/icon/0106.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0106.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0106.png"
+  }
+}

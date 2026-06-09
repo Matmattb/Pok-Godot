@@ -1,0 +1,299 @@
+{
+  "id": 227,
+  "name": "skarmory",
+  "name_fr": "Airmure",
+  "genus_fr": "Pokémon Armoiseau",
+  "description_fr": "Son corps est prisonnier d’une armure dure comme l’acier, mais il vole à plus de 300 km/h.",
+  "types": [
+    "steel",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 80,
+    "defense": 140,
+    "sp_attack": 40,
+    "sp_defense": 70,
+    "speed": 70
+  },
+  "height": 17,
+  "weight": 505,
+  "exp_yield": 163,
+  "exp_curve": "slow",
+  "catch_rate": 25,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 4,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "sand-attack"
+    },
+    {
+      "level": 7,
+      "move": "sand-attack"
+    },
+    {
+      "level": 8,
+      "move": "fury-attack"
+    },
+    {
+      "level": 9,
+      "move": "swift"
+    },
+    {
+      "level": 9,
+      "move": "metal-claw"
+    },
+    {
+      "level": 10,
+      "move": "sand-attack"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 12,
+      "move": "agility"
+    },
+    {
+      "level": 12,
+      "move": "metal-claw"
+    },
+    {
+      "level": 12,
+      "move": "air-cutter"
+    },
+    {
+      "level": 13,
+      "move": "sand-attack"
+    },
+    {
+      "level": 13,
+      "move": "swift"
+    },
+    {
+      "level": 14,
+      "move": "agility"
+    },
+    {
+      "level": 16,
+      "move": "agility"
+    },
+    {
+      "level": 17,
+      "move": "fury-attack"
+    },
+    {
+      "level": 19,
+      "move": "swift"
+    },
+    {
+      "level": 20,
+      "move": "wing-attack"
+    },
+    {
+      "level": 20,
+      "move": "fury-attack"
+    },
+    {
+      "level": 20,
+      "move": "feint"
+    },
+    {
+      "level": 23,
+      "move": "swift"
+    },
+    {
+      "level": 23,
+      "move": "air-cutter"
+    },
+    {
+      "level": 24,
+      "move": "slash"
+    },
+    {
+      "level": 24,
+      "move": "air-cutter"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 26,
+      "move": "fury-attack"
+    },
+    {
+      "level": 27,
+      "move": "spikes"
+    },
+    {
+      "level": 28,
+      "move": "spikes"
+    },
+    {
+      "level": 28,
+      "move": "steel-wing"
+    },
+    {
+      "level": 29,
+      "move": "air-cutter"
+    },
+    {
+      "level": 31,
+      "move": "agility"
+    },
+    {
+      "level": 31,
+      "move": "metal-sound"
+    },
+    {
+      "level": 32,
+      "move": "steel-wing"
+    },
+    {
+      "level": 32,
+      "move": "payback"
+    },
+    {
+      "level": 32,
+      "move": "autotomize"
+    },
+    {
+      "level": 33,
+      "move": "metal-sound"
+    },
+    {
+      "level": 34,
+      "move": "steel-wing"
+    },
+    {
+      "level": 36,
+      "move": "drill-peck"
+    },
+    {
+      "level": 37,
+      "move": "fury-attack"
+    },
+    {
+      "level": 38,
+      "move": "steel-wing"
+    },
+    {
+      "level": 39,
+      "move": "slash"
+    },
+    {
+      "level": 39,
+      "move": "air-slash"
+    },
+    {
+      "level": 39,
+      "move": "autotomize"
+    },
+    {
+      "level": 40,
+      "move": "metal-sound"
+    },
+    {
+      "level": 40,
+      "move": "air-slash"
+    },
+    {
+      "level": 42,
+      "move": "slash"
+    },
+    {
+      "level": 42,
+      "move": "spikes"
+    },
+    {
+      "level": 42,
+      "move": "metal-sound"
+    },
+    {
+      "level": 42,
+      "move": "air-slash"
+    },
+    {
+      "level": 44,
+      "move": "spikes"
+    },
+    {
+      "level": 45,
+      "move": "slash"
+    },
+    {
+      "level": 45,
+      "move": "metal-sound"
+    },
+    {
+      "level": 45,
+      "move": "night-slash"
+    },
+    {
+      "level": 45,
+      "move": "air-slash"
+    },
+    {
+      "level": 46,
+      "move": "slash"
+    },
+    {
+      "level": 48,
+      "move": "iron-defense"
+    },
+    {
+      "level": 49,
+      "move": "steel-wing"
+    },
+    {
+      "level": 50,
+      "move": "night-slash"
+    },
+    {
+      "level": 50,
+      "move": "autotomize"
+    },
+    {
+      "level": 52,
+      "move": "brave-bird"
+    },
+    {
+      "level": 53,
+      "move": "night-slash"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "keen-eye",
+    "sturdy"
+  ],
+  "hidden_ability": "weak-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0227.png",
+    "back": "res://assets/sprites/pokemon/back/0227.png",
+    "icon": "res://assets/sprites/pokemon/icon/0227.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0227.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0227.png"
+  }
+}

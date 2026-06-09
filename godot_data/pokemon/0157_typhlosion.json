@@ -1,0 +1,181 @@
+{
+  "id": 157,
+  "name": "typhlosion",
+  "name_fr": "Typhlosion",
+  "genus_fr": "Pokémon Volcan",
+  "description_fr": "Il attaque en projetant des flammes. Il se dissimule derrière les vagues de chaleur qu’il produit.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 78,
+    "attack": 84,
+    "defense": 78,
+    "sp_attack": 109,
+    "sp_defense": 85,
+    "speed": 100
+  },
+  "height": 17,
+  "weight": 795,
+  "exp_yield": 240,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "smokescreen"
+    },
+    {
+      "level": 1,
+      "move": "eruption"
+    },
+    {
+      "level": 1,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 4,
+      "move": "smokescreen"
+    },
+    {
+      "level": 6,
+      "move": "smokescreen"
+    },
+    {
+      "level": 10,
+      "move": "ember"
+    },
+    {
+      "level": 12,
+      "move": "ember"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 20,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 21,
+      "move": "quick-attack"
+    },
+    {
+      "level": 24,
+      "move": "defense-curl"
+    },
+    {
+      "level": 31,
+      "move": "swift"
+    },
+    {
+      "level": 31,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 35,
+      "move": "lava-plume"
+    },
+    {
+      "level": 35,
+      "move": "flame-charge"
+    },
+    {
+      "level": 42,
+      "move": "flamethrower"
+    },
+    {
+      "level": 43,
+      "move": "lava-plume"
+    },
+    {
+      "level": 45,
+      "move": "swift"
+    },
+    {
+      "level": 46,
+      "move": "rollout"
+    },
+    {
+      "level": 48,
+      "move": "flamethrower"
+    },
+    {
+      "level": 53,
+      "move": "double-edge"
+    },
+    {
+      "level": 56,
+      "move": "inferno"
+    },
+    {
+      "level": 57,
+      "move": "eruption"
+    },
+    {
+      "level": 60,
+      "move": "flamethrower"
+    },
+    {
+      "level": 61,
+      "move": "rollout"
+    },
+    {
+      "level": 69,
+      "move": "double-edge"
+    },
+    {
+      "level": 74,
+      "move": "eruption"
+    },
+    {
+      "level": 74,
+      "move": "overheat"
+    },
+    {
+      "level": 74,
+      "move": "burn-up"
+    },
+    {
+      "level": 82,
+      "move": "eruption"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "blaze"
+  ],
+  "hidden_ability": "flash-fire",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0157.png",
+    "back": "res://assets/sprites/pokemon/back/0157.png",
+    "icon": "res://assets/sprites/pokemon/icon/0157.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0157.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0157.png"
+  }
+}

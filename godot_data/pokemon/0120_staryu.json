@@ -1,0 +1,392 @@
+{
+  "id": 120,
+  "name": "staryu",
+  "name_fr": "Stari",
+  "genus_fr": "Pokémon Étoile",
+  "description_fr": "Même amoché, son corps se régénère tant que le noyau rouge est intact. Le noyau s’illumine à minuit.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 30,
+    "attack": 45,
+    "defense": 55,
+    "sp_attack": 70,
+    "sp_defense": 55,
+    "speed": 85
+  },
+  "height": 8,
+  "weight": 345,
+  "exp_yield": 68,
+  "exp_curve": "slow",
+  "catch_rate": 225,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 4,
+      "move": "water-gun"
+    },
+    {
+      "level": 4,
+      "move": "psywave"
+    },
+    {
+      "level": 6,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 8,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 9,
+      "move": "water-gun"
+    },
+    {
+      "level": 10,
+      "move": "recover"
+    },
+    {
+      "level": 10,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 12,
+      "move": "recover"
+    },
+    {
+      "level": 12,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 13,
+      "move": "swift"
+    },
+    {
+      "level": 13,
+      "move": "psywave"
+    },
+    {
+      "level": 13,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 15,
+      "move": "recover"
+    },
+    {
+      "level": 15,
+      "move": "camouflage"
+    },
+    {
+      "level": 16,
+      "move": "minimize"
+    },
+    {
+      "level": 16,
+      "move": "swift"
+    },
+    {
+      "level": 17,
+      "move": "water-gun"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 18,
+      "move": "minimize"
+    },
+    {
+      "level": 18,
+      "move": "swift"
+    },
+    {
+      "level": 19,
+      "move": "recover"
+    },
+    {
+      "level": 19,
+      "move": "camouflage"
+    },
+    {
+      "level": 20,
+      "move": "swift"
+    },
+    {
+      "level": 22,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 22,
+      "move": "harden"
+    },
+    {
+      "level": 22,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 22,
+      "move": "camouflage"
+    },
+    {
+      "level": 24,
+      "move": "psybeam"
+    },
+    {
+      "level": 24,
+      "move": "swift"
+    },
+    {
+      "level": 24,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 25,
+      "move": "minimize"
+    },
+    {
+      "level": 25,
+      "move": "swift"
+    },
+    {
+      "level": 27,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 27,
+      "move": "recover"
+    },
+    {
+      "level": 28,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 28,
+      "move": "brine"
+    },
+    {
+      "level": 30,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 31,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 31,
+      "move": "minimize"
+    },
+    {
+      "level": 31,
+      "move": "light-screen"
+    },
+    {
+      "level": 32,
+      "move": "light-screen"
+    },
+    {
+      "level": 32,
+      "move": "swift"
+    },
+    {
+      "level": 33,
+      "move": "minimize"
+    },
+    {
+      "level": 33,
+      "move": "light-screen"
+    },
+    {
+      "level": 35,
+      "move": "reflect-type"
+    },
+    {
+      "level": 36,
+      "move": "psychic"
+    },
+    {
+      "level": 36,
+      "move": "brine"
+    },
+    {
+      "level": 36,
+      "move": "power-gem"
+    },
+    {
+      "level": 37,
+      "move": "minimize"
+    },
+    {
+      "level": 37,
+      "move": "light-screen"
+    },
+    {
+      "level": 37,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 37,
+      "move": "power-gem"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 40,
+      "move": "recover"
+    },
+    {
+      "level": 40,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 40,
+      "move": "reflect-type"
+    },
+    {
+      "level": 42,
+      "move": "psychic"
+    },
+    {
+      "level": 42,
+      "move": "light-screen"
+    },
+    {
+      "level": 42,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 43,
+      "move": "light-screen"
+    },
+    {
+      "level": 43,
+      "move": "power-gem"
+    },
+    {
+      "level": 44,
+      "move": "surf"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 46,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 46,
+      "move": "light-screen"
+    },
+    {
+      "level": 46,
+      "move": "power-gem"
+    },
+    {
+      "level": 46,
+      "move": "reflect-type"
+    },
+    {
+      "level": 47,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "recover"
+    },
+    {
+      "level": 48,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 49,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 50,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 51,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 51,
+      "move": "power-gem"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 53,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 55,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 55,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 56,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 60,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 121,
+      "method": "item",
+      "condition": "water-stone"
+    }
+  ],
+  "egg_groups": [
+    "water3"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "illuminate",
+    "natural-cure"
+  ],
+  "hidden_ability": "analytic",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0120.png",
+    "back": "res://assets/sprites/pokemon/back/0120.png",
+    "icon": "res://assets/sprites/pokemon/icon/0120.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0120.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0120.png"
+  }
+}

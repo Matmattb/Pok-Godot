@@ -1,0 +1,401 @@
+{
+  "id": 150,
+  "name": "mewtwo",
+  "name_fr": "Mewtwo",
+  "genus_fr": "Pokémon Génétique",
+  "description_fr": "Un Pokémon conçu en réorganisant les gènes de Mew. On raconte qu’il s’agit du Pokémon le plus féroce.",
+  "types": [
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 106,
+    "attack": 110,
+    "defense": 90,
+    "sp_attack": 154,
+    "sp_defense": 90,
+    "speed": 130
+  },
+  "height": 20,
+  "weight": 1220,
+  "exp_yield": 306,
+  "exp_curve": "slow",
+  "catch_rate": 3,
+  "base_happiness": 0,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "psychic"
+    },
+    {
+      "level": 1,
+      "move": "teleport"
+    },
+    {
+      "level": 1,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 1,
+      "move": "barrier"
+    },
+    {
+      "level": 1,
+      "move": "swift"
+    },
+    {
+      "level": 1,
+      "move": "psywave"
+    },
+    {
+      "level": 1,
+      "move": "safeguard"
+    },
+    {
+      "level": 1,
+      "move": "laser-focus"
+    },
+    {
+      "level": 1,
+      "move": "life-dew"
+    },
+    {
+      "level": 8,
+      "move": "barrier"
+    },
+    {
+      "level": 8,
+      "move": "swift"
+    },
+    {
+      "level": 8,
+      "move": "ancient-power"
+    },
+    {
+      "level": 11,
+      "move": "mist"
+    },
+    {
+      "level": 11,
+      "move": "barrier"
+    },
+    {
+      "level": 15,
+      "move": "swift"
+    },
+    {
+      "level": 15,
+      "move": "future-sight"
+    },
+    {
+      "level": 16,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 22,
+      "move": "mist"
+    },
+    {
+      "level": 22,
+      "move": "psybeam"
+    },
+    {
+      "level": 22,
+      "move": "swift"
+    },
+    {
+      "level": 22,
+      "move": "psych-up"
+    },
+    {
+      "level": 22,
+      "move": "future-sight"
+    },
+    {
+      "level": 24,
+      "move": "safeguard"
+    },
+    {
+      "level": 29,
+      "move": "psych-up"
+    },
+    {
+      "level": 29,
+      "move": "miracle-eye"
+    },
+    {
+      "level": 32,
+      "move": "amnesia"
+    },
+    {
+      "level": 33,
+      "move": "swift"
+    },
+    {
+      "level": 33,
+      "move": "psych-up"
+    },
+    {
+      "level": 36,
+      "move": "mist"
+    },
+    {
+      "level": 36,
+      "move": "miracle-eye"
+    },
+    {
+      "level": 36,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 40,
+      "move": "aura-sphere"
+    },
+    {
+      "level": 43,
+      "move": "mist"
+    },
+    {
+      "level": 43,
+      "move": "power-swap"
+    },
+    {
+      "level": 43,
+      "move": "guard-swap"
+    },
+    {
+      "level": 43,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 44,
+      "move": "recover"
+    },
+    {
+      "level": 44,
+      "move": "amnesia"
+    },
+    {
+      "level": 44,
+      "move": "future-sight"
+    },
+    {
+      "level": 48,
+      "move": "psychic"
+    },
+    {
+      "level": 50,
+      "move": "recover"
+    },
+    {
+      "level": 50,
+      "move": "amnesia"
+    },
+    {
+      "level": 50,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 55,
+      "move": "mist"
+    },
+    {
+      "level": 55,
+      "move": "recover"
+    },
+    {
+      "level": 55,
+      "move": "safeguard"
+    },
+    {
+      "level": 56,
+      "move": "power-swap"
+    },
+    {
+      "level": 56,
+      "move": "guard-swap"
+    },
+    {
+      "level": 57,
+      "move": "psychic"
+    },
+    {
+      "level": 57,
+      "move": "amnesia"
+    },
+    {
+      "level": 57,
+      "move": "power-swap"
+    },
+    {
+      "level": 57,
+      "move": "guard-swap"
+    },
+    {
+      "level": 63,
+      "move": "barrier"
+    },
+    {
+      "level": 64,
+      "move": "mist"
+    },
+    {
+      "level": 64,
+      "move": "psychic"
+    },
+    {
+      "level": 64,
+      "move": "barrier"
+    },
+    {
+      "level": 64,
+      "move": "power-swap"
+    },
+    {
+      "level": 64,
+      "move": "guard-swap"
+    },
+    {
+      "level": 66,
+      "move": "psychic"
+    },
+    {
+      "level": 70,
+      "move": "recover"
+    },
+    {
+      "level": 70,
+      "move": "aura-sphere"
+    },
+    {
+      "level": 71,
+      "move": "psychic"
+    },
+    {
+      "level": 71,
+      "move": "me-first"
+    },
+    {
+      "level": 72,
+      "move": "psystrike"
+    },
+    {
+      "level": 75,
+      "move": "mist"
+    },
+    {
+      "level": 77,
+      "move": "barrier"
+    },
+    {
+      "level": 77,
+      "move": "amnesia"
+    },
+    {
+      "level": 77,
+      "move": "psych-up"
+    },
+    {
+      "level": 79,
+      "move": "recover"
+    },
+    {
+      "level": 79,
+      "move": "amnesia"
+    },
+    {
+      "level": 79,
+      "move": "me-first"
+    },
+    {
+      "level": 80,
+      "move": "recover"
+    },
+    {
+      "level": 81,
+      "move": "amnesia"
+    },
+    {
+      "level": 86,
+      "move": "mist"
+    },
+    {
+      "level": 86,
+      "move": "recover"
+    },
+    {
+      "level": 86,
+      "move": "safeguard"
+    },
+    {
+      "level": 88,
+      "move": "agility"
+    },
+    {
+      "level": 88,
+      "move": "recover"
+    },
+    {
+      "level": 88,
+      "move": "future-sight"
+    },
+    {
+      "level": 93,
+      "move": "safeguard"
+    },
+    {
+      "level": 93,
+      "move": "me-first"
+    },
+    {
+      "level": 93,
+      "move": "aura-sphere"
+    },
+    {
+      "level": 99,
+      "move": "amnesia"
+    },
+    {
+      "level": 99,
+      "move": "safeguard"
+    },
+    {
+      "level": 99,
+      "move": "calm-mind"
+    },
+    {
+      "level": 100,
+      "move": "aura-sphere"
+    },
+    {
+      "level": 100,
+      "move": "psystrike"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "pressure"
+  ],
+  "hidden_ability": "unnerve",
+  "is_legendary": true,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0150.png",
+    "back": "res://assets/sprites/pokemon/back/0150.png",
+    "icon": "res://assets/sprites/pokemon/icon/0150.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0150.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0150.png"
+  }
+}

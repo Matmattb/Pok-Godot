@@ -1,0 +1,229 @@
+{
+  "id": 228,
+  "name": "houndour",
+  "name_fr": "Malosse",
+  "genus_fr": "Pokémon Sombre",
+  "description_fr": "Il est assez évolué pour chasser en meute et communiquer par des séries de cris modulés.",
+  "types": [
+    "dark",
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 60,
+    "defense": 30,
+    "sp_attack": 80,
+    "sp_defense": 50,
+    "speed": 65
+  },
+  "height": 6,
+  "weight": 108,
+  "exp_yield": 66,
+  "exp_curve": "slow",
+  "catch_rate": 120,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 4,
+      "move": "howl"
+    },
+    {
+      "level": 7,
+      "move": "roar"
+    },
+    {
+      "level": 7,
+      "move": "howl"
+    },
+    {
+      "level": 8,
+      "move": "smog"
+    },
+    {
+      "level": 9,
+      "move": "smog"
+    },
+    {
+      "level": 13,
+      "move": "roar"
+    },
+    {
+      "level": 13,
+      "move": "smog"
+    },
+    {
+      "level": 14,
+      "move": "roar"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 19,
+      "move": "roar"
+    },
+    {
+      "level": 20,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "taunt"
+    },
+    {
+      "level": 20,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 20,
+      "move": "incinerate"
+    },
+    {
+      "level": 22,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 25,
+      "move": "bite"
+    },
+    {
+      "level": 25,
+      "move": "beat-up"
+    },
+    {
+      "level": 27,
+      "move": "feint-attack"
+    },
+    {
+      "level": 27,
+      "move": "beat-up"
+    },
+    {
+      "level": 28,
+      "move": "fire-fang"
+    },
+    {
+      "level": 30,
+      "move": "fire-fang"
+    },
+    {
+      "level": 31,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 32,
+      "move": "feint-attack"
+    },
+    {
+      "level": 32,
+      "move": "torment"
+    },
+    {
+      "level": 32,
+      "move": "payback"
+    },
+    {
+      "level": 35,
+      "move": "flamethrower"
+    },
+    {
+      "level": 35,
+      "move": "feint-attack"
+    },
+    {
+      "level": 37,
+      "move": "feint-attack"
+    },
+    {
+      "level": 37,
+      "move": "embargo"
+    },
+    {
+      "level": 37,
+      "move": "flame-charge"
+    },
+    {
+      "level": 37,
+      "move": "comeuppance"
+    },
+    {
+      "level": 40,
+      "move": "embargo"
+    },
+    {
+      "level": 40,
+      "move": "foul-play"
+    },
+    {
+      "level": 43,
+      "move": "flamethrower"
+    },
+    {
+      "level": 43,
+      "move": "crunch"
+    },
+    {
+      "level": 44,
+      "move": "flamethrower"
+    },
+    {
+      "level": 48,
+      "move": "crunch"
+    },
+    {
+      "level": 49,
+      "move": "crunch"
+    },
+    {
+      "level": 52,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 53,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 56,
+      "move": "inferno"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 229,
+      "method": "level",
+      "condition": 24
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "early-bird",
+    "flash-fire"
+  ],
+  "hidden_ability": "unnerve",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0228.png",
+    "back": "res://assets/sprites/pokemon/back/0228.png",
+    "icon": "res://assets/sprites/pokemon/icon/0228.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0228.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0228.png"
+  }
+}

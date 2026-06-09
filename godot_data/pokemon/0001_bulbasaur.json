@@ -1,0 +1,253 @@
+{
+  "id": 1,
+  "name": "bulbasaur",
+  "name_fr": "Bulbizarre",
+  "genus_fr": "Pokémon Graine",
+  "description_fr": "Au matin de sa vie, la graine sur son dos lui fournit les éléments dont il a besoin pour grandir.",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 49,
+    "defense": 49,
+    "sp_attack": 65,
+    "sp_defense": 65,
+    "speed": 45
+  },
+  "height": 7,
+  "weight": 69,
+  "exp_yield": 64,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 3,
+      "move": "vine-whip"
+    },
+    {
+      "level": 3,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "vine-whip"
+    },
+    {
+      "level": 6,
+      "move": "growth"
+    },
+    {
+      "level": 7,
+      "move": "vine-whip"
+    },
+    {
+      "level": 7,
+      "move": "leech-seed"
+    },
+    {
+      "level": 9,
+      "move": "vine-whip"
+    },
+    {
+      "level": 9,
+      "move": "leech-seed"
+    },
+    {
+      "level": 10,
+      "move": "vine-whip"
+    },
+    {
+      "level": 12,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 13,
+      "move": "vine-whip"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 13,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 14,
+      "move": "poison-powder"
+    },
+    {
+      "level": 14,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 15,
+      "move": "take-down"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 15,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 18,
+      "move": "take-down"
+    },
+    {
+      "level": 18,
+      "move": "seed-bomb"
+    },
+    {
+      "level": 19,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 20,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 20,
+      "move": "poison-powder"
+    },
+    {
+      "level": 21,
+      "move": "take-down"
+    },
+    {
+      "level": 21,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 23,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 24,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 25,
+      "move": "growth"
+    },
+    {
+      "level": 25,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 27,
+      "move": "double-edge"
+    },
+    {
+      "level": 27,
+      "move": "growth"
+    },
+    {
+      "level": 27,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 27,
+      "move": "synthesis"
+    },
+    {
+      "level": 30,
+      "move": "worry-seed"
+    },
+    {
+      "level": 31,
+      "move": "worry-seed"
+    },
+    {
+      "level": 32,
+      "move": "double-edge"
+    },
+    {
+      "level": 32,
+      "move": "growth"
+    },
+    {
+      "level": 33,
+      "move": "double-edge"
+    },
+    {
+      "level": 33,
+      "move": "synthesis"
+    },
+    {
+      "level": 33,
+      "move": "power-whip"
+    },
+    {
+      "level": 34,
+      "move": "growth"
+    },
+    {
+      "level": 36,
+      "move": "solar-beam"
+    },
+    {
+      "level": 37,
+      "move": "seed-bomb"
+    },
+    {
+      "level": 39,
+      "move": "synthesis"
+    },
+    {
+      "level": 41,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 46,
+      "move": "solar-beam"
+    },
+    {
+      "level": 48,
+      "move": "solar-beam"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 2,
+      "method": "level",
+      "condition": 16
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "plant"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "overgrow"
+  ],
+  "hidden_ability": "chlorophyll",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0001.png",
+    "back": "res://assets/sprites/pokemon/back/0001.png",
+    "icon": "res://assets/sprites/pokemon/icon/0001.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0001.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0001.png"
+  }
+}

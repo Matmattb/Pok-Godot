@@ -1,0 +1,241 @@
+{
+  "id": 223,
+  "name": "remoraid",
+  "name_fr": "Rémoraid",
+  "genus_fr": "Pokémon Jet",
+  "description_fr": "Son puissant jet d’eau ne manque jamais sa cible, même quand il est au fond de l’eau.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 35,
+    "attack": 65,
+    "defense": 35,
+    "sp_attack": 65,
+    "sp_defense": 35,
+    "speed": 65
+  },
+  "height": 6,
+  "weight": 120,
+  "exp_yield": 60,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 4,
+      "move": "water-pulse"
+    },
+    {
+      "level": 6,
+      "move": "lock-on"
+    },
+    {
+      "level": 6,
+      "move": "acid-spray"
+    },
+    {
+      "level": 8,
+      "move": "focus-energy"
+    },
+    {
+      "level": 10,
+      "move": "psybeam"
+    },
+    {
+      "level": 11,
+      "move": "lock-on"
+    },
+    {
+      "level": 11,
+      "move": "charge-beam"
+    },
+    {
+      "level": 12,
+      "move": "psybeam"
+    },
+    {
+      "level": 14,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 16,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 18,
+      "move": "water-pulse"
+    },
+    {
+      "level": 19,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 20,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 22,
+      "move": "psybeam"
+    },
+    {
+      "level": 22,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 22,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 22,
+      "move": "focus-energy"
+    },
+    {
+      "level": 23,
+      "move": "focus-energy"
+    },
+    {
+      "level": 24,
+      "move": "lock-on"
+    },
+    {
+      "level": 25,
+      "move": "ice-beam"
+    },
+    {
+      "level": 26,
+      "move": "water-pulse"
+    },
+    {
+      "level": 27,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 28,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 30,
+      "move": "signal-beam"
+    },
+    {
+      "level": 32,
+      "move": "ice-beam"
+    },
+    {
+      "level": 32,
+      "move": "water-pulse"
+    },
+    {
+      "level": 33,
+      "move": "focus-energy"
+    },
+    {
+      "level": 34,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 34,
+      "move": "ice-beam"
+    },
+    {
+      "level": 36,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 36,
+      "move": "signal-beam"
+    },
+    {
+      "level": 38,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 40,
+      "move": "ice-beam"
+    },
+    {
+      "level": 40,
+      "move": "soak"
+    },
+    {
+      "level": 42,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 43,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 44,
+      "move": "ice-beam"
+    },
+    {
+      "level": 44,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 45,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 46,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 49,
+      "move": "soak"
+    },
+    {
+      "level": 50,
+      "move": "soak"
+    },
+    {
+      "level": 55,
+      "move": "hyper-beam"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 224,
+      "method": "level",
+      "condition": 25
+    }
+  ],
+  "egg_groups": [
+    "water1",
+    "water2"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "hustle",
+    "sniper"
+  ],
+  "hidden_ability": "moody",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0223.png",
+    "back": "res://assets/sprites/pokemon/back/0223.png",
+    "icon": "res://assets/sprites/pokemon/icon/0223.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0223.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0223.png"
+  }
+}

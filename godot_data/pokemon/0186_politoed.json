@@ -1,0 +1,142 @@
+{
+  "id": 186,
+  "name": "politoed",
+  "name_fr": "Tarpaud",
+  "genus_fr": "Pokémon Grenouille",
+  "description_fr": "Il rassemble ses pairs pour les commander. Il utilise son cri pour diriger Ptitard.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 75,
+    "defense": 75,
+    "sp_attack": 90,
+    "sp_defense": 100,
+    "speed": 70
+  },
+  "height": 11,
+  "weight": 339,
+  "exp_yield": 225,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "bounce"
+    },
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "double-slap"
+    },
+    {
+      "level": 1,
+      "move": "body-slam"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 1,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "belly-drum"
+    },
+    {
+      "level": 1,
+      "move": "perish-song"
+    },
+    {
+      "level": 1,
+      "move": "swagger"
+    },
+    {
+      "level": 1,
+      "move": "rain-dance"
+    },
+    {
+      "level": 1,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 1,
+      "move": "bounce"
+    },
+    {
+      "level": 1,
+      "move": "mud-shot"
+    },
+    {
+      "level": 1,
+      "move": "earth-power"
+    },
+    {
+      "level": 27,
+      "move": "swagger"
+    },
+    {
+      "level": 35,
+      "move": "perish-song"
+    },
+    {
+      "level": 37,
+      "move": "bounce"
+    },
+    {
+      "level": 43,
+      "move": "bounce"
+    },
+    {
+      "level": 48,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 51,
+      "move": "swagger"
+    },
+    {
+      "level": 53,
+      "move": "swagger"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "water-absorb",
+    "damp"
+  ],
+  "hidden_ability": "drizzle",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0186.png",
+    "back": "res://assets/sprites/pokemon/back/0186.png",
+    "icon": "res://assets/sprites/pokemon/icon/0186.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0186.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0186.png"
+  }
+}

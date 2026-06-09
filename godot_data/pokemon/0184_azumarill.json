@@ -1,0 +1,268 @@
+{
+  "id": 184,
+  "name": "azumarill",
+  "name_fr": "Azumarill",
+  "genus_fr": "Pokémon Aqualapin",
+  "description_fr": "Ses poumons peuvent contenir assez d’air pour lui permettre de passer une journée sous l’eau.",
+  "types": [
+    "water",
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 100,
+    "attack": 50,
+    "defense": 80,
+    "sp_attack": 60,
+    "sp_defense": 80,
+    "speed": 50
+  },
+  "height": 8,
+  "weight": 285,
+  "exp_yield": 189,
+  "exp_curve": "fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 1,
+      "move": "rollout"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "water-sport"
+    },
+    {
+      "level": 2,
+      "move": "tail-whip"
+    },
+    {
+      "level": 2,
+      "move": "defense-curl"
+    },
+    {
+      "level": 3,
+      "move": "defense-curl"
+    },
+    {
+      "level": 5,
+      "move": "water-sport"
+    },
+    {
+      "level": 6,
+      "move": "tail-whip"
+    },
+    {
+      "level": 6,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 7,
+      "move": "tail-whip"
+    },
+    {
+      "level": 7,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "bubble"
+    },
+    {
+      "level": 9,
+      "move": "charm"
+    },
+    {
+      "level": 10,
+      "move": "water-gun"
+    },
+    {
+      "level": 10,
+      "move": "defense-curl"
+    },
+    {
+      "level": 10,
+      "move": "rollout"
+    },
+    {
+      "level": 12,
+      "move": "slam"
+    },
+    {
+      "level": 13,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 15,
+      "move": "rollout"
+    },
+    {
+      "level": 15,
+      "move": "bounce"
+    },
+    {
+      "level": 16,
+      "move": "helping-hand"
+    },
+    {
+      "level": 20,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 21,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 24,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 25,
+      "move": "double-edge"
+    },
+    {
+      "level": 25,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 25,
+      "move": "play-rough"
+    },
+    {
+      "level": 27,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 30,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 31,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 33,
+      "move": "double-edge"
+    },
+    {
+      "level": 34,
+      "move": "double-edge"
+    },
+    {
+      "level": 35,
+      "move": "rain-dance"
+    },
+    {
+      "level": 36,
+      "move": "double-edge"
+    },
+    {
+      "level": 40,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 40,
+      "move": "rain-dance"
+    },
+    {
+      "level": 42,
+      "move": "double-edge"
+    },
+    {
+      "level": 42,
+      "move": "superpower"
+    },
+    {
+      "level": 45,
+      "move": "double-edge"
+    },
+    {
+      "level": 45,
+      "move": "rain-dance"
+    },
+    {
+      "level": 46,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 46,
+      "move": "superpower"
+    },
+    {
+      "level": 47,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 48,
+      "move": "rain-dance"
+    },
+    {
+      "level": 50,
+      "move": "superpower"
+    },
+    {
+      "level": 50,
+      "move": "play-rough"
+    },
+    {
+      "level": 54,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 55,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 57,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1",
+    "fairy"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "thick-fat",
+    "huge-power"
+  ],
+  "hidden_ability": "sap-sipper",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0184.png",
+    "back": "res://assets/sprites/pokemon/back/0184.png",
+    "icon": "res://assets/sprites/pokemon/icon/0184.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0184.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0184.png"
+  }
+}

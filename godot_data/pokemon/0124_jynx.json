@@ -1,0 +1,303 @@
+{
+  "id": 124,
+  "name": "jynx",
+  "name_fr": "Lippoutou",
+  "genus_fr": "Pokémon Humanoïde",
+  "description_fr": "Son cri ressemble à des paroles humaines. Mais nul n’est jamais parvenu à les comprendre.",
+  "types": [
+    "ice",
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 50,
+    "defense": 35,
+    "sp_attack": 115,
+    "sp_defense": 95,
+    "speed": 95
+  },
+  "height": 14,
+  "weight": 406,
+  "exp_yield": 159,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 1,
+      "move": "lovely-kiss"
+    },
+    {
+      "level": 1,
+      "move": "powder-snow"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "perish-song"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "draining-kiss"
+    },
+    {
+      "level": 5,
+      "move": "lick"
+    },
+    {
+      "level": 6,
+      "move": "lick"
+    },
+    {
+      "level": 8,
+      "move": "lovely-kiss"
+    },
+    {
+      "level": 9,
+      "move": "lovely-kiss"
+    },
+    {
+      "level": 11,
+      "move": "powder-snow"
+    },
+    {
+      "level": 12,
+      "move": "confusion"
+    },
+    {
+      "level": 13,
+      "move": "powder-snow"
+    },
+    {
+      "level": 15,
+      "move": "double-slap"
+    },
+    {
+      "level": 16,
+      "move": "covet"
+    },
+    {
+      "level": 18,
+      "move": "ice-punch"
+    },
+    {
+      "level": 18,
+      "move": "screech"
+    },
+    {
+      "level": 18,
+      "move": "lick"
+    },
+    {
+      "level": 20,
+      "move": "sing"
+    },
+    {
+      "level": 21,
+      "move": "double-slap"
+    },
+    {
+      "level": 21,
+      "move": "mean-look"
+    },
+    {
+      "level": 21,
+      "move": "heart-stamp"
+    },
+    {
+      "level": 22,
+      "move": "double-slap"
+    },
+    {
+      "level": 23,
+      "move": "double-slap"
+    },
+    {
+      "level": 24,
+      "move": "fake-tears"
+    },
+    {
+      "level": 25,
+      "move": "ice-punch"
+    },
+    {
+      "level": 25,
+      "move": "mean-look"
+    },
+    {
+      "level": 25,
+      "move": "fake-tears"
+    },
+    {
+      "level": 26,
+      "move": "ice-punch"
+    },
+    {
+      "level": 28,
+      "move": "ice-punch"
+    },
+    {
+      "level": 28,
+      "move": "fake-tears"
+    },
+    {
+      "level": 28,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 30,
+      "move": "body-slam"
+    },
+    {
+      "level": 31,
+      "move": "ice-punch"
+    },
+    {
+      "level": 33,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 33,
+      "move": "avalanche"
+    },
+    {
+      "level": 34,
+      "move": "psychic"
+    },
+    {
+      "level": 35,
+      "move": "lovely-kiss"
+    },
+    {
+      "level": 35,
+      "move": "mean-look"
+    },
+    {
+      "level": 39,
+      "move": "body-slam"
+    },
+    {
+      "level": 39,
+      "move": "avalanche"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 40,
+      "move": "lovely-kiss"
+    },
+    {
+      "level": 41,
+      "move": "body-slam"
+    },
+    {
+      "level": 41,
+      "move": "fake-tears"
+    },
+    {
+      "level": 44,
+      "move": "body-slam"
+    },
+    {
+      "level": 44,
+      "move": "wring-out"
+    },
+    {
+      "level": 45,
+      "move": "blizzard"
+    },
+    {
+      "level": 46,
+      "move": "mean-look"
+    },
+    {
+      "level": 47,
+      "move": "thrash"
+    },
+    {
+      "level": 49,
+      "move": "perish-song"
+    },
+    {
+      "level": 49,
+      "move": "wring-out"
+    },
+    {
+      "level": 51,
+      "move": "body-slam"
+    },
+    {
+      "level": 51,
+      "move": "perish-song"
+    },
+    {
+      "level": 52,
+      "move": "perish-song"
+    },
+    {
+      "level": 55,
+      "move": "blizzard"
+    },
+    {
+      "level": 55,
+      "move": "perish-song"
+    },
+    {
+      "level": 57,
+      "move": "blizzard"
+    },
+    {
+      "level": 57,
+      "move": "perish-song"
+    },
+    {
+      "level": 58,
+      "move": "blizzard"
+    },
+    {
+      "level": 60,
+      "move": "blizzard"
+    },
+    {
+      "level": 67,
+      "move": "blizzard"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 0.0,
+  "abilities": [
+    "oblivious",
+    "forewarn"
+  ],
+  "hidden_ability": "dry-skin",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0124.png",
+    "back": "res://assets/sprites/pokemon/back/0124.png",
+    "icon": "res://assets/sprites/pokemon/icon/0124.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0124.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0124.png"
+  }
+}

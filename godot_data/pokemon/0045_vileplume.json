@@ -1,0 +1,166 @@
+{
+  "id": 45,
+  "name": "vileplume",
+  "name_fr": "Rafflesia",
+  "genus_fr": "Pokémon Fleur",
+  "description_fr": "Ses pétales sont les plus grands du monde. Il marche en répandant un pollen extrêmement allergène.",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 75,
+    "attack": 80,
+    "defense": 85,
+    "sp_attack": 110,
+    "sp_defense": 90,
+    "speed": 50
+  },
+  "height": 12,
+  "weight": 186,
+  "exp_yield": 221,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "mega-drain"
+    },
+    {
+      "level": 1,
+      "move": "growth"
+    },
+    {
+      "level": 1,
+      "move": "solar-beam"
+    },
+    {
+      "level": 1,
+      "move": "poison-powder"
+    },
+    {
+      "level": 1,
+      "move": "stun-spore"
+    },
+    {
+      "level": 1,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 1,
+      "move": "petal-dance"
+    },
+    {
+      "level": 1,
+      "move": "toxic"
+    },
+    {
+      "level": 1,
+      "move": "giga-drain"
+    },
+    {
+      "level": 1,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 1,
+      "move": "moonlight"
+    },
+    {
+      "level": 1,
+      "move": "aromatherapy"
+    },
+    {
+      "level": 1,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 1,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 1,
+      "move": "moonblast"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 17,
+      "move": "stun-spore"
+    },
+    {
+      "level": 19,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 44,
+      "move": "petal-dance"
+    },
+    {
+      "level": 49,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 50,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 53,
+      "move": "petal-dance"
+    },
+    {
+      "level": 54,
+      "move": "petal-dance"
+    },
+    {
+      "level": 59,
+      "move": "petal-dance"
+    },
+    {
+      "level": 64,
+      "move": "solar-beam"
+    },
+    {
+      "level": 65,
+      "move": "solar-beam"
+    },
+    {
+      "level": 69,
+      "move": "solar-beam"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hidden_ability": "effect-spore",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0045.png",
+    "back": "res://assets/sprites/pokemon/back/0045.png",
+    "icon": "res://assets/sprites/pokemon/icon/0045.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0045.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0045.png"
+  }
+}

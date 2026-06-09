@@ -1,0 +1,161 @@
+{
+  "id": 209,
+  "name": "snubbull",
+  "name_fr": "Snubbull",
+  "genus_fr": "Pokémon Fée",
+  "description_fr": "Son visage horrible fait fuir les petits Pokémon. Par contre, les femmes le trouvent mignon.",
+  "types": [
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 80,
+    "defense": 50,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 30
+  },
+  "height": 6,
+  "weight": 78,
+  "exp_yield": 60,
+  "exp_curve": "fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "scary-face"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "thunder-fang"
+    },
+    {
+      "level": 1,
+      "move": "ice-fang"
+    },
+    {
+      "level": 1,
+      "move": "fire-fang"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 7,
+      "move": "bite"
+    },
+    {
+      "level": 8,
+      "move": "charm"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "lick"
+    },
+    {
+      "level": 19,
+      "move": "headbutt"
+    },
+    {
+      "level": 19,
+      "move": "lick"
+    },
+    {
+      "level": 25,
+      "move": "roar"
+    },
+    {
+      "level": 26,
+      "move": "roar"
+    },
+    {
+      "level": 31,
+      "move": "rage"
+    },
+    {
+      "level": 31,
+      "move": "taunt"
+    },
+    {
+      "level": 31,
+      "move": "last-resort"
+    },
+    {
+      "level": 34,
+      "move": "rage"
+    },
+    {
+      "level": 37,
+      "move": "take-down"
+    },
+    {
+      "level": 37,
+      "move": "play-rough"
+    },
+    {
+      "level": 43,
+      "move": "take-down"
+    },
+    {
+      "level": 43,
+      "move": "payback"
+    },
+    {
+      "level": 49,
+      "move": "crunch"
+    },
+    {
+      "level": 53,
+      "move": "crunch"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 210,
+      "method": "level",
+      "condition": 23
+    }
+  ],
+  "egg_groups": [
+    "ground",
+    "fairy"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "intimidate",
+    "run-away"
+  ],
+  "hidden_ability": "rattled",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0209.png",
+    "back": "res://assets/sprites/pokemon/back/0209.png",
+    "icon": "res://assets/sprites/pokemon/icon/0209.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0209.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0209.png"
+  }
+}

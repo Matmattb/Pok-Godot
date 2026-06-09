@@ -1,0 +1,318 @@
+{
+  "id": 12,
+  "name": "butterfree",
+  "name_fr": "Papilusion",
+  "genus_fr": "Pokémon Papillon",
+  "description_fr": "Il raffole du nectar des fleurs. Il est capable de repérer la plus petite quantité de pollen.",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 45,
+    "defense": 50,
+    "sp_attack": 90,
+    "sp_defense": 80,
+    "speed": 70
+  },
+  "height": 11,
+  "weight": 320,
+  "exp_yield": 178,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "string-shot"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "bug-bite"
+    },
+    {
+      "level": 4,
+      "move": "supersonic"
+    },
+    {
+      "level": 8,
+      "move": "confusion"
+    },
+    {
+      "level": 10,
+      "move": "confusion"
+    },
+    {
+      "level": 11,
+      "move": "confusion"
+    },
+    {
+      "level": 12,
+      "move": "poison-powder"
+    },
+    {
+      "level": 12,
+      "move": "stun-spore"
+    },
+    {
+      "level": 12,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 12,
+      "move": "confusion"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 13,
+      "move": "stun-spore"
+    },
+    {
+      "level": 13,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 14,
+      "move": "stun-spore"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 15,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 16,
+      "move": "gust"
+    },
+    {
+      "level": 16,
+      "move": "psybeam"
+    },
+    {
+      "level": 16,
+      "move": "stun-spore"
+    },
+    {
+      "level": 17,
+      "move": "psybeam"
+    },
+    {
+      "level": 17,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 18,
+      "move": "supersonic"
+    },
+    {
+      "level": 19,
+      "move": "supersonic"
+    },
+    {
+      "level": 19,
+      "move": "silver-wind"
+    },
+    {
+      "level": 20,
+      "move": "whirlwind"
+    },
+    {
+      "level": 21,
+      "move": "supersonic"
+    },
+    {
+      "level": 22,
+      "move": "whirlwind"
+    },
+    {
+      "level": 22,
+      "move": "quiver-dance"
+    },
+    {
+      "level": 23,
+      "move": "whirlwind"
+    },
+    {
+      "level": 23,
+      "move": "supersonic"
+    },
+    {
+      "level": 24,
+      "move": "psybeam"
+    },
+    {
+      "level": 24,
+      "move": "air-slash"
+    },
+    {
+      "level": 25,
+      "move": "whirlwind"
+    },
+    {
+      "level": 25,
+      "move": "safeguard"
+    },
+    {
+      "level": 26,
+      "move": "whirlwind"
+    },
+    {
+      "level": 28,
+      "move": "gust"
+    },
+    {
+      "level": 28,
+      "move": "safeguard"
+    },
+    {
+      "level": 28,
+      "move": "silver-wind"
+    },
+    {
+      "level": 28,
+      "move": "air-slash"
+    },
+    {
+      "level": 29,
+      "move": "whirlwind"
+    },
+    {
+      "level": 30,
+      "move": "tailwind"
+    },
+    {
+      "level": 31,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 32,
+      "move": "psybeam"
+    },
+    {
+      "level": 32,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 34,
+      "move": "psybeam"
+    },
+    {
+      "level": 34,
+      "move": "safeguard"
+    },
+    {
+      "level": 34,
+      "move": "rage-powder"
+    },
+    {
+      "level": 35,
+      "move": "rage-powder"
+    },
+    {
+      "level": 36,
+      "move": "safeguard"
+    },
+    {
+      "level": 36,
+      "move": "tailwind"
+    },
+    {
+      "level": 36,
+      "move": "captivate"
+    },
+    {
+      "level": 37,
+      "move": "captivate"
+    },
+    {
+      "level": 40,
+      "move": "safeguard"
+    },
+    {
+      "level": 40,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 40,
+      "move": "captivate"
+    },
+    {
+      "level": 40,
+      "move": "rage-powder"
+    },
+    {
+      "level": 41,
+      "move": "tailwind"
+    },
+    {
+      "level": 42,
+      "move": "bug-buzz"
+    },
+    {
+      "level": 43,
+      "move": "air-slash"
+    },
+    {
+      "level": 44,
+      "move": "quiver-dance"
+    },
+    {
+      "level": 46,
+      "move": "quiver-dance"
+    },
+    {
+      "level": 47,
+      "move": "silver-wind"
+    },
+    {
+      "level": 47,
+      "move": "quiver-dance"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "compound-eyes"
+  ],
+  "hidden_ability": "tinted-lens",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0012.png",
+    "back": "res://assets/sprites/pokemon/back/0012.png",
+    "icon": "res://assets/sprites/pokemon/icon/0012.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0012.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0012.png"
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "id": 222,
+  "name": "corsola",
+  "name_fr": "Corayon",
+  "genus_fr": "Pokémon Corail",
+  "description_fr": "Ses branches repoussent si elles sont brisées. Les plus belles sont offertes aux futures mamans comme porte-bonheurs.",
+  "types": [
+    "water",
+    "rock"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 55,
+    "defense": 95,
+    "sp_attack": 65,
+    "sp_defense": 95,
+    "speed": 35
+  },
+  "height": 6,
+  "weight": 50,
+  "exp_yield": 144,
+  "exp_curve": "fast",
+  "catch_rate": 60,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 4,
+      "move": "harden"
+    },
+    {
+      "level": 4,
+      "move": "bubble"
+    },
+    {
+      "level": 5,
+      "move": "water-gun"
+    },
+    {
+      "level": 6,
+      "move": "harden"
+    },
+    {
+      "level": 7,
+      "move": "harden"
+    },
+    {
+      "level": 8,
+      "move": "recover"
+    },
+    {
+      "level": 8,
+      "move": "bubble"
+    },
+    {
+      "level": 10,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 10,
+      "move": "recover"
+    },
+    {
+      "level": 10,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 12,
+      "move": "bubble"
+    },
+    {
+      "level": 13,
+      "move": "recover"
+    },
+    {
+      "level": 13,
+      "move": "bubble"
+    },
+    {
+      "level": 13,
+      "move": "refresh"
+    },
+    {
+      "level": 15,
+      "move": "endure"
+    },
+    {
+      "level": 16,
+      "move": "refresh"
+    },
+    {
+      "level": 17,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 17,
+      "move": "recover"
+    },
+    {
+      "level": 17,
+      "move": "ancient-power"
+    },
+    {
+      "level": 17,
+      "move": "refresh"
+    },
+    {
+      "level": 19,
+      "move": "recover"
+    },
+    {
+      "level": 20,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 20,
+      "move": "ancient-power"
+    },
+    {
+      "level": 20,
+      "move": "rock-blast"
+    },
+    {
+      "level": 23,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 23,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 25,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 27,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 27,
+      "move": "brine"
+    },
+    {
+      "level": 28,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 28,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 29,
+      "move": "iron-defense"
+    },
+    {
+      "level": 30,
+      "move": "flail"
+    },
+    {
+      "level": 31,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 31,
+      "move": "rock-blast"
+    },
+    {
+      "level": 32,
+      "move": "ancient-power"
+    },
+    {
+      "level": 34,
+      "move": "rock-blast"
+    },
+    {
+      "level": 35,
+      "move": "endure"
+    },
+    {
+      "level": 35,
+      "move": "life-dew"
+    },
+    {
+      "level": 37,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 37,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 38,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 39,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 40,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 40,
+      "move": "power-gem"
+    },
+    {
+      "level": 41,
+      "move": "power-gem"
+    },
+    {
+      "level": 43,
+      "move": "ancient-power"
+    },
+    {
+      "level": 44,
+      "move": "power-gem"
+    },
+    {
+      "level": 45,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 45,
+      "move": "ancient-power"
+    },
+    {
+      "level": 45,
+      "move": "earth-power"
+    },
+    {
+      "level": 47,
+      "move": "earth-power"
+    },
+    {
+      "level": 48,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 50,
+      "move": "recover"
+    },
+    {
+      "level": 50,
+      "move": "flail"
+    },
+    {
+      "level": 52,
+      "move": "flail"
+    },
+    {
+      "level": 53,
+      "move": "earth-power"
+    },
+    {
+      "level": 55,
+      "move": "mirror-coat"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 864,
+      "method": "level",
+      "condition": 38
+    }
+  ],
+  "egg_groups": [
+    "water1",
+    "water3"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "hustle",
+    "natural-cure"
+  ],
+  "hidden_ability": "regenerator",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0222.png",
+    "back": "res://assets/sprites/pokemon/back/0222.png",
+    "icon": "res://assets/sprites/pokemon/icon/0222.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0222.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0222.png"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "id": 52,
+  "name": "meowth",
+  "name_fr": "Miaouss",
+  "genus_fr": "Pokémon Chadégout",
+  "description_fr": "Son regard s’anime à la vue d’un objet brillant. C’est un Pokémon nocturne.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 45,
+    "defense": 35,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 90
+  },
+  "height": 4,
+  "weight": 42,
+  "exp_yield": 58,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 3,
+      "move": "bite"
+    },
+    {
+      "level": 4,
+      "move": "feint"
+    },
+    {
+      "level": 6,
+      "move": "bite"
+    },
+    {
+      "level": 6,
+      "move": "fake-out"
+    },
+    {
+      "level": 8,
+      "move": "scratch"
+    },
+    {
+      "level": 9,
+      "move": "fake-out"
+    },
+    {
+      "level": 9,
+      "move": "taunt"
+    },
+    {
+      "level": 10,
+      "move": "bite"
+    },
+    {
+      "level": 11,
+      "move": "bite"
+    },
+    {
+      "level": 12,
+      "move": "pay-day"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 14,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 15,
+      "move": "feint"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "pay-day"
+    },
+    {
+      "level": 17,
+      "move": "screech"
+    },
+    {
+      "level": 18,
+      "move": "pay-day"
+    },
+    {
+      "level": 19,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 20,
+      "move": "pay-day"
+    },
+    {
+      "level": 20,
+      "move": "taunt"
+    },
+    {
+      "level": 22,
+      "move": "feint-attack"
+    },
+    {
+      "level": 23,
+      "move": "screech"
+    },
+    {
+      "level": 24,
+      "move": "screech"
+    },
+    {
+      "level": 24,
+      "move": "assurance"
+    },
+    {
+      "level": 25,
+      "move": "feint-attack"
+    },
+    {
+      "level": 25,
+      "move": "taunt"
+    },
+    {
+      "level": 27,
+      "move": "slash"
+    },
+    {
+      "level": 28,
+      "move": "feint-attack"
+    },
+    {
+      "level": 29,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 30,
+      "move": "pay-day"
+    },
+    {
+      "level": 31,
+      "move": "screech"
+    },
+    {
+      "level": 31,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 32,
+      "move": "screech"
+    },
+    {
+      "level": 33,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 33,
+      "move": "slash"
+    },
+    {
+      "level": 35,
+      "move": "screech"
+    },
+    {
+      "level": 35,
+      "move": "play-rough"
+    },
+    {
+      "level": 36,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 36,
+      "move": "slash"
+    },
+    {
+      "level": 38,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 40,
+      "move": "slash"
+    },
+    {
+      "level": 40,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 41,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 41,
+      "move": "assurance"
+    },
+    {
+      "level": 43,
+      "move": "fake-out"
+    },
+    {
+      "level": 44,
+      "move": "slash"
+    },
+    {
+      "level": 44,
+      "move": "play-rough"
+    },
+    {
+      "level": 45,
+      "move": "swagger"
+    },
+    {
+      "level": 46,
+      "move": "slash"
+    },
+    {
+      "level": 46,
+      "move": "captivate"
+    },
+    {
+      "level": 49,
+      "move": "night-slash"
+    },
+    {
+      "level": 50,
+      "move": "fake-out"
+    },
+    {
+      "level": 50,
+      "move": "feint"
+    },
+    {
+      "level": 54,
+      "move": "feint"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 53,
+      "method": "level",
+      "condition": 28
+    },
+    {
+      "into": 863,
+      "method": "level",
+      "condition": 28
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "pickup",
+    "technician"
+  ],
+  "hidden_ability": "unnerve",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0052.png",
+    "back": "res://assets/sprites/pokemon/back/0052.png",
+    "icon": "res://assets/sprites/pokemon/icon/0052.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0052.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0052.png"
+  }
+}

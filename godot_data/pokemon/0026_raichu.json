@@ -1,0 +1,178 @@
+{
+  "id": 26,
+  "name": "raichu",
+  "name_fr": "Raichu",
+  "genus_fr": "Pokémon Souris",
+  "description_fr": "Il se protège des décharges grâce à sa queue qui dissipe l’électricité dans le sol.",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 90,
+    "defense": 55,
+    "sp_attack": 90,
+    "sp_defense": 80,
+    "speed": 110
+  },
+  "height": 8,
+  "weight": 300,
+  "exp_yield": 218,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 1,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 1,
+      "move": "slam"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 1,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 1,
+      "move": "thunder"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "double-team"
+    },
+    {
+      "level": 1,
+      "move": "light-screen"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "spark"
+    },
+    {
+      "level": 1,
+      "move": "encore"
+    },
+    {
+      "level": 1,
+      "move": "iron-tail"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 1,
+      "move": "feint"
+    },
+    {
+      "level": 1,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 1,
+      "move": "discharge"
+    },
+    {
+      "level": 1,
+      "move": "electro-ball"
+    },
+    {
+      "level": 1,
+      "move": "play-nice"
+    },
+    {
+      "level": 1,
+      "move": "nuzzle"
+    },
+    {
+      "level": 5,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 5,
+      "move": "quick-attack"
+    },
+    {
+      "level": 9,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 15,
+      "move": "swift"
+    },
+    {
+      "level": 21,
+      "move": "spark"
+    },
+    {
+      "level": 29,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 37,
+      "move": "iron-tail"
+    },
+    {
+      "level": 47,
+      "move": "thunder"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground",
+    "fairy"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "static"
+  ],
+  "hidden_ability": "lightning-rod",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0026.png",
+    "back": "res://assets/sprites/pokemon/back/0026.png",
+    "icon": "res://assets/sprites/pokemon/icon/0026.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0026.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0026.png"
+  }
+}

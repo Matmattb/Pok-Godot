@@ -1,0 +1,205 @@
+{
+  "id": 167,
+  "name": "spinarak",
+  "name_fr": "Mimigal",
+  "genus_fr": "Pokémon Crache Fil",
+  "description_fr": "Il tisse une toile fine mais solide pour poser des pièges et se poste dans l’attente d’une proie.",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 60,
+    "defense": 40,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 30
+  },
+  "height": 5,
+  "weight": 85,
+  "exp_yield": 50,
+  "exp_curve": "fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "string-shot"
+    },
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 5,
+      "move": "absorb"
+    },
+    {
+      "level": 5,
+      "move": "scary-face"
+    },
+    {
+      "level": 6,
+      "move": "scary-face"
+    },
+    {
+      "level": 8,
+      "move": "constrict"
+    },
+    {
+      "level": 8,
+      "move": "infestation"
+    },
+    {
+      "level": 11,
+      "move": "constrict"
+    },
+    {
+      "level": 12,
+      "move": "leech-life"
+    },
+    {
+      "level": 12,
+      "move": "scary-face"
+    },
+    {
+      "level": 15,
+      "move": "night-shade"
+    },
+    {
+      "level": 17,
+      "move": "night-shade"
+    },
+    {
+      "level": 19,
+      "move": "shadow-sneak"
+    },
+    {
+      "level": 22,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 23,
+      "move": "leech-life"
+    },
+    {
+      "level": 26,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 29,
+      "move": "agility"
+    },
+    {
+      "level": 29,
+      "move": "leech-life"
+    },
+    {
+      "level": 29,
+      "move": "spider-web"
+    },
+    {
+      "level": 30,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 33,
+      "move": "pin-missile"
+    },
+    {
+      "level": 33,
+      "move": "agility"
+    },
+    {
+      "level": 36,
+      "move": "pin-missile"
+    },
+    {
+      "level": 36,
+      "move": "psychic"
+    },
+    {
+      "level": 37,
+      "move": "spider-web"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 40,
+      "move": "poison-jab"
+    },
+    {
+      "level": 43,
+      "move": "poison-jab"
+    },
+    {
+      "level": 44,
+      "move": "cross-poison"
+    },
+    {
+      "level": 45,
+      "move": "agility"
+    },
+    {
+      "level": 45,
+      "move": "screech"
+    },
+    {
+      "level": 47,
+      "move": "cross-poison"
+    },
+    {
+      "level": 47,
+      "move": "sticky-web"
+    },
+    {
+      "level": 50,
+      "move": "sticky-web"
+    },
+    {
+      "level": 51,
+      "move": "toxic-thread"
+    },
+    {
+      "level": 53,
+      "move": "psychic"
+    },
+    {
+      "level": 54,
+      "move": "toxic-thread"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 168,
+      "method": "level",
+      "condition": 22
+    }
+  ],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swarm",
+    "insomnia"
+  ],
+  "hidden_ability": "sniper",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0167.png",
+    "back": "res://assets/sprites/pokemon/back/0167.png",
+    "icon": "res://assets/sprites/pokemon/icon/0167.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0167.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0167.png"
+  }
+}

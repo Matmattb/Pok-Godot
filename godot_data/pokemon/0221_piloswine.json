@@ -1,0 +1,289 @@
+{
+  "id": 221,
+  "name": "piloswine",
+  "name_fr": "Cochignon",
+  "genus_fr": "Pokémon Porc",
+  "description_fr": "Il est protégé du froid mordant par son épais manteau de fourrure. Ses cornes sont formées de glace.",
+  "types": [
+    "ice",
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 100,
+    "attack": 100,
+    "defense": 80,
+    "sp_attack": 60,
+    "sp_defense": 60,
+    "speed": 50
+  },
+  "height": 11,
+  "weight": 558,
+  "exp_yield": 158,
+  "exp_curve": "slow",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "fury-attack"
+    },
+    {
+      "level": 0,
+      "move": "ice-fang"
+    },
+    {
+      "level": 1,
+      "move": "horn-attack"
+    },
+    {
+      "level": 1,
+      "move": "fury-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "flail"
+    },
+    {
+      "level": 1,
+      "move": "powder-snow"
+    },
+    {
+      "level": 1,
+      "move": "mud-slap"
+    },
+    {
+      "level": 1,
+      "move": "endure"
+    },
+    {
+      "level": 1,
+      "move": "ancient-power"
+    },
+    {
+      "level": 1,
+      "move": "mud-sport"
+    },
+    {
+      "level": 1,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 1,
+      "move": "ice-fang"
+    },
+    {
+      "level": 4,
+      "move": "mud-sport"
+    },
+    {
+      "level": 5,
+      "move": "mud-sport"
+    },
+    {
+      "level": 6,
+      "move": "ice-shard"
+    },
+    {
+      "level": 8,
+      "move": "powder-snow"
+    },
+    {
+      "level": 10,
+      "move": "powder-snow"
+    },
+    {
+      "level": 11,
+      "move": "mud-slap"
+    },
+    {
+      "level": 11,
+      "move": "bulldoze"
+    },
+    {
+      "level": 13,
+      "move": "mud-slap"
+    },
+    {
+      "level": 14,
+      "move": "endure"
+    },
+    {
+      "level": 15,
+      "move": "ice-shard"
+    },
+    {
+      "level": 16,
+      "move": "endure"
+    },
+    {
+      "level": 18,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 18,
+      "move": "icicle-crash"
+    },
+    {
+      "level": 19,
+      "move": "endure"
+    },
+    {
+      "level": 20,
+      "move": "mist"
+    },
+    {
+      "level": 20,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 21,
+      "move": "icy-wind"
+    },
+    {
+      "level": 24,
+      "move": "ice-fang"
+    },
+    {
+      "level": 25,
+      "move": "icy-wind"
+    },
+    {
+      "level": 25,
+      "move": "endure"
+    },
+    {
+      "level": 25,
+      "move": "high-horsepower"
+    },
+    {
+      "level": 28,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "ice-fang"
+    },
+    {
+      "level": 30,
+      "move": "icy-wind"
+    },
+    {
+      "level": 32,
+      "move": "take-down"
+    },
+    {
+      "level": 33,
+      "move": "fury-attack"
+    },
+    {
+      "level": 34,
+      "move": "ancient-power"
+    },
+    {
+      "level": 37,
+      "move": "mist"
+    },
+    {
+      "level": 37,
+      "move": "amnesia"
+    },
+    {
+      "level": 40,
+      "move": "earthquake"
+    },
+    {
+      "level": 41,
+      "move": "thrash"
+    },
+    {
+      "level": 42,
+      "move": "mist"
+    },
+    {
+      "level": 43,
+      "move": "blizzard"
+    },
+    {
+      "level": 44,
+      "move": "take-down"
+    },
+    {
+      "level": 46,
+      "move": "earthquake"
+    },
+    {
+      "level": 48,
+      "move": "mist"
+    },
+    {
+      "level": 51,
+      "move": "earthquake"
+    },
+    {
+      "level": 52,
+      "move": "double-edge"
+    },
+    {
+      "level": 52,
+      "move": "blizzard"
+    },
+    {
+      "level": 56,
+      "move": "blizzard"
+    },
+    {
+      "level": 58,
+      "move": "blizzard"
+    },
+    {
+      "level": 58,
+      "move": "amnesia"
+    },
+    {
+      "level": 65,
+      "move": "thrash"
+    },
+    {
+      "level": 65,
+      "move": "amnesia"
+    },
+    {
+      "level": 70,
+      "move": "amnesia"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 473,
+      "method": "move",
+      "condition": "ancient-power"
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "oblivious",
+    "snow-cloak"
+  ],
+  "hidden_ability": "thick-fat",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0221.png",
+    "back": "res://assets/sprites/pokemon/back/0221.png",
+    "icon": "res://assets/sprites/pokemon/icon/0221.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0221.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0221.png"
+  }
+}

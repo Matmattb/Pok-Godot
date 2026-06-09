@@ -1,0 +1,276 @@
+{
+  "id": 90,
+  "name": "shellder",
+  "name_fr": "Kokiyas",
+  "genus_fr": "Pokémon Bivalve",
+  "description_fr": "Il nage à reculons en ouvrant et en refermant ses deux coquilles. Il laisse traîner sa large langue.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 30,
+    "attack": 65,
+    "defense": 100,
+    "sp_attack": 45,
+    "sp_defense": 25,
+    "speed": 40
+  },
+  "height": 3,
+  "weight": 40,
+  "exp_yield": 61,
+  "exp_curve": "slow",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 4,
+      "move": "withdraw"
+    },
+    {
+      "level": 8,
+      "move": "supersonic"
+    },
+    {
+      "level": 8,
+      "move": "icicle-spear"
+    },
+    {
+      "level": 8,
+      "move": "ice-shard"
+    },
+    {
+      "level": 9,
+      "move": "leer"
+    },
+    {
+      "level": 9,
+      "move": "supersonic"
+    },
+    {
+      "level": 12,
+      "move": "leer"
+    },
+    {
+      "level": 13,
+      "move": "icicle-spear"
+    },
+    {
+      "level": 13,
+      "move": "ice-shard"
+    },
+    {
+      "level": 15,
+      "move": "supersonic"
+    },
+    {
+      "level": 16,
+      "move": "protect"
+    },
+    {
+      "level": 16,
+      "move": "whirlpool"
+    },
+    {
+      "level": 17,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 18,
+      "move": "supersonic"
+    },
+    {
+      "level": 20,
+      "move": "leer"
+    },
+    {
+      "level": 20,
+      "move": "supersonic"
+    },
+    {
+      "level": 22,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 22,
+      "move": "clamp"
+    },
+    {
+      "level": 23,
+      "move": "clamp"
+    },
+    {
+      "level": 24,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 25,
+      "move": "clamp"
+    },
+    {
+      "level": 25,
+      "move": "protect"
+    },
+    {
+      "level": 27,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 28,
+      "move": "protect"
+    },
+    {
+      "level": 28,
+      "move": "ice-shard"
+    },
+    {
+      "level": 29,
+      "move": "protect"
+    },
+    {
+      "level": 30,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 31,
+      "move": "protect"
+    },
+    {
+      "level": 32,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 32,
+      "move": "razor-shell"
+    },
+    {
+      "level": 33,
+      "move": "leer"
+    },
+    {
+      "level": 36,
+      "move": "leer"
+    },
+    {
+      "level": 36,
+      "move": "ice-beam"
+    },
+    {
+      "level": 36,
+      "move": "iron-defense"
+    },
+    {
+      "level": 37,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 37,
+      "move": "whirlpool"
+    },
+    {
+      "level": 39,
+      "move": "leer"
+    },
+    {
+      "level": 40,
+      "move": "ice-beam"
+    },
+    {
+      "level": 40,
+      "move": "whirlpool"
+    },
+    {
+      "level": 40,
+      "move": "iron-defense"
+    },
+    {
+      "level": 40,
+      "move": "shell-smash"
+    },
+    {
+      "level": 41,
+      "move": "clamp"
+    },
+    {
+      "level": 43,
+      "move": "clamp"
+    },
+    {
+      "level": 44,
+      "move": "brine"
+    },
+    {
+      "level": 44,
+      "move": "shell-smash"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 49,
+      "move": "ice-beam"
+    },
+    {
+      "level": 49,
+      "move": "iron-defense"
+    },
+    {
+      "level": 50,
+      "move": "ice-beam"
+    },
+    {
+      "level": 52,
+      "move": "ice-beam"
+    },
+    {
+      "level": 56,
+      "move": "shell-smash"
+    },
+    {
+      "level": 61,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 91,
+      "method": "item",
+      "condition": "water-stone"
+    }
+  ],
+  "egg_groups": [
+    "water3"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "shell-armor",
+    "skill-link"
+  ],
+  "hidden_ability": "overcoat",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0090.png",
+    "back": "res://assets/sprites/pokemon/back/0090.png",
+    "icon": "res://assets/sprites/pokemon/icon/0090.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0090.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0090.png"
+  }
+}

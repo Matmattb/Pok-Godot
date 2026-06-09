@@ -1,0 +1,182 @@
+{
+  "id": 241,
+  "name": "miltank",
+  "name_fr": "Écrémeuh",
+  "genus_fr": "Pokémon Vachalait",
+  "description_fr": "On raconte que les enfants élevés au lait d’Écrémeuh deviennent des adultes braves et robustes.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 95,
+    "attack": 80,
+    "defense": 105,
+    "sp_attack": 40,
+    "sp_defense": 70,
+    "speed": 100
+  },
+  "height": 12,
+  "weight": 755,
+  "exp_yield": 172,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 3,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "defense-curl"
+    },
+    {
+      "level": 5,
+      "move": "rollout"
+    },
+    {
+      "level": 8,
+      "move": "stomp"
+    },
+    {
+      "level": 8,
+      "move": "defense-curl"
+    },
+    {
+      "level": 10,
+      "move": "defense-curl"
+    },
+    {
+      "level": 11,
+      "move": "milk-drink"
+    },
+    {
+      "level": 13,
+      "move": "stomp"
+    },
+    {
+      "level": 15,
+      "move": "stomp"
+    },
+    {
+      "level": 15,
+      "move": "bide"
+    },
+    {
+      "level": 19,
+      "move": "rollout"
+    },
+    {
+      "level": 19,
+      "move": "milk-drink"
+    },
+    {
+      "level": 20,
+      "move": "heal-bell"
+    },
+    {
+      "level": 24,
+      "move": "body-slam"
+    },
+    {
+      "level": 25,
+      "move": "headbutt"
+    },
+    {
+      "level": 26,
+      "move": "bide"
+    },
+    {
+      "level": 29,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 30,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 34,
+      "move": "rollout"
+    },
+    {
+      "level": 35,
+      "move": "milk-drink"
+    },
+    {
+      "level": 35,
+      "move": "captivate"
+    },
+    {
+      "level": 40,
+      "move": "body-slam"
+    },
+    {
+      "level": 41,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 43,
+      "move": "body-slam"
+    },
+    {
+      "level": 45,
+      "move": "play-rough"
+    },
+    {
+      "level": 48,
+      "move": "heal-bell"
+    },
+    {
+      "level": 50,
+      "move": "charm"
+    },
+    {
+      "level": 50,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 53,
+      "move": "heal-bell"
+    },
+    {
+      "level": 55,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 55,
+      "move": "high-horsepower"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.0,
+  "abilities": [
+    "thick-fat",
+    "scrappy"
+  ],
+  "hidden_ability": "sap-sipper",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0241.png",
+    "back": "res://assets/sprites/pokemon/back/0241.png",
+    "icon": "res://assets/sprites/pokemon/icon/0241.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0241.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0241.png"
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "id": 107,
+  "name": "hitmonchan",
+  "name_fr": "Tygnon",
+  "genus_fr": "Pokémon Puncheur",
+  "description_fr": "Même le béton cède sous ses poings dévastateurs. Au combat, il s’essouffle au bout de 3 minutes.",
+  "types": [
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 105,
+    "defense": 79,
+    "sp_attack": 35,
+    "sp_defense": 110,
+    "speed": 76
+  },
+  "height": 14,
+  "weight": 502,
+  "exp_yield": 159,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "comet-punch"
+    },
+    {
+      "level": 0,
+      "move": "drain-punch"
+    },
+    {
+      "level": 1,
+      "move": "comet-punch"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "counter"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "mach-punch"
+    },
+    {
+      "level": 1,
+      "move": "pursuit"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 1,
+      "move": "focus-punch"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "revenge"
+    },
+    {
+      "level": 1,
+      "move": "feint"
+    },
+    {
+      "level": 1,
+      "move": "close-combat"
+    },
+    {
+      "level": 1,
+      "move": "drain-punch"
+    },
+    {
+      "level": 1,
+      "move": "vacuum-wave"
+    },
+    {
+      "level": 1,
+      "move": "bullet-punch"
+    },
+    {
+      "level": 4,
+      "move": "mach-punch"
+    },
+    {
+      "level": 5,
+      "move": "leer"
+    },
+    {
+      "level": 6,
+      "move": "agility"
+    },
+    {
+      "level": 7,
+      "move": "agility"
+    },
+    {
+      "level": 8,
+      "move": "vacuum-wave"
+    },
+    {
+      "level": 8,
+      "move": "power-up-punch"
+    },
+    {
+      "level": 10,
+      "move": "agility"
+    },
+    {
+      "level": 11,
+      "move": "pursuit"
+    },
+    {
+      "level": 12,
+      "move": "detect"
+    },
+    {
+      "level": 13,
+      "move": "pursuit"
+    },
+    {
+      "level": 15,
+      "move": "feint"
+    },
+    {
+      "level": 16,
+      "move": "mach-punch"
+    },
+    {
+      "level": 16,
+      "move": "revenge"
+    },
+    {
+      "level": 16,
+      "move": "bullet-punch"
+    },
+    {
+      "level": 20,
+      "move": "swift"
+    },
+    {
+      "level": 20,
+      "move": "mach-punch"
+    },
+    {
+      "level": 21,
+      "move": "feint"
+    },
+    {
+      "level": 21,
+      "move": "quick-guard"
+    },
+    {
+      "level": 24,
+      "move": "fire-punch"
+    },
+    {
+      "level": 24,
+      "move": "ice-punch"
+    },
+    {
+      "level": 24,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 25,
+      "move": "dizzy-punch"
+    },
+    {
+      "level": 26,
+      "move": "fire-punch"
+    },
+    {
+      "level": 26,
+      "move": "ice-punch"
+    },
+    {
+      "level": 26,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 26,
+      "move": "vacuum-wave"
+    },
+    {
+      "level": 28,
+      "move": "agility"
+    },
+    {
+      "level": 30,
+      "move": "fire-punch"
+    },
+    {
+      "level": 30,
+      "move": "ice-punch"
+    },
+    {
+      "level": 30,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 31,
+      "move": "fire-punch"
+    },
+    {
+      "level": 31,
+      "move": "ice-punch"
+    },
+    {
+      "level": 31,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 31,
+      "move": "quick-guard"
+    },
+    {
+      "level": 32,
+      "move": "mega-punch"
+    },
+    {
+      "level": 32,
+      "move": "mach-punch"
+    },
+    {
+      "level": 32,
+      "move": "sky-uppercut"
+    },
+    {
+      "level": 33,
+      "move": "fire-punch"
+    },
+    {
+      "level": 35,
+      "move": "focus-energy"
+    },
+    {
+      "level": 36,
+      "move": "fire-punch"
+    },
+    {
+      "level": 36,
+      "move": "ice-punch"
+    },
+    {
+      "level": 36,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 36,
+      "move": "sky-uppercut"
+    },
+    {
+      "level": 36,
+      "move": "close-combat"
+    },
+    {
+      "level": 38,
+      "move": "mega-punch"
+    },
+    {
+      "level": 38,
+      "move": "ice-punch"
+    },
+    {
+      "level": 40,
+      "move": "mega-punch"
+    },
+    {
+      "level": 40,
+      "move": "counter"
+    },
+    {
+      "level": 41,
+      "move": "mega-punch"
+    },
+    {
+      "level": 41,
+      "move": "sky-uppercut"
+    },
+    {
+      "level": 43,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 44,
+      "move": "detect"
+    },
+    {
+      "level": 44,
+      "move": "focus-punch"
+    },
+    {
+      "level": 45,
+      "move": "counter"
+    },
+    {
+      "level": 46,
+      "move": "mega-punch"
+    },
+    {
+      "level": 46,
+      "move": "detect"
+    },
+    {
+      "level": 48,
+      "move": "mega-punch"
+    },
+    {
+      "level": 50,
+      "move": "counter"
+    },
+    {
+      "level": 50,
+      "move": "detect"
+    },
+    {
+      "level": 51,
+      "move": "counter"
+    },
+    {
+      "level": 51,
+      "move": "detect"
+    },
+    {
+      "level": 53,
+      "move": "counter"
+    },
+    {
+      "level": 56,
+      "move": "focus-punch"
+    },
+    {
+      "level": 56,
+      "move": "close-combat"
+    },
+    {
+      "level": 61,
+      "move": "counter"
+    },
+    {
+      "level": 66,
+      "move": "close-combat"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 1.0,
+  "abilities": [
+    "keen-eye",
+    "iron-fist"
+  ],
+  "hidden_ability": "inner-focus",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0107.png",
+    "back": "res://assets/sprites/pokemon/back/0107.png",
+    "icon": "res://assets/sprites/pokemon/icon/0107.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0107.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0107.png"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": 164,
+  "name": "noctowl",
+  "name_fr": "Noarfang",
+  "genus_fr": "Pokémon Hibou",
+  "description_fr": "Ses yeux sont capables de voir distinctement même quand il fait très sombre.",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 100,
+    "attack": 50,
+    "defense": 50,
+    "sp_attack": 86,
+    "sp_defense": 96,
+    "speed": 70
+  },
+  "height": 16,
+  "weight": 408,
+  "exp_yield": 158,
+  "exp_curve": "medium_fast",
+  "catch_rate": 90,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "dream-eater"
+    },
+    {
+      "level": 1,
+      "move": "sky-attack"
+    },
+    {
+      "level": 1,
+      "move": "foresight"
+    },
+    {
+      "level": 1,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 4,
+      "move": "hypnosis"
+    },
+    {
+      "level": 5,
+      "move": "hypnosis"
+    },
+    {
+      "level": 5,
+      "move": "foresight"
+    },
+    {
+      "level": 6,
+      "move": "foresight"
+    },
+    {
+      "level": 7,
+      "move": "peck"
+    },
+    {
+      "level": 9,
+      "move": "peck"
+    },
+    {
+      "level": 9,
+      "move": "confusion"
+    },
+    {
+      "level": 9,
+      "move": "hypnosis"
+    },
+    {
+      "level": 10,
+      "move": "confusion"
+    },
+    {
+      "level": 11,
+      "move": "peck"
+    },
+    {
+      "level": 12,
+      "move": "reflect"
+    },
+    {
+      "level": 13,
+      "move": "peck"
+    },
+    {
+      "level": 13,
+      "move": "uproar"
+    },
+    {
+      "level": 13,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 15,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 16,
+      "move": "hypnosis"
+    },
+    {
+      "level": 16,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 17,
+      "move": "reflect"
+    },
+    {
+      "level": 18,
+      "move": "air-slash"
+    },
+    {
+      "level": 19,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 22,
+      "move": "confusion"
+    },
+    {
+      "level": 23,
+      "move": "extrasensory"
+    },
+    {
+      "level": 25,
+      "move": "reflect"
+    },
+    {
+      "level": 27,
+      "move": "take-down"
+    },
+    {
+      "level": 27,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 28,
+      "move": "take-down"
+    },
+    {
+      "level": 31,
+      "move": "reflect"
+    },
+    {
+      "level": 32,
+      "move": "take-down"
+    },
+    {
+      "level": 32,
+      "move": "air-slash"
+    },
+    {
+      "level": 33,
+      "move": "take-down"
+    },
+    {
+      "level": 33,
+      "move": "uproar"
+    },
+    {
+      "level": 35,
+      "move": "air-slash"
+    },
+    {
+      "level": 37,
+      "move": "air-slash"
+    },
+    {
+      "level": 37,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 38,
+      "move": "roost"
+    },
+    {
+      "level": 39,
+      "move": "uproar"
+    },
+    {
+      "level": 41,
+      "move": "confusion"
+    },
+    {
+      "level": 42,
+      "move": "extrasensory"
+    },
+    {
+      "level": 42,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 43,
+      "move": "roost"
+    },
+    {
+      "level": 43,
+      "move": "moonblast"
+    },
+    {
+      "level": 47,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 47,
+      "move": "synchronoise"
+    },
+    {
+      "level": 47,
+      "move": "moonblast"
+    },
+    {
+      "level": 48,
+      "move": "hypnosis"
+    },
+    {
+      "level": 51,
+      "move": "synchronoise"
+    },
+    {
+      "level": 52,
+      "move": "extrasensory"
+    },
+    {
+      "level": 52,
+      "move": "roost"
+    },
+    {
+      "level": 53,
+      "move": "dream-eater"
+    },
+    {
+      "level": 55,
+      "move": "dream-eater"
+    },
+    {
+      "level": 57,
+      "move": "dream-eater"
+    },
+    {
+      "level": 57,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 62,
+      "move": "roost"
+    },
+    {
+      "level": 67,
+      "move": "dream-eater"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "insomnia",
+    "keen-eye"
+  ],
+  "hidden_ability": "tinted-lens",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0164.png",
+    "back": "res://assets/sprites/pokemon/back/0164.png",
+    "icon": "res://assets/sprites/pokemon/icon/0164.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0164.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0164.png"
+  }
+}

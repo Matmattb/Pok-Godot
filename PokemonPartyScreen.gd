@@ -13,7 +13,6 @@ var selected_option: int = Options.FIRST_SLOT
 	Options.CANCEL: $CancelSprite,
 }
 
-
 func unset_active_option():
 	options[selected_option].frame = 0
 	
@@ -22,7 +21,6 @@ func set_active_option():
 
 func _ready():
 	set_active_option()
-
 
 func _input(event):
 	if event.is_action_pressed("ui_down"):
@@ -47,4 +45,4 @@ func _input(event):
 	elif event.is_action_pressed("z"):
 		match selected_option:
 			Options.CANCEL:
-				Utils.get_scene_manager().transition_exit_party_screen()	
+				Utils.get_scene_manager().transition_exit_party_screen()

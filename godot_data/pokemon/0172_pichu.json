@@ -1,0 +1,155 @@
+{
+  "id": 172,
+  "name": "pichu",
+  "name_fr": "Pichu",
+  "genus_fr": "Pokémon Minisouris",
+  "description_fr": "Les poches électriques de ses joues sont encore petites, mais risquent de l’électrocuter.",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 20,
+    "attack": 40,
+    "defense": 15,
+    "sp_attack": 35,
+    "sp_defense": 35,
+    "speed": 60
+  },
+  "height": 3,
+  "weight": 20,
+  "exp_yield": 41,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 4,
+      "move": "play-nice"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "quick-attack"
+    },
+    {
+      "level": 6,
+      "move": "tail-whip"
+    },
+    {
+      "level": 8,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 8,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 9,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 11,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 12,
+      "move": "nuzzle"
+    },
+    {
+      "level": 13,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 13,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 13,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 15,
+      "move": "swift"
+    },
+    {
+      "level": 16,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 18,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 18,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 20,
+      "move": "charm"
+    },
+    {
+      "level": 21,
+      "move": "spark"
+    },
+    {
+      "level": 29,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 37,
+      "move": "iron-tail"
+    },
+    {
+      "level": 47,
+      "move": "thunder"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 25,
+      "method": "happiness",
+      "condition": 220
+    }
+  ],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "static"
+  ],
+  "hidden_ability": "lightning-rod",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0172.png",
+    "back": "res://assets/sprites/pokemon/back/0172.png",
+    "icon": "res://assets/sprites/pokemon/icon/0172.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0172.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0172.png"
+  }
+}

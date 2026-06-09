@@ -1,0 +1,271 @@
+{
+  "id": 224,
+  "name": "octillery",
+  "name_fr": "Octillery",
+  "genus_fr": "Pokémon Jet",
+  "description_fr": "Il adore se cacher dans les fissures de la roche. Il crache parfois de l’encre sur ses proies.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 75,
+    "attack": 105,
+    "defense": 75,
+    "sp_attack": 105,
+    "sp_defense": 75,
+    "speed": 45
+  },
+  "height": 9,
+  "weight": 285,
+  "exp_yield": 168,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "octazooka"
+    },
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "psybeam"
+    },
+    {
+      "level": 1,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "octazooka"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "rock-blast"
+    },
+    {
+      "level": 1,
+      "move": "water-pulse"
+    },
+    {
+      "level": 1,
+      "move": "gunk-shot"
+    },
+    {
+      "level": 6,
+      "move": "constrict"
+    },
+    {
+      "level": 6,
+      "move": "acid-spray"
+    },
+    {
+      "level": 10,
+      "move": "psybeam"
+    },
+    {
+      "level": 11,
+      "move": "constrict"
+    },
+    {
+      "level": 11,
+      "move": "charge-beam"
+    },
+    {
+      "level": 12,
+      "move": "psybeam"
+    },
+    {
+      "level": 14,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 16,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 18,
+      "move": "water-pulse"
+    },
+    {
+      "level": 19,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 20,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 22,
+      "move": "psybeam"
+    },
+    {
+      "level": 22,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 22,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 22,
+      "move": "focus-energy"
+    },
+    {
+      "level": 23,
+      "move": "focus-energy"
+    },
+    {
+      "level": 24,
+      "move": "lock-on"
+    },
+    {
+      "level": 25,
+      "move": "ice-beam"
+    },
+    {
+      "level": 25,
+      "move": "octazooka"
+    },
+    {
+      "level": 28,
+      "move": "wring-out"
+    },
+    {
+      "level": 29,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 30,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 34,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 34,
+      "move": "signal-beam"
+    },
+    {
+      "level": 36,
+      "move": "ice-beam"
+    },
+    {
+      "level": 36,
+      "move": "wring-out"
+    },
+    {
+      "level": 38,
+      "move": "focus-energy"
+    },
+    {
+      "level": 40,
+      "move": "ice-beam"
+    },
+    {
+      "level": 42,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 42,
+      "move": "signal-beam"
+    },
+    {
+      "level": 43,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 46,
+      "move": "bullet-seed"
+    },
+    {
+      "level": 48,
+      "move": "ice-beam"
+    },
+    {
+      "level": 48,
+      "move": "soak"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 54,
+      "move": "ice-beam"
+    },
+    {
+      "level": 54,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 55,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 58,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 61,
+      "move": "soak"
+    },
+    {
+      "level": 64,
+      "move": "soak"
+    },
+    {
+      "level": 70,
+      "move": "hyper-beam"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1",
+    "water2"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "suction-cups",
+    "sniper"
+  ],
+  "hidden_ability": "moody",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0224.png",
+    "back": "res://assets/sprites/pokemon/back/0224.png",
+    "icon": "res://assets/sprites/pokemon/icon/0224.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0224.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0224.png"
+  }
+}

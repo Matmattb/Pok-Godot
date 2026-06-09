@@ -1,0 +1,258 @@
+{
+  "id": 15,
+  "name": "beedrill",
+  "name_fr": "Dardargnan",
+  "genus_fr": "Pokémon Guêpoison",
+  "description_fr": "Il virevolte rapidement autour de l’ennemi et frappe de son dard empoisonné avant de décamper.",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 90,
+    "defense": 40,
+    "sp_attack": 45,
+    "sp_defense": 80,
+    "speed": 75
+  },
+  "height": 10,
+  "weight": 295,
+  "exp_yield": 178,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "fury-attack"
+    },
+    {
+      "level": 0,
+      "move": "twineedle"
+    },
+    {
+      "level": 1,
+      "move": "fury-attack"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "twineedle"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "string-shot"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 1,
+      "move": "bug-bite"
+    },
+    {
+      "level": 10,
+      "move": "fury-attack"
+    },
+    {
+      "level": 11,
+      "move": "fury-attack"
+    },
+    {
+      "level": 11,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 12,
+      "move": "fury-attack"
+    },
+    {
+      "level": 13,
+      "move": "rage"
+    },
+    {
+      "level": 13,
+      "move": "focus-energy"
+    },
+    {
+      "level": 14,
+      "move": "rage"
+    },
+    {
+      "level": 14,
+      "move": "laser-focus"
+    },
+    {
+      "level": 15,
+      "move": "focus-energy"
+    },
+    {
+      "level": 16,
+      "move": "fury-attack"
+    },
+    {
+      "level": 16,
+      "move": "twineedle"
+    },
+    {
+      "level": 16,
+      "move": "focus-energy"
+    },
+    {
+      "level": 17,
+      "move": "poison-sting"
+    },
+    {
+      "level": 17,
+      "move": "pursuit"
+    },
+    {
+      "level": 19,
+      "move": "rage"
+    },
+    {
+      "level": 19,
+      "move": "focus-energy"
+    },
+    {
+      "level": 20,
+      "move": "twineedle"
+    },
+    {
+      "level": 20,
+      "move": "focus-energy"
+    },
+    {
+      "level": 22,
+      "move": "pursuit"
+    },
+    {
+      "level": 22,
+      "move": "poison-jab"
+    },
+    {
+      "level": 23,
+      "move": "venoshock"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 25,
+      "move": "rage"
+    },
+    {
+      "level": 25,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 26,
+      "move": "assurance"
+    },
+    {
+      "level": 28,
+      "move": "pin-missile"
+    },
+    {
+      "level": 29,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 30,
+      "move": "pin-missile"
+    },
+    {
+      "level": 30,
+      "move": "pursuit"
+    },
+    {
+      "level": 31,
+      "move": "agility"
+    },
+    {
+      "level": 31,
+      "move": "outrage"
+    },
+    {
+      "level": 32,
+      "move": "pin-missile"
+    },
+    {
+      "level": 34,
+      "move": "assurance"
+    },
+    {
+      "level": 35,
+      "move": "pin-missile"
+    },
+    {
+      "level": 35,
+      "move": "agility"
+    },
+    {
+      "level": 35,
+      "move": "poison-jab"
+    },
+    {
+      "level": 37,
+      "move": "poison-jab"
+    },
+    {
+      "level": 38,
+      "move": "agility"
+    },
+    {
+      "level": 40,
+      "move": "agility"
+    },
+    {
+      "level": 40,
+      "move": "endeavor"
+    },
+    {
+      "level": 41,
+      "move": "endeavor"
+    },
+    {
+      "level": 44,
+      "move": "fell-stinger"
+    },
+    {
+      "level": 45,
+      "move": "endeavor"
+    },
+    {
+      "level": 45,
+      "move": "fell-stinger"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swarm"
+  ],
+  "hidden_ability": "sniper",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0015.png",
+    "back": "res://assets/sprites/pokemon/back/0015.png",
+    "icon": "res://assets/sprites/pokemon/icon/0015.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0015.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0015.png"
+  }
+}

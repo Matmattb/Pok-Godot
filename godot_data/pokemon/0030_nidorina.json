@@ -1,0 +1,252 @@
+{
+  "id": 30,
+  "name": "nidorina",
+  "name_fr": "Nidorina",
+  "genus_fr": "Pokémon Vénépic",
+  "description_fr": "Ce Pokémon dresse ses piquants en cas de danger. Ils poussent moins vite que ceux de Nidorino.",
+  "types": [
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 62,
+    "defense": 67,
+    "sp_attack": 55,
+    "sp_defense": 55,
+    "speed": 56
+  },
+  "height": 8,
+  "weight": 200,
+  "exp_yield": 128,
+  "exp_curve": "medium_slow",
+  "catch_rate": 120,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 6,
+      "move": "poison-sting"
+    },
+    {
+      "level": 7,
+      "move": "tail-whip"
+    },
+    {
+      "level": 8,
+      "move": "scratch"
+    },
+    {
+      "level": 8,
+      "move": "tail-whip"
+    },
+    {
+      "level": 9,
+      "move": "double-kick"
+    },
+    {
+      "level": 12,
+      "move": "double-kick"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "poison-sting"
+    },
+    {
+      "level": 14,
+      "move": "poison-sting"
+    },
+    {
+      "level": 15,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 15,
+      "move": "helping-hand"
+    },
+    {
+      "level": 18,
+      "move": "poison-sting"
+    },
+    {
+      "level": 19,
+      "move": "poison-sting"
+    },
+    {
+      "level": 20,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 22,
+      "move": "bite"
+    },
+    {
+      "level": 22,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 23,
+      "move": "tail-whip"
+    },
+    {
+      "level": 23,
+      "move": "bite"
+    },
+    {
+      "level": 23,
+      "move": "toxic"
+    },
+    {
+      "level": 26,
+      "move": "helping-hand"
+    },
+    {
+      "level": 27,
+      "move": "tail-whip"
+    },
+    {
+      "level": 28,
+      "move": "helping-hand"
+    },
+    {
+      "level": 29,
+      "move": "double-kick"
+    },
+    {
+      "level": 31,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 32,
+      "move": "bite"
+    },
+    {
+      "level": 34,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 35,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 36,
+      "move": "bite"
+    },
+    {
+      "level": 38,
+      "move": "flatter"
+    },
+    {
+      "level": 39,
+      "move": "crunch"
+    },
+    {
+      "level": 41,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 43,
+      "move": "crunch"
+    },
+    {
+      "level": 43,
+      "move": "flatter"
+    },
+    {
+      "level": 43,
+      "move": "helping-hand"
+    },
+    {
+      "level": 46,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 47,
+      "move": "super-fang"
+    },
+    {
+      "level": 50,
+      "move": "double-kick"
+    },
+    {
+      "level": 50,
+      "move": "toxic"
+    },
+    {
+      "level": 50,
+      "move": "captivate"
+    },
+    {
+      "level": 53,
+      "move": "crunch"
+    },
+    {
+      "level": 57,
+      "move": "flatter"
+    },
+    {
+      "level": 58,
+      "move": "poison-fang"
+    },
+    {
+      "level": 64,
+      "move": "crunch"
+    },
+    {
+      "level": 71,
+      "move": "earth-power"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 31,
+      "method": "item",
+      "condition": "moon-stone"
+    }
+  ],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 0.0,
+  "abilities": [
+    "poison-point",
+    "rivalry"
+  ],
+  "hidden_ability": "hustle",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0030.png",
+    "back": "res://assets/sprites/pokemon/back/0030.png",
+    "icon": "res://assets/sprites/pokemon/icon/0030.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0030.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0030.png"
+  }
+}

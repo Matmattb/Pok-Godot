@@ -1,0 +1,409 @@
+{
+  "id": 54,
+  "name": "psyduck",
+  "name_fr": "Psykokwak",
+  "genus_fr": "Pokémon Canard",
+  "description_fr": "Ses pouvoirs déconcertants et mystérieux lui font subir de constantes migraines.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 52,
+    "defense": 48,
+    "sp_attack": 65,
+    "sp_defense": 50,
+    "speed": 55
+  },
+  "height": 8,
+  "weight": 196,
+  "exp_yield": 64,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "water-sport"
+    },
+    {
+      "level": 3,
+      "move": "water-gun"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 6,
+      "move": "confusion"
+    },
+    {
+      "level": 7,
+      "move": "water-gun"
+    },
+    {
+      "level": 8,
+      "move": "water-gun"
+    },
+    {
+      "level": 9,
+      "move": "water-gun"
+    },
+    {
+      "level": 9,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 10,
+      "move": "disable"
+    },
+    {
+      "level": 10,
+      "move": "confusion"
+    },
+    {
+      "level": 11,
+      "move": "disable"
+    },
+    {
+      "level": 11,
+      "move": "confusion"
+    },
+    {
+      "level": 11,
+      "move": "water-pulse"
+    },
+    {
+      "level": 12,
+      "move": "water-pulse"
+    },
+    {
+      "level": 13,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 14,
+      "move": "disable"
+    },
+    {
+      "level": 14,
+      "move": "confusion"
+    },
+    {
+      "level": 15,
+      "move": "disable"
+    },
+    {
+      "level": 15,
+      "move": "confusion"
+    },
+    {
+      "level": 15,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 16,
+      "move": "confusion"
+    },
+    {
+      "level": 16,
+      "move": "water-pulse"
+    },
+    {
+      "level": 18,
+      "move": "confusion"
+    },
+    {
+      "level": 18,
+      "move": "hypnosis"
+    },
+    {
+      "level": 18,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 18,
+      "move": "water-pulse"
+    },
+    {
+      "level": 18,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 19,
+      "move": "disable"
+    },
+    {
+      "level": 21,
+      "move": "screech"
+    },
+    {
+      "level": 22,
+      "move": "disable"
+    },
+    {
+      "level": 22,
+      "move": "screech"
+    },
+    {
+      "level": 22,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 22,
+      "move": "water-pulse"
+    },
+    {
+      "level": 23,
+      "move": "disable"
+    },
+    {
+      "level": 23,
+      "move": "screech"
+    },
+    {
+      "level": 24,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 25,
+      "move": "screech"
+    },
+    {
+      "level": 25,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 27,
+      "move": "psybeam"
+    },
+    {
+      "level": 27,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 27,
+      "move": "soak"
+    },
+    {
+      "level": 28,
+      "move": "tail-whip"
+    },
+    {
+      "level": 28,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 29,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 29,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 30,
+      "move": "psych-up"
+    },
+    {
+      "level": 31,
+      "move": "disable"
+    },
+    {
+      "level": 31,
+      "move": "screech"
+    },
+    {
+      "level": 31,
+      "move": "psych-up"
+    },
+    {
+      "level": 31,
+      "move": "soak"
+    },
+    {
+      "level": 32,
+      "move": "screech"
+    },
+    {
+      "level": 32,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 32,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 34,
+      "move": "amnesia"
+    },
+    {
+      "level": 34,
+      "move": "psych-up"
+    },
+    {
+      "level": 34,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 35,
+      "move": "psych-up"
+    },
+    {
+      "level": 35,
+      "move": "soak"
+    },
+    {
+      "level": 36,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 36,
+      "move": "surf"
+    },
+    {
+      "level": 36,
+      "move": "confusion"
+    },
+    {
+      "level": 36,
+      "move": "soak"
+    },
+    {
+      "level": 37,
+      "move": "amnesia"
+    },
+    {
+      "level": 39,
+      "move": "psych-up"
+    },
+    {
+      "level": 39,
+      "move": "wonder-room"
+    },
+    {
+      "level": 40,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 40,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 40,
+      "move": "psych-up"
+    },
+    {
+      "level": 40,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 41,
+      "move": "amnesia"
+    },
+    {
+      "level": 43,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 43,
+      "move": "amnesia"
+    },
+    {
+      "level": 43,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 43,
+      "move": "wonder-room"
+    },
+    {
+      "level": 44,
+      "move": "amnesia"
+    },
+    {
+      "level": 44,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 46,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "amnesia"
+    },
+    {
+      "level": 50,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 50,
+      "move": "wonder-room"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 53,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 57,
+      "move": "wonder-room"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 55,
+      "method": "level",
+      "condition": 33
+    }
+  ],
+  "egg_groups": [
+    "water1",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "damp",
+    "cloud-nine"
+  ],
+  "hidden_ability": "swift-swim",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0054.png",
+    "back": "res://assets/sprites/pokemon/back/0054.png",
+    "icon": "res://assets/sprites/pokemon/icon/0054.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0054.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0054.png"
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "id": 83,
+  "name": "farfetchd",
+  "name_fr": "Canarticho",
+  "genus_fr": "Pokémon Canard Fou",
+  "description_fr": "Il ne peut pas vivre sans son légume, c’est pourquoi il le protégera au péril de sa vie.",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 52,
+    "attack": 90,
+    "defense": 55,
+    "sp_attack": 58,
+    "sp_defense": 62,
+    "speed": 60
+  },
+  "height": 8,
+  "weight": 150,
+  "exp_yield": 132,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "mirror-move"
+    },
+    {
+      "level": 1,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 1,
+      "move": "feint"
+    },
+    {
+      "level": 1,
+      "move": "poison-jab"
+    },
+    {
+      "level": 1,
+      "move": "brave-bird"
+    },
+    {
+      "level": 4,
+      "move": "focus-energy"
+    },
+    {
+      "level": 5,
+      "move": "leer"
+    },
+    {
+      "level": 6,
+      "move": "sand-attack"
+    },
+    {
+      "level": 7,
+      "move": "sand-attack"
+    },
+    {
+      "level": 7,
+      "move": "fury-attack"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 9,
+      "move": "cut"
+    },
+    {
+      "level": 9,
+      "move": "knock-off"
+    },
+    {
+      "level": 9,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 10,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 11,
+      "move": "leer"
+    },
+    {
+      "level": 13,
+      "move": "leer"
+    },
+    {
+      "level": 13,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 13,
+      "move": "knock-off"
+    },
+    {
+      "level": 13,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 15,
+      "move": "cut"
+    },
+    {
+      "level": 15,
+      "move": "fury-attack"
+    },
+    {
+      "level": 16,
+      "move": "fury-attack"
+    },
+    {
+      "level": 18,
+      "move": "fury-attack"
+    },
+    {
+      "level": 19,
+      "move": "fury-attack"
+    },
+    {
+      "level": 19,
+      "move": "slash"
+    },
+    {
+      "level": 20,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 21,
+      "move": "knock-off"
+    },
+    {
+      "level": 21,
+      "move": "air-cutter"
+    },
+    {
+      "level": 22,
+      "move": "agility"
+    },
+    {
+      "level": 23,
+      "move": "swords-dance"
+    },
+    {
+      "level": 25,
+      "move": "swords-dance"
+    },
+    {
+      "level": 25,
+      "move": "air-cutter"
+    },
+    {
+      "level": 26,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 27,
+      "move": "slash"
+    },
+    {
+      "level": 30,
+      "move": "knock-off"
+    },
+    {
+      "level": 31,
+      "move": "swords-dance"
+    },
+    {
+      "level": 31,
+      "move": "agility"
+    },
+    {
+      "level": 31,
+      "move": "air-slash"
+    },
+    {
+      "level": 33,
+      "move": "night-slash"
+    },
+    {
+      "level": 35,
+      "move": "false-swipe"
+    },
+    {
+      "level": 36,
+      "move": "swords-dance"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 37,
+      "move": "slash"
+    },
+    {
+      "level": 37,
+      "move": "air-slash"
+    },
+    {
+      "level": 37,
+      "move": "acrobatics"
+    },
+    {
+      "level": 39,
+      "move": "slash"
+    },
+    {
+      "level": 40,
+      "move": "sky-attack"
+    },
+    {
+      "level": 40,
+      "move": "slash"
+    },
+    {
+      "level": 41,
+      "move": "slash"
+    },
+    {
+      "level": 43,
+      "move": "false-swipe"
+    },
+    {
+      "level": 43,
+      "move": "feint"
+    },
+    {
+      "level": 44,
+      "move": "false-swipe"
+    },
+    {
+      "level": 45,
+      "move": "swords-dance"
+    },
+    {
+      "level": 45,
+      "move": "false-swipe"
+    },
+    {
+      "level": 46,
+      "move": "false-swipe"
+    },
+    {
+      "level": 49,
+      "move": "air-slash"
+    },
+    {
+      "level": 50,
+      "move": "air-slash"
+    },
+    {
+      "level": 55,
+      "move": "leaf-blade"
+    },
+    {
+      "level": 55,
+      "move": "brave-bird"
+    },
+    {
+      "level": 60,
+      "move": "agility"
+    },
+    {
+      "level": 65,
+      "move": "brave-bird"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 865,
+      "method": "unknown",
+      "condition": null
+    }
+  ],
+  "egg_groups": [
+    "flying",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "keen-eye",
+    "inner-focus"
+  ],
+  "hidden_ability": "defiant",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0083.png",
+    "back": "res://assets/sprites/pokemon/back/0083.png",
+    "icon": "res://assets/sprites/pokemon/icon/0083.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0083.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0083.png"
+  }
+}

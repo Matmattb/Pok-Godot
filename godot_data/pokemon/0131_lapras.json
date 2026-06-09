@@ -1,0 +1,288 @@
+{
+  "id": 131,
+  "name": "lapras",
+  "name_fr": "Lokhlass",
+  "genus_fr": "Pokémon Transport",
+  "description_fr": "Il aime naviguer en portant des humains et des Pokémon sur son dos. Il comprend le langage humain.",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "base_stats": {
+    "hp": 130,
+    "attack": 85,
+    "defense": 80,
+    "sp_attack": 85,
+    "sp_defense": 95,
+    "speed": 60
+  },
+  "height": 25,
+  "weight": 2200,
+  "exp_yield": 187,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 4,
+      "move": "mist"
+    },
+    {
+      "level": 5,
+      "move": "sing"
+    },
+    {
+      "level": 6,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "mist"
+    },
+    {
+      "level": 7,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 8,
+      "move": "mist"
+    },
+    {
+      "level": 10,
+      "move": "mist"
+    },
+    {
+      "level": 10,
+      "move": "ice-shard"
+    },
+    {
+      "level": 13,
+      "move": "body-slam"
+    },
+    {
+      "level": 13,
+      "move": "mist"
+    },
+    {
+      "level": 14,
+      "move": "water-pulse"
+    },
+    {
+      "level": 15,
+      "move": "body-slam"
+    },
+    {
+      "level": 15,
+      "move": "life-dew"
+    },
+    {
+      "level": 16,
+      "move": "sing"
+    },
+    {
+      "level": 18,
+      "move": "body-slam"
+    },
+    {
+      "level": 19,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 19,
+      "move": "ice-shard"
+    },
+    {
+      "level": 20,
+      "move": "mist"
+    },
+    {
+      "level": 20,
+      "move": "ice-shard"
+    },
+    {
+      "level": 22,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 22,
+      "move": "rain-dance"
+    },
+    {
+      "level": 25,
+      "move": "body-slam"
+    },
+    {
+      "level": 25,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 25,
+      "move": "perish-song"
+    },
+    {
+      "level": 26,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 27,
+      "move": "perish-song"
+    },
+    {
+      "level": 29,
+      "move": "perish-song"
+    },
+    {
+      "level": 30,
+      "move": "water-pulse"
+    },
+    {
+      "level": 31,
+      "move": "ice-beam"
+    },
+    {
+      "level": 31,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 32,
+      "move": "body-slam"
+    },
+    {
+      "level": 32,
+      "move": "ice-beam"
+    },
+    {
+      "level": 35,
+      "move": "brine"
+    },
+    {
+      "level": 36,
+      "move": "ice-beam"
+    },
+    {
+      "level": 37,
+      "move": "rain-dance"
+    },
+    {
+      "level": 37,
+      "move": "brine"
+    },
+    {
+      "level": 38,
+      "move": "ice-beam"
+    },
+    {
+      "level": 39,
+      "move": "ice-beam"
+    },
+    {
+      "level": 40,
+      "move": "body-slam"
+    },
+    {
+      "level": 43,
+      "move": "safeguard"
+    },
+    {
+      "level": 43,
+      "move": "rain-dance"
+    },
+    {
+      "level": 45,
+      "move": "surf"
+    },
+    {
+      "level": 45,
+      "move": "ice-beam"
+    },
+    {
+      "level": 46,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 47,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 49,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 50,
+      "move": "safeguard"
+    },
+    {
+      "level": 50,
+      "move": "rain-dance"
+    },
+    {
+      "level": 50,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 52,
+      "move": "dragon-pulse"
+    },
+    {
+      "level": 55,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 55,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 57,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 58,
+      "move": "blizzard"
+    },
+    {
+      "level": 60,
+      "move": "perish-song"
+    },
+    {
+      "level": 65,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 65,
+      "move": "sheer-cold"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "water-absorb",
+    "shell-armor"
+  ],
+  "hidden_ability": "hydration",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0131.png",
+    "back": "res://assets/sprites/pokemon/back/0131.png",
+    "icon": "res://assets/sprites/pokemon/icon/0131.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0131.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0131.png"
+  }
+}

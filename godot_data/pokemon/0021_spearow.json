@@ -1,0 +1,224 @@
+{
+  "id": 21,
+  "name": "spearow",
+  "name_fr": "Piafabec",
+  "genus_fr": "Pokémon Minoiseau",
+  "description_fr": "Il fait battre vigoureusement ses petites ailes pour voler et cherche à manger dans l’herbe avec le bec.",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 60,
+    "defense": 30,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 70
+  },
+  "height": 3,
+  "weight": 20,
+  "exp_yield": 52,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 3,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "leer"
+    },
+    {
+      "level": 5,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "pursuit"
+    },
+    {
+      "level": 8,
+      "move": "assurance"
+    },
+    {
+      "level": 9,
+      "move": "fury-attack"
+    },
+    {
+      "level": 9,
+      "move": "leer"
+    },
+    {
+      "level": 11,
+      "move": "fury-attack"
+    },
+    {
+      "level": 11,
+      "move": "focus-energy"
+    },
+    {
+      "level": 13,
+      "move": "fury-attack"
+    },
+    {
+      "level": 13,
+      "move": "pursuit"
+    },
+    {
+      "level": 15,
+      "move": "fury-attack"
+    },
+    {
+      "level": 15,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 16,
+      "move": "fury-attack"
+    },
+    {
+      "level": 17,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 18,
+      "move": "wing-attack"
+    },
+    {
+      "level": 18,
+      "move": "mirror-move"
+    },
+    {
+      "level": 19,
+      "move": "mirror-move"
+    },
+    {
+      "level": 19,
+      "move": "pursuit"
+    },
+    {
+      "level": 21,
+      "move": "mirror-move"
+    },
+    {
+      "level": 22,
+      "move": "take-down"
+    },
+    {
+      "level": 22,
+      "move": "mirror-move"
+    },
+    {
+      "level": 22,
+      "move": "assurance"
+    },
+    {
+      "level": 24,
+      "move": "roost"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 25,
+      "move": "pursuit"
+    },
+    {
+      "level": 25,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 27,
+      "move": "agility"
+    },
+    {
+      "level": 29,
+      "move": "drill-peck"
+    },
+    {
+      "level": 29,
+      "move": "focus-energy"
+    },
+    {
+      "level": 29,
+      "move": "assurance"
+    },
+    {
+      "level": 31,
+      "move": "mirror-move"
+    },
+    {
+      "level": 32,
+      "move": "drill-peck"
+    },
+    {
+      "level": 32,
+      "move": "roost"
+    },
+    {
+      "level": 33,
+      "move": "roost"
+    },
+    {
+      "level": 36,
+      "move": "drill-peck"
+    },
+    {
+      "level": 36,
+      "move": "agility"
+    },
+    {
+      "level": 37,
+      "move": "drill-peck"
+    },
+    {
+      "level": 43,
+      "move": "agility"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 22,
+      "method": "level",
+      "condition": 20
+    }
+  ],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "keen-eye"
+  ],
+  "hidden_ability": "sniper",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0021.png",
+    "back": "res://assets/sprites/pokemon/back/0021.png",
+    "icon": "res://assets/sprites/pokemon/icon/0021.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0021.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0021.png"
+  }
+}

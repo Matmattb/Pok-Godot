@@ -1,0 +1,358 @@
+{
+  "id": 65,
+  "name": "alakazam",
+  "name_fr": "Alakazam",
+  "genus_fr": "Pokémon Psy",
+  "description_fr": "On dit que les cuillères qu’il tient en permanence ont été créées par la puissance de son esprit.",
+  "types": [
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 50,
+    "defense": 45,
+    "sp_attack": 135,
+    "sp_defense": 95,
+    "speed": 120
+  },
+  "height": 15,
+  "weight": 480,
+  "exp_yield": 225,
+  "exp_curve": "medium_slow",
+  "catch_rate": 50,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "kinesis"
+    },
+    {
+      "level": 0,
+      "move": "calm-mind"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "psybeam"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "teleport"
+    },
+    {
+      "level": 1,
+      "move": "barrier"
+    },
+    {
+      "level": 1,
+      "move": "kinesis"
+    },
+    {
+      "level": 1,
+      "move": "flash"
+    },
+    {
+      "level": 1,
+      "move": "encore"
+    },
+    {
+      "level": 1,
+      "move": "calm-mind"
+    },
+    {
+      "level": 5,
+      "move": "psybeam"
+    },
+    {
+      "level": 6,
+      "move": "disable"
+    },
+    {
+      "level": 6,
+      "move": "confusion"
+    },
+    {
+      "level": 6,
+      "move": "hypnosis"
+    },
+    {
+      "level": 10,
+      "move": "reflect"
+    },
+    {
+      "level": 11,
+      "move": "calm-mind"
+    },
+    {
+      "level": 13,
+      "move": "flash"
+    },
+    {
+      "level": 15,
+      "move": "ally-switch"
+    },
+    {
+      "level": 16,
+      "move": "confusion"
+    },
+    {
+      "level": 18,
+      "move": "disable"
+    },
+    {
+      "level": 18,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 19,
+      "move": "night-shade"
+    },
+    {
+      "level": 20,
+      "move": "disable"
+    },
+    {
+      "level": 20,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 21,
+      "move": "psybeam"
+    },
+    {
+      "level": 22,
+      "move": "miracle-eye"
+    },
+    {
+      "level": 23,
+      "move": "reflect"
+    },
+    {
+      "level": 23,
+      "move": "miracle-eye"
+    },
+    {
+      "level": 24,
+      "move": "psybeam"
+    },
+    {
+      "level": 24,
+      "move": "ally-switch"
+    },
+    {
+      "level": 25,
+      "move": "recover"
+    },
+    {
+      "level": 25,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 26,
+      "move": "recover"
+    },
+    {
+      "level": 26,
+      "move": "reflect"
+    },
+    {
+      "level": 26,
+      "move": "substitute"
+    },
+    {
+      "level": 27,
+      "move": "psybeam"
+    },
+    {
+      "level": 28,
+      "move": "psybeam"
+    },
+    {
+      "level": 28,
+      "move": "reflect"
+    },
+    {
+      "level": 28,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 30,
+      "move": "recover"
+    },
+    {
+      "level": 30,
+      "move": "reflect"
+    },
+    {
+      "level": 30,
+      "move": "future-sight"
+    },
+    {
+      "level": 30,
+      "move": "psyshock"
+    },
+    {
+      "level": 31,
+      "move": "recover"
+    },
+    {
+      "level": 31,
+      "move": "future-sight"
+    },
+    {
+      "level": 32,
+      "move": "reflect"
+    },
+    {
+      "level": 33,
+      "move": "calm-mind"
+    },
+    {
+      "level": 33,
+      "move": "telekinesis"
+    },
+    {
+      "level": 34,
+      "move": "recover"
+    },
+    {
+      "level": 34,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 34,
+      "move": "telekinesis"
+    },
+    {
+      "level": 35,
+      "move": "psychic"
+    },
+    {
+      "level": 36,
+      "move": "psychic"
+    },
+    {
+      "level": 36,
+      "move": "recover"
+    },
+    {
+      "level": 36,
+      "move": "calm-mind"
+    },
+    {
+      "level": 36,
+      "move": "ally-switch"
+    },
+    {
+      "level": 38,
+      "move": "psychic"
+    },
+    {
+      "level": 39,
+      "move": "recover"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 40,
+      "move": "role-play"
+    },
+    {
+      "level": 40,
+      "move": "psycho-cut"
+    },
+    {
+      "level": 41,
+      "move": "calm-mind"
+    },
+    {
+      "level": 42,
+      "move": "reflect"
+    },
+    {
+      "level": 42,
+      "move": "future-sight"
+    },
+    {
+      "level": 42,
+      "move": "calm-mind"
+    },
+    {
+      "level": 43,
+      "move": "psychic"
+    },
+    {
+      "level": 43,
+      "move": "future-sight"
+    },
+    {
+      "level": 43,
+      "move": "trick"
+    },
+    {
+      "level": 45,
+      "move": "psychic"
+    },
+    {
+      "level": 45,
+      "move": "reflect"
+    },
+    {
+      "level": 45,
+      "move": "future-sight"
+    },
+    {
+      "level": 46,
+      "move": "psychic"
+    },
+    {
+      "level": 46,
+      "move": "trick"
+    },
+    {
+      "level": 48,
+      "move": "future-sight"
+    },
+    {
+      "level": 50,
+      "move": "trick"
+    },
+    {
+      "level": 50,
+      "move": "calm-mind"
+    },
+    {
+      "level": 52,
+      "move": "trick"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "humanshape"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "synchronize",
+    "inner-focus"
+  ],
+  "hidden_ability": "magic-guard",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0065.png",
+    "back": "res://assets/sprites/pokemon/back/0065.png",
+    "icon": "res://assets/sprites/pokemon/icon/0065.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0065.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0065.png"
+  }
+}

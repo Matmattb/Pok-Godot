@@ -1,0 +1,251 @@
+{
+  "id": 178,
+  "name": "xatu",
+  "name_fr": "Xatu",
+  "genus_fr": "Pokémon Mystique",
+  "description_fr": "Cet étrange Pokémon peut voir l’avenir et le passé. Il guette sans cesse la course du soleil.",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 75,
+    "defense": 70,
+    "sp_attack": 95,
+    "sp_defense": 70,
+    "speed": 95
+  },
+  "height": 15,
+  "weight": 150,
+  "exp_yield": 165,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "air-slash"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "teleport"
+    },
+    {
+      "level": 1,
+      "move": "night-shade"
+    },
+    {
+      "level": 1,
+      "move": "tailwind"
+    },
+    {
+      "level": 1,
+      "move": "air-slash"
+    },
+    {
+      "level": 1,
+      "move": "stored-power"
+    },
+    {
+      "level": 6,
+      "move": "night-shade"
+    },
+    {
+      "level": 9,
+      "move": "teleport"
+    },
+    {
+      "level": 10,
+      "move": "night-shade"
+    },
+    {
+      "level": 12,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 15,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 17,
+      "move": "miracle-eye"
+    },
+    {
+      "level": 17,
+      "move": "stored-power"
+    },
+    {
+      "level": 20,
+      "move": "teleport"
+    },
+    {
+      "level": 20,
+      "move": "night-shade"
+    },
+    {
+      "level": 20,
+      "move": "me-first"
+    },
+    {
+      "level": 20,
+      "move": "ominous-wind"
+    },
+    {
+      "level": 23,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 25,
+      "move": "air-slash"
+    },
+    {
+      "level": 27,
+      "move": "tailwind"
+    },
+    {
+      "level": 28,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 29,
+      "move": "wish"
+    },
+    {
+      "level": 30,
+      "move": "wish"
+    },
+    {
+      "level": 34,
+      "move": "power-swap"
+    },
+    {
+      "level": 34,
+      "move": "guard-swap"
+    },
+    {
+      "level": 35,
+      "move": "psychic"
+    },
+    {
+      "level": 35,
+      "move": "future-sight"
+    },
+    {
+      "level": 35,
+      "move": "wish"
+    },
+    {
+      "level": 37,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 39,
+      "move": "miracle-eye"
+    },
+    {
+      "level": 41,
+      "move": "psychic"
+    },
+    {
+      "level": 42,
+      "move": "future-sight"
+    },
+    {
+      "level": 43,
+      "move": "psycho-shift"
+    },
+    {
+      "level": 47,
+      "move": "ominous-wind"
+    },
+    {
+      "level": 47,
+      "move": "stored-power"
+    },
+    {
+      "level": 48,
+      "move": "wish"
+    },
+    {
+      "level": 49,
+      "move": "future-sight"
+    },
+    {
+      "level": 50,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 53,
+      "move": "power-swap"
+    },
+    {
+      "level": 53,
+      "move": "guard-swap"
+    },
+    {
+      "level": 54,
+      "move": "power-swap"
+    },
+    {
+      "level": 54,
+      "move": "guard-swap"
+    },
+    {
+      "level": 54,
+      "move": "ominous-wind"
+    },
+    {
+      "level": 55,
+      "move": "future-sight"
+    },
+    {
+      "level": 57,
+      "move": "me-first"
+    },
+    {
+      "level": 59,
+      "move": "psychic"
+    },
+    {
+      "level": 59,
+      "move": "guard-swap"
+    },
+    {
+      "level": 65,
+      "move": "psychic"
+    },
+    {
+      "level": 66,
+      "move": "psychic"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "synchronize",
+    "early-bird"
+  ],
+  "hidden_ability": "magic-bounce",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0178.png",
+    "back": "res://assets/sprites/pokemon/back/0178.png",
+    "icon": "res://assets/sprites/pokemon/icon/0178.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0178.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0178.png"
+  }
+}

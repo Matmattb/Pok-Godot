@@ -1,0 +1,228 @@
+{
+  "id": 218,
+  "name": "slugma",
+  "name_fr": "Limagma",
+  "genus_fr": "Pokémon Lave",
+  "description_fr": "Son corps est fait de magma. S’il cesse de bouger, il refroidit et durcit.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 40,
+    "defense": 40,
+    "sp_attack": 70,
+    "sp_defense": 40,
+    "speed": 20
+  },
+  "height": 7,
+  "weight": 350,
+  "exp_yield": 50,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 1,
+      "move": "yawn"
+    },
+    {
+      "level": 5,
+      "move": "ember"
+    },
+    {
+      "level": 6,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "rock-throw"
+    },
+    {
+      "level": 10,
+      "move": "rock-throw"
+    },
+    {
+      "level": 11,
+      "move": "rock-throw"
+    },
+    {
+      "level": 13,
+      "move": "harden"
+    },
+    {
+      "level": 14,
+      "move": "harden"
+    },
+    {
+      "level": 15,
+      "move": "rock-throw"
+    },
+    {
+      "level": 15,
+      "move": "incinerate"
+    },
+    {
+      "level": 16,
+      "move": "harden"
+    },
+    {
+      "level": 19,
+      "move": "recover"
+    },
+    {
+      "level": 20,
+      "move": "clear-smog"
+    },
+    {
+      "level": 22,
+      "move": "harden"
+    },
+    {
+      "level": 22,
+      "move": "ancient-power"
+    },
+    {
+      "level": 23,
+      "move": "recover"
+    },
+    {
+      "level": 23,
+      "move": "flame-burst"
+    },
+    {
+      "level": 26,
+      "move": "ancient-power"
+    },
+    {
+      "level": 27,
+      "move": "flame-burst"
+    },
+    {
+      "level": 27,
+      "move": "incinerate"
+    },
+    {
+      "level": 28,
+      "move": "ancient-power"
+    },
+    {
+      "level": 29,
+      "move": "amnesia"
+    },
+    {
+      "level": 29,
+      "move": "rock-slide"
+    },
+    {
+      "level": 31,
+      "move": "amnesia"
+    },
+    {
+      "level": 32,
+      "move": "amnesia"
+    },
+    {
+      "level": 34,
+      "move": "lava-plume"
+    },
+    {
+      "level": 36,
+      "move": "flamethrower"
+    },
+    {
+      "level": 36,
+      "move": "amnesia"
+    },
+    {
+      "level": 37,
+      "move": "lava-plume"
+    },
+    {
+      "level": 38,
+      "move": "lava-plume"
+    },
+    {
+      "level": 41,
+      "move": "body-slam"
+    },
+    {
+      "level": 41,
+      "move": "rock-slide"
+    },
+    {
+      "level": 43,
+      "move": "recover"
+    },
+    {
+      "level": 43,
+      "move": "rock-slide"
+    },
+    {
+      "level": 46,
+      "move": "body-slam"
+    },
+    {
+      "level": 48,
+      "move": "flamethrower"
+    },
+    {
+      "level": 50,
+      "move": "body-slam"
+    },
+    {
+      "level": 50,
+      "move": "flamethrower"
+    },
+    {
+      "level": 50,
+      "move": "earth-power"
+    },
+    {
+      "level": 53,
+      "move": "flamethrower"
+    },
+    {
+      "level": 55,
+      "move": "earth-power"
+    },
+    {
+      "level": 56,
+      "move": "earth-power"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 219,
+      "method": "level",
+      "condition": 38
+    }
+  ],
+  "egg_groups": [
+    "indeterminate"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "magma-armor",
+    "flame-body"
+  ],
+  "hidden_ability": "weak-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0218.png",
+    "back": "res://assets/sprites/pokemon/back/0218.png",
+    "icon": "res://assets/sprites/pokemon/icon/0218.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0218.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0218.png"
+  }
+}

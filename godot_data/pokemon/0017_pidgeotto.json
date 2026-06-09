@@ -1,0 +1,217 @@
+{
+  "id": 17,
+  "name": "pidgeotto",
+  "name_fr": "Roucoups",
+  "genus_fr": "Pokémon Oiseau",
+  "description_fr": "Il survole son vaste territoire en quête d’une proie avant de fondre sur elle toutes griffes en avant.",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 63,
+    "attack": 60,
+    "defense": 55,
+    "sp_attack": 50,
+    "sp_defense": 50,
+    "speed": 71
+  },
+  "height": 11,
+  "weight": 300,
+  "exp_yield": 122,
+  "exp_curve": "medium_slow",
+  "catch_rate": 120,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 3,
+      "move": "sand-attack"
+    },
+    {
+      "level": 5,
+      "move": "gust"
+    },
+    {
+      "level": 5,
+      "move": "sand-attack"
+    },
+    {
+      "level": 9,
+      "move": "gust"
+    },
+    {
+      "level": 9,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "mirror-move"
+    },
+    {
+      "level": 12,
+      "move": "quick-attack"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 15,
+      "move": "wing-attack"
+    },
+    {
+      "level": 15,
+      "move": "quick-attack"
+    },
+    {
+      "level": 17,
+      "move": "whirlwind"
+    },
+    {
+      "level": 17,
+      "move": "roost"
+    },
+    {
+      "level": 20,
+      "move": "whirlwind"
+    },
+    {
+      "level": 21,
+      "move": "whirlwind"
+    },
+    {
+      "level": 22,
+      "move": "twister"
+    },
+    {
+      "level": 23,
+      "move": "whirlwind"
+    },
+    {
+      "level": 25,
+      "move": "whirlwind"
+    },
+    {
+      "level": 27,
+      "move": "wing-attack"
+    },
+    {
+      "level": 27,
+      "move": "feather-dance"
+    },
+    {
+      "level": 31,
+      "move": "wing-attack"
+    },
+    {
+      "level": 31,
+      "move": "agility"
+    },
+    {
+      "level": 32,
+      "move": "agility"
+    },
+    {
+      "level": 33,
+      "move": "wing-attack"
+    },
+    {
+      "level": 34,
+      "move": "feather-dance"
+    },
+    {
+      "level": 37,
+      "move": "wing-attack"
+    },
+    {
+      "level": 39,
+      "move": "air-slash"
+    },
+    {
+      "level": 40,
+      "move": "agility"
+    },
+    {
+      "level": 42,
+      "move": "roost"
+    },
+    {
+      "level": 43,
+      "move": "agility"
+    },
+    {
+      "level": 45,
+      "move": "razor-wind"
+    },
+    {
+      "level": 47,
+      "move": "tailwind"
+    },
+    {
+      "level": 49,
+      "move": "mirror-move"
+    },
+    {
+      "level": 52,
+      "move": "mirror-move"
+    },
+    {
+      "level": 52,
+      "move": "aerial-ace"
+    },
+    {
+      "level": 55,
+      "move": "mirror-move"
+    },
+    {
+      "level": 57,
+      "move": "air-slash"
+    },
+    {
+      "level": 62,
+      "move": "hurricane"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 18,
+      "method": "level",
+      "condition": 36
+    }
+  ],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "keen-eye",
+    "tangled-feet"
+  ],
+  "hidden_ability": "big-pecks",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0017.png",
+    "back": "res://assets/sprites/pokemon/back/0017.png",
+    "icon": "res://assets/sprites/pokemon/icon/0017.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0017.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0017.png"
+  }
+}

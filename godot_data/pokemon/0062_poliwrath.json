@@ -1,0 +1,175 @@
+{
+  "id": 62,
+  "name": "poliwrath",
+  "name_fr": "Tartard",
+  "genus_fr": "Pokémon Têtard",
+  "description_fr": "Il possède de sacrés biscoteaux. Il peut parcourir sans relâche l’Océan Pacifique.",
+  "types": [
+    "water",
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 95,
+    "defense": 95,
+    "sp_attack": 70,
+    "sp_defense": 90,
+    "speed": 70
+  },
+  "height": 13,
+  "weight": 540,
+  "exp_yield": 230,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "submission"
+    },
+    {
+      "level": 0,
+      "move": "dynamic-punch"
+    },
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "double-slap"
+    },
+    {
+      "level": 1,
+      "move": "body-slam"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "mist"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 1,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 1,
+      "move": "submission"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "haze"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "mind-reader"
+    },
+    {
+      "level": 1,
+      "move": "belly-drum"
+    },
+    {
+      "level": 1,
+      "move": "dynamic-punch"
+    },
+    {
+      "level": 1,
+      "move": "rain-dance"
+    },
+    {
+      "level": 1,
+      "move": "bulk-up"
+    },
+    {
+      "level": 1,
+      "move": "mud-shot"
+    },
+    {
+      "level": 1,
+      "move": "earth-power"
+    },
+    {
+      "level": 1,
+      "move": "circle-throw"
+    },
+    {
+      "level": 16,
+      "move": "hypnosis"
+    },
+    {
+      "level": 19,
+      "move": "water-gun"
+    },
+    {
+      "level": 32,
+      "move": "dynamic-punch"
+    },
+    {
+      "level": 35,
+      "move": "submission"
+    },
+    {
+      "level": 43,
+      "move": "mind-reader"
+    },
+    {
+      "level": 43,
+      "move": "dynamic-punch"
+    },
+    {
+      "level": 51,
+      "move": "mind-reader"
+    },
+    {
+      "level": 53,
+      "move": "mind-reader"
+    },
+    {
+      "level": 53,
+      "move": "circle-throw"
+    },
+    {
+      "level": 57,
+      "move": "superpower"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "water-absorb",
+    "damp"
+  ],
+  "hidden_ability": "swift-swim",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0062.png",
+    "back": "res://assets/sprites/pokemon/back/0062.png",
+    "icon": "res://assets/sprites/pokemon/icon/0062.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0062.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0062.png"
+  }
+}

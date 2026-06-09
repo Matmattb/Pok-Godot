@@ -1,0 +1,280 @@
+{
+  "id": 137,
+  "name": "porygon",
+  "name_fr": "Porygon",
+  "genus_fr": "Pokémon Virtuel",
+  "description_fr": "Ce Pokémon créé par des scientifiques peut arpenter librement le cyberespace.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 60,
+    "defense": 70,
+    "sp_attack": 85,
+    "sp_defense": 75,
+    "speed": 40
+  },
+  "height": 8,
+  "weight": 365,
+  "exp_yield": 79,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "sharpen"
+    },
+    {
+      "level": 1,
+      "move": "conversion"
+    },
+    {
+      "level": 1,
+      "move": "conversion-2"
+    },
+    {
+      "level": 4,
+      "move": "sharpen"
+    },
+    {
+      "level": 5,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 5,
+      "move": "recycle"
+    },
+    {
+      "level": 7,
+      "move": "psybeam"
+    },
+    {
+      "level": 9,
+      "move": "psybeam"
+    },
+    {
+      "level": 9,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 9,
+      "move": "agility"
+    },
+    {
+      "level": 10,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 12,
+      "move": "psybeam"
+    },
+    {
+      "level": 12,
+      "move": "agility"
+    },
+    {
+      "level": 13,
+      "move": "agility"
+    },
+    {
+      "level": 15,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 15,
+      "move": "spark"
+    },
+    {
+      "level": 18,
+      "move": "recover"
+    },
+    {
+      "level": 18,
+      "move": "barrier"
+    },
+    {
+      "level": 20,
+      "move": "psybeam"
+    },
+    {
+      "level": 20,
+      "move": "recover"
+    },
+    {
+      "level": 21,
+      "move": "tri-attack"
+    },
+    {
+      "level": 22,
+      "move": "tri-attack"
+    },
+    {
+      "level": 23,
+      "move": "psybeam"
+    },
+    {
+      "level": 23,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 24,
+      "move": "sharpen"
+    },
+    {
+      "level": 25,
+      "move": "conversion-2"
+    },
+    {
+      "level": 27,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 28,
+      "move": "recover"
+    },
+    {
+      "level": 29,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 29,
+      "move": "signal-beam"
+    },
+    {
+      "level": 30,
+      "move": "agility"
+    },
+    {
+      "level": 31,
+      "move": "conversion"
+    },
+    {
+      "level": 32,
+      "move": "lock-on"
+    },
+    {
+      "level": 34,
+      "move": "recycle"
+    },
+    {
+      "level": 35,
+      "move": "agility"
+    },
+    {
+      "level": 35,
+      "move": "recover"
+    },
+    {
+      "level": 36,
+      "move": "recover"
+    },
+    {
+      "level": 36,
+      "move": "tri-attack"
+    },
+    {
+      "level": 37,
+      "move": "recover"
+    },
+    {
+      "level": 40,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 40,
+      "move": "discharge"
+    },
+    {
+      "level": 42,
+      "move": "tri-attack"
+    },
+    {
+      "level": 44,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 44,
+      "move": "recycle"
+    },
+    {
+      "level": 45,
+      "move": "tri-attack"
+    },
+    {
+      "level": 45,
+      "move": "lock-on"
+    },
+    {
+      "level": 47,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 48,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 50,
+      "move": "double-edge"
+    },
+    {
+      "level": 50,
+      "move": "tri-attack"
+    },
+    {
+      "level": 50,
+      "move": "magic-coat"
+    },
+    {
+      "level": 51,
+      "move": "tri-attack"
+    },
+    {
+      "level": 55,
+      "move": "lock-on"
+    },
+    {
+      "level": 56,
+      "move": "magic-coat"
+    },
+    {
+      "level": 60,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 62,
+      "move": "zap-cannon"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 233,
+      "method": "held_item",
+      "condition": "up-grade"
+    }
+  ],
+  "egg_groups": [
+    "mineral"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "trace",
+    "download"
+  ],
+  "hidden_ability": "analytic",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0137.png",
+    "back": "res://assets/sprites/pokemon/back/0137.png",
+    "icon": "res://assets/sprites/pokemon/icon/0137.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0137.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0137.png"
+  }
+}

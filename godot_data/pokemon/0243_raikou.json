@@ -1,0 +1,209 @@
+{
+  "id": 243,
+  "name": "raikou",
+  "name_fr": "Raikou",
+  "genus_fr": "Pokémon Foudre",
+  "description_fr": "On prétend qu’il est tombé avec la foudre. Il peut lancer des éclairs grâce aux nuages sur son dos.",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 85,
+    "defense": 75,
+    "sp_attack": 115,
+    "sp_defense": 100,
+    "speed": 115
+  },
+  "height": 19,
+  "weight": 1780,
+  "exp_yield": 261,
+  "exp_curve": "slow",
+  "catch_rate": 3,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 1,
+      "move": "charge"
+    },
+    {
+      "level": 1,
+      "move": "extrasensory"
+    },
+    {
+      "level": 1,
+      "move": "discharge"
+    },
+    {
+      "level": 6,
+      "move": "spark"
+    },
+    {
+      "level": 8,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 11,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "roar"
+    },
+    {
+      "level": 18,
+      "move": "calm-mind"
+    },
+    {
+      "level": 21,
+      "move": "roar"
+    },
+    {
+      "level": 22,
+      "move": "quick-attack"
+    },
+    {
+      "level": 24,
+      "move": "roar"
+    },
+    {
+      "level": 29,
+      "move": "spark"
+    },
+    {
+      "level": 30,
+      "move": "thunder-fang"
+    },
+    {
+      "level": 31,
+      "move": "quick-attack"
+    },
+    {
+      "level": 36,
+      "move": "reflect"
+    },
+    {
+      "level": 36,
+      "move": "howl"
+    },
+    {
+      "level": 41,
+      "move": "spark"
+    },
+    {
+      "level": 42,
+      "move": "crunch"
+    },
+    {
+      "level": 43,
+      "move": "crunch"
+    },
+    {
+      "level": 48,
+      "move": "extrasensory"
+    },
+    {
+      "level": 50,
+      "move": "thunder-fang"
+    },
+    {
+      "level": 51,
+      "move": "reflect"
+    },
+    {
+      "level": 54,
+      "move": "discharge"
+    },
+    {
+      "level": 57,
+      "move": "discharge"
+    },
+    {
+      "level": 60,
+      "move": "reflect"
+    },
+    {
+      "level": 61,
+      "move": "crunch"
+    },
+    {
+      "level": 64,
+      "move": "extrasensory"
+    },
+    {
+      "level": 66,
+      "move": "rain-dance"
+    },
+    {
+      "level": 71,
+      "move": "thunder"
+    },
+    {
+      "level": 71,
+      "move": "rain-dance"
+    },
+    {
+      "level": 72,
+      "move": "thunder"
+    },
+    {
+      "level": 78,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 78,
+      "move": "calm-mind"
+    },
+    {
+      "level": 81,
+      "move": "calm-mind"
+    },
+    {
+      "level": 85,
+      "move": "thunder"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "pressure"
+  ],
+  "hidden_ability": "inner-focus",
+  "is_legendary": true,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0243.png",
+    "back": "res://assets/sprites/pokemon/back/0243.png",
+    "icon": "res://assets/sprites/pokemon/icon/0243.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0243.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0243.png"
+  }
+}

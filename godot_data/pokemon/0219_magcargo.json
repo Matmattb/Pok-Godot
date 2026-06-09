@@ -1,0 +1,251 @@
+{
+  "id": 219,
+  "name": "magcargo",
+  "name_fr": "Volcaropod",
+  "genus_fr": "Pokémon Lave",
+  "description_fr": "Sa température corporelle avoisine les 10 000 °C. Des flammes fusent des fissures de sa coquille.",
+  "types": [
+    "fire",
+    "rock"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 50,
+    "defense": 120,
+    "sp_attack": 90,
+    "sp_defense": 80,
+    "speed": 30
+  },
+  "height": 8,
+  "weight": 550,
+  "exp_yield": 151,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "shell-smash"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "rock-throw"
+    },
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 1,
+      "move": "yawn"
+    },
+    {
+      "level": 1,
+      "move": "earth-power"
+    },
+    {
+      "level": 1,
+      "move": "shell-smash"
+    },
+    {
+      "level": 5,
+      "move": "ember"
+    },
+    {
+      "level": 6,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "rock-throw"
+    },
+    {
+      "level": 10,
+      "move": "rock-throw"
+    },
+    {
+      "level": 11,
+      "move": "rock-throw"
+    },
+    {
+      "level": 13,
+      "move": "harden"
+    },
+    {
+      "level": 14,
+      "move": "harden"
+    },
+    {
+      "level": 15,
+      "move": "rock-throw"
+    },
+    {
+      "level": 15,
+      "move": "incinerate"
+    },
+    {
+      "level": 16,
+      "move": "harden"
+    },
+    {
+      "level": 19,
+      "move": "recover"
+    },
+    {
+      "level": 20,
+      "move": "clear-smog"
+    },
+    {
+      "level": 22,
+      "move": "harden"
+    },
+    {
+      "level": 22,
+      "move": "ancient-power"
+    },
+    {
+      "level": 23,
+      "move": "recover"
+    },
+    {
+      "level": 23,
+      "move": "flame-burst"
+    },
+    {
+      "level": 26,
+      "move": "ancient-power"
+    },
+    {
+      "level": 27,
+      "move": "flame-burst"
+    },
+    {
+      "level": 27,
+      "move": "incinerate"
+    },
+    {
+      "level": 28,
+      "move": "ancient-power"
+    },
+    {
+      "level": 29,
+      "move": "amnesia"
+    },
+    {
+      "level": 29,
+      "move": "rock-slide"
+    },
+    {
+      "level": 31,
+      "move": "amnesia"
+    },
+    {
+      "level": 32,
+      "move": "amnesia"
+    },
+    {
+      "level": 34,
+      "move": "lava-plume"
+    },
+    {
+      "level": 36,
+      "move": "flamethrower"
+    },
+    {
+      "level": 36,
+      "move": "amnesia"
+    },
+    {
+      "level": 37,
+      "move": "lava-plume"
+    },
+    {
+      "level": 38,
+      "move": "shell-smash"
+    },
+    {
+      "level": 40,
+      "move": "lava-plume"
+    },
+    {
+      "level": 43,
+      "move": "body-slam"
+    },
+    {
+      "level": 44,
+      "move": "rock-slide"
+    },
+    {
+      "level": 45,
+      "move": "rock-slide"
+    },
+    {
+      "level": 47,
+      "move": "recover"
+    },
+    {
+      "level": 48,
+      "move": "rock-slide"
+    },
+    {
+      "level": 52,
+      "move": "body-slam"
+    },
+    {
+      "level": 54,
+      "move": "flamethrower"
+    },
+    {
+      "level": 58,
+      "move": "earth-power"
+    },
+    {
+      "level": 59,
+      "move": "flamethrower"
+    },
+    {
+      "level": 60,
+      "move": "body-slam"
+    },
+    {
+      "level": 61,
+      "move": "flamethrower"
+    },
+    {
+      "level": 66,
+      "move": "earth-power"
+    },
+    {
+      "level": 67,
+      "move": "earth-power"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "indeterminate"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "magma-armor",
+    "flame-body"
+  ],
+  "hidden_ability": "weak-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0219.png",
+    "back": "res://assets/sprites/pokemon/back/0219.png",
+    "icon": "res://assets/sprites/pokemon/icon/0219.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0219.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0219.png"
+  }
+}

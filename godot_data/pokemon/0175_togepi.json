@@ -1,0 +1,296 @@
+{
+  "id": 175,
+  "name": "togepi",
+  "name_fr": "Togepi",
+  "genus_fr": "Pokémon Balle Pic",
+  "description_fr": "Il transforme les émotions positives des autres en bonheur qu’il stocke dans sa coquille.",
+  "types": [
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 35,
+    "attack": 20,
+    "defense": 65,
+    "sp_attack": 40,
+    "sp_defense": 65,
+    "speed": 20
+  },
+  "height": 3,
+  "weight": 15,
+  "exp_yield": 49,
+  "exp_curve": "fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 4,
+      "move": "metronome"
+    },
+    {
+      "level": 4,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 5,
+      "move": "metronome"
+    },
+    {
+      "level": 6,
+      "move": "metronome"
+    },
+    {
+      "level": 6,
+      "move": "fairy-wind"
+    },
+    {
+      "level": 7,
+      "move": "metronome"
+    },
+    {
+      "level": 8,
+      "move": "life-dew"
+    },
+    {
+      "level": 9,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 10,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 11,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 11,
+      "move": "draining-kiss"
+    },
+    {
+      "level": 12,
+      "move": "charm"
+    },
+    {
+      "level": 13,
+      "move": "yawn"
+    },
+    {
+      "level": 15,
+      "move": "yawn"
+    },
+    {
+      "level": 16,
+      "move": "ancient-power"
+    },
+    {
+      "level": 16,
+      "move": "yawn"
+    },
+    {
+      "level": 17,
+      "move": "encore"
+    },
+    {
+      "level": 18,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 18,
+      "move": "calm-mind"
+    },
+    {
+      "level": 19,
+      "move": "encore"
+    },
+    {
+      "level": 20,
+      "move": "yawn"
+    },
+    {
+      "level": 21,
+      "move": "encore"
+    },
+    {
+      "level": 21,
+      "move": "ancient-power"
+    },
+    {
+      "level": 21,
+      "move": "follow-me"
+    },
+    {
+      "level": 24,
+      "move": "metronome"
+    },
+    {
+      "level": 24,
+      "move": "follow-me"
+    },
+    {
+      "level": 25,
+      "move": "encore"
+    },
+    {
+      "level": 25,
+      "move": "follow-me"
+    },
+    {
+      "level": 25,
+      "move": "bestow"
+    },
+    {
+      "level": 25,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 26,
+      "move": "follow-me"
+    },
+    {
+      "level": 28,
+      "move": "wish"
+    },
+    {
+      "level": 28,
+      "move": "after-you"
+    },
+    {
+      "level": 29,
+      "move": "wish"
+    },
+    {
+      "level": 31,
+      "move": "safeguard"
+    },
+    {
+      "level": 31,
+      "move": "wish"
+    },
+    {
+      "level": 32,
+      "move": "double-edge"
+    },
+    {
+      "level": 33,
+      "move": "safeguard"
+    },
+    {
+      "level": 33,
+      "move": "ancient-power"
+    },
+    {
+      "level": 34,
+      "move": "extrasensory"
+    },
+    {
+      "level": 36,
+      "move": "safeguard"
+    },
+    {
+      "level": 37,
+      "move": "double-edge"
+    },
+    {
+      "level": 37,
+      "move": "safeguard"
+    },
+    {
+      "level": 38,
+      "move": "double-edge"
+    },
+    {
+      "level": 40,
+      "move": "follow-me"
+    },
+    {
+      "level": 41,
+      "move": "double-edge"
+    },
+    {
+      "level": 41,
+      "move": "baton-pass"
+    },
+    {
+      "level": 42,
+      "move": "baton-pass"
+    },
+    {
+      "level": 43,
+      "move": "moonblast"
+    },
+    {
+      "level": 44,
+      "move": "baton-pass"
+    },
+    {
+      "level": 45,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 48,
+      "move": "last-resort"
+    },
+    {
+      "level": 49,
+      "move": "last-resort"
+    },
+    {
+      "level": 51,
+      "move": "last-resort"
+    },
+    {
+      "level": 52,
+      "move": "wish"
+    },
+    {
+      "level": 53,
+      "move": "after-you"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 176,
+      "method": "happiness",
+      "condition": 160
+    }
+  ],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "hustle",
+    "serene-grace"
+  ],
+  "hidden_ability": "super-luck",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0175.png",
+    "back": "res://assets/sprites/pokemon/back/0175.png",
+    "icon": "res://assets/sprites/pokemon/icon/0175.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0175.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0175.png"
+  }
+}

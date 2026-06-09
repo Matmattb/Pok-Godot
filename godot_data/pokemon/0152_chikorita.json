@@ -1,0 +1,152 @@
+{
+  "id": 152,
+  "name": "chikorita",
+  "name_fr": "Germignon",
+  "genus_fr": "Pokémon Feuille",
+  "description_fr": "Il jauge la température et l’humidité grâce à la feuille sur sa tête. Il raffole des bains de soleil.",
+  "types": [
+    "grass"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 49,
+    "defense": 65,
+    "sp_attack": 49,
+    "sp_defense": 65,
+    "speed": 45
+  },
+  "height": 9,
+  "weight": 64,
+  "exp_yield": 64,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 8,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 9,
+      "move": "poison-powder"
+    },
+    {
+      "level": 12,
+      "move": "reflect"
+    },
+    {
+      "level": 12,
+      "move": "synthesis"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 17,
+      "move": "reflect"
+    },
+    {
+      "level": 20,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 22,
+      "move": "synthesis"
+    },
+    {
+      "level": 23,
+      "move": "leech-seed"
+    },
+    {
+      "level": 23,
+      "move": "nature-power"
+    },
+    {
+      "level": 23,
+      "move": "natural-gift"
+    },
+    {
+      "level": 28,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 29,
+      "move": "body-slam"
+    },
+    {
+      "level": 31,
+      "move": "light-screen"
+    },
+    {
+      "level": 34,
+      "move": "body-slam"
+    },
+    {
+      "level": 36,
+      "move": "light-screen"
+    },
+    {
+      "level": 39,
+      "move": "safeguard"
+    },
+    {
+      "level": 42,
+      "move": "giga-drain"
+    },
+    {
+      "level": 42,
+      "move": "aromatherapy"
+    },
+    {
+      "level": 43,
+      "move": "safeguard"
+    },
+    {
+      "level": 45,
+      "move": "solar-beam"
+    },
+    {
+      "level": 50,
+      "move": "solar-beam"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 153,
+      "method": "level",
+      "condition": 16
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "plant"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "overgrow"
+  ],
+  "hidden_ability": "leaf-guard",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0152.png",
+    "back": "res://assets/sprites/pokemon/back/0152.png",
+    "icon": "res://assets/sprites/pokemon/icon/0152.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0152.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0152.png"
+  }
+}

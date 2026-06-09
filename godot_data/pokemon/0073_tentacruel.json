@@ -1,0 +1,379 @@
+{
+  "id": 73,
+  "name": "tentacruel",
+  "name_fr": "Tentacruel",
+  "genus_fr": "Pokémon Mollusque",
+  "description_fr": "Ses 80 tentacules lui permettent d’emprisonner ses adversaires dans un redoutable filet venimeux.",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 80,
+    "attack": 70,
+    "defense": 65,
+    "sp_attack": 80,
+    "sp_defense": 120,
+    "speed": 100
+  },
+  "height": 16,
+  "weight": 550,
+  "exp_yield": 180,
+  "exp_curve": "slow",
+  "catch_rate": 60,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "haze"
+    },
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 1,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 1,
+      "move": "wring-out"
+    },
+    {
+      "level": 1,
+      "move": "reflect-type"
+    },
+    {
+      "level": 4,
+      "move": "supersonic"
+    },
+    {
+      "level": 4,
+      "move": "constrict"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "bubble"
+    },
+    {
+      "level": 7,
+      "move": "supersonic"
+    },
+    {
+      "level": 7,
+      "move": "constrict"
+    },
+    {
+      "level": 8,
+      "move": "constrict"
+    },
+    {
+      "level": 9,
+      "move": "supersonic"
+    },
+    {
+      "level": 10,
+      "move": "acid"
+    },
+    {
+      "level": 11,
+      "move": "water-pulse"
+    },
+    {
+      "level": 12,
+      "move": "supersonic"
+    },
+    {
+      "level": 12,
+      "move": "acid"
+    },
+    {
+      "level": 12,
+      "move": "constrict"
+    },
+    {
+      "level": 13,
+      "move": "wrap"
+    },
+    {
+      "level": 13,
+      "move": "acid"
+    },
+    {
+      "level": 13,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 15,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 16,
+      "move": "water-pulse"
+    },
+    {
+      "level": 18,
+      "move": "poison-sting"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 18,
+      "move": "hex"
+    },
+    {
+      "level": 19,
+      "move": "wrap"
+    },
+    {
+      "level": 19,
+      "move": "acid"
+    },
+    {
+      "level": 19,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 20,
+      "move": "screech"
+    },
+    {
+      "level": 22,
+      "move": "wrap"
+    },
+    {
+      "level": 22,
+      "move": "water-gun"
+    },
+    {
+      "level": 22,
+      "move": "acid-spray"
+    },
+    {
+      "level": 24,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 25,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 25,
+      "move": "poison-jab"
+    },
+    {
+      "level": 26,
+      "move": "barrier"
+    },
+    {
+      "level": 26,
+      "move": "acid-spray"
+    },
+    {
+      "level": 27,
+      "move": "surf"
+    },
+    {
+      "level": 27,
+      "move": "constrict"
+    },
+    {
+      "level": 28,
+      "move": "barrier"
+    },
+    {
+      "level": 28,
+      "move": "hex"
+    },
+    {
+      "level": 29,
+      "move": "barrier"
+    },
+    {
+      "level": 29,
+      "move": "water-pulse"
+    },
+    {
+      "level": 30,
+      "move": "wrap"
+    },
+    {
+      "level": 32,
+      "move": "poison-jab"
+    },
+    {
+      "level": 34,
+      "move": "acid-armor"
+    },
+    {
+      "level": 34,
+      "move": "water-pulse"
+    },
+    {
+      "level": 35,
+      "move": "barrier"
+    },
+    {
+      "level": 36,
+      "move": "barrier"
+    },
+    {
+      "level": 36,
+      "move": "brine"
+    },
+    {
+      "level": 36,
+      "move": "poison-jab"
+    },
+    {
+      "level": 38,
+      "move": "barrier"
+    },
+    {
+      "level": 38,
+      "move": "poison-jab"
+    },
+    {
+      "level": 40,
+      "move": "screech"
+    },
+    {
+      "level": 40,
+      "move": "poison-jab"
+    },
+    {
+      "level": 42,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 43,
+      "move": "screech"
+    },
+    {
+      "level": 44,
+      "move": "hex"
+    },
+    {
+      "level": 46,
+      "move": "surf"
+    },
+    {
+      "level": 46,
+      "move": "poison-jab"
+    },
+    {
+      "level": 47,
+      "move": "screech"
+    },
+    {
+      "level": 47,
+      "move": "hex"
+    },
+    {
+      "level": 48,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 49,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 50,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 55,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 55,
+      "move": "screech"
+    },
+    {
+      "level": 55,
+      "move": "wring-out"
+    },
+    {
+      "level": 56,
+      "move": "wring-out"
+    },
+    {
+      "level": 56,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 58,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 61,
+      "move": "wring-out"
+    },
+    {
+      "level": 65,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water3"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "clear-body",
+    "liquid-ooze"
+  ],
+  "hidden_ability": "rain-dish",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0073.png",
+    "back": "res://assets/sprites/pokemon/back/0073.png",
+    "icon": "res://assets/sprites/pokemon/icon/0073.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0073.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0073.png"
+  }
+}

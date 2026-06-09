@@ -1,0 +1,255 @@
+{
+  "id": 240,
+  "name": "magby",
+  "name_fr": "Magby",
+  "genus_fr": "Pokémon Charbon",
+  "description_fr": "Son sang est chaud comme du magma et la température de son corps peut atteindre 600 °C.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 75,
+    "defense": 37,
+    "sp_attack": 70,
+    "sp_defense": 55,
+    "speed": 83
+  },
+  "height": 7,
+  "weight": 214,
+  "exp_yield": 73,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 4,
+      "move": "ember"
+    },
+    {
+      "level": 5,
+      "move": "ember"
+    },
+    {
+      "level": 6,
+      "move": "tackle"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "ember"
+    },
+    {
+      "level": 8,
+      "move": "smokescreen"
+    },
+    {
+      "level": 10,
+      "move": "smokescreen"
+    },
+    {
+      "level": 11,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 12,
+      "move": "feint-attack"
+    },
+    {
+      "level": 12,
+      "move": "clear-smog"
+    },
+    {
+      "level": 13,
+      "move": "smog"
+    },
+    {
+      "level": 15,
+      "move": "fire-spin"
+    },
+    {
+      "level": 16,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 16,
+      "move": "feint-attack"
+    },
+    {
+      "level": 18,
+      "move": "poison-gas"
+    },
+    {
+      "level": 19,
+      "move": "fire-punch"
+    },
+    {
+      "level": 19,
+      "move": "fire-spin"
+    },
+    {
+      "level": 19,
+      "move": "clear-smog"
+    },
+    {
+      "level": 20,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 22,
+      "move": "flame-burst"
+    },
+    {
+      "level": 24,
+      "move": "scary-face"
+    },
+    {
+      "level": 25,
+      "move": "fire-punch"
+    },
+    {
+      "level": 25,
+      "move": "smokescreen"
+    },
+    {
+      "level": 25,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 26,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 28,
+      "move": "fire-punch"
+    },
+    {
+      "level": 28,
+      "move": "flame-burst"
+    },
+    {
+      "level": 29,
+      "move": "fire-punch"
+    },
+    {
+      "level": 31,
+      "move": "sunny-day"
+    },
+    {
+      "level": 32,
+      "move": "lava-plume"
+    },
+    {
+      "level": 33,
+      "move": "lava-plume"
+    },
+    {
+      "level": 34,
+      "move": "fire-punch"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 34,
+      "move": "lava-plume"
+    },
+    {
+      "level": 36,
+      "move": "low-kick"
+    },
+    {
+      "level": 36,
+      "move": "sunny-day"
+    },
+    {
+      "level": 37,
+      "move": "flamethrower"
+    },
+    {
+      "level": 37,
+      "move": "lava-plume"
+    },
+    {
+      "level": 40,
+      "move": "flamethrower"
+    },
+    {
+      "level": 43,
+      "move": "flamethrower"
+    },
+    {
+      "level": 43,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 43,
+      "move": "fire-blast"
+    },
+    {
+      "level": 43,
+      "move": "sunny-day"
+    },
+    {
+      "level": 44,
+      "move": "sunny-day"
+    },
+    {
+      "level": 46,
+      "move": "fire-blast"
+    },
+    {
+      "level": 46,
+      "move": "sunny-day"
+    },
+    {
+      "level": 48,
+      "move": "fire-blast"
+    },
+    {
+      "level": 49,
+      "move": "fire-blast"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 126,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 0.75,
+  "abilities": [
+    "flame-body"
+  ],
+  "hidden_ability": "vital-spirit",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0240.png",
+    "back": "res://assets/sprites/pokemon/back/0240.png",
+    "icon": "res://assets/sprites/pokemon/icon/0240.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0240.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0240.png"
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "id": 136,
+  "name": "flareon",
+  "name_fr": "Pyroli",
+  "genus_fr": "Pokémon Flamme",
+  "description_fr": "L’air qu’il inspire est chauffé par la glande enflammée de son corps, atteignant les 1 700 °C.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 130,
+    "defense": 60,
+    "sp_attack": 95,
+    "sp_defense": 110,
+    "speed": 65
+  },
+  "height": 9,
+  "weight": 250,
+  "exp_yield": 184,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "take-down"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "swift"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "baton-pass"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "yawn"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 8,
+      "move": "sand-attack"
+    },
+    {
+      "level": 9,
+      "move": "ember"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 10,
+      "move": "double-kick"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 14,
+      "move": "sand-attack"
+    },
+    {
+      "level": 15,
+      "move": "ember"
+    },
+    {
+      "level": 15,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 16,
+      "move": "ember"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "fire-spin"
+    },
+    {
+      "level": 18,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 20,
+      "move": "smog"
+    },
+    {
+      "level": 20,
+      "move": "fire-fang"
+    },
+    {
+      "level": 21,
+      "move": "smog"
+    },
+    {
+      "level": 21,
+      "move": "fire-fang"
+    },
+    {
+      "level": 22,
+      "move": "quick-attack"
+    },
+    {
+      "level": 23,
+      "move": "quick-attack"
+    },
+    {
+      "level": 24,
+      "move": "focus-energy"
+    },
+    {
+      "level": 25,
+      "move": "bite"
+    },
+    {
+      "level": 25,
+      "move": "flamethrower"
+    },
+    {
+      "level": 25,
+      "move": "fire-spin"
+    },
+    {
+      "level": 25,
+      "move": "mimic"
+    },
+    {
+      "level": 27,
+      "move": "quick-attack"
+    },
+    {
+      "level": 28,
+      "move": "helping-hand"
+    },
+    {
+      "level": 29,
+      "move": "bite"
+    },
+    {
+      "level": 29,
+      "move": "scary-face"
+    },
+    {
+      "level": 30,
+      "move": "bite"
+    },
+    {
+      "level": 30,
+      "move": "fire-fang"
+    },
+    {
+      "level": 31,
+      "move": "ember"
+    },
+    {
+      "level": 31,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 33,
+      "move": "smog"
+    },
+    {
+      "level": 34,
+      "move": "calm-mind"
+    },
+    {
+      "level": 35,
+      "move": "fire-spin"
+    },
+    {
+      "level": 36,
+      "move": "fire-spin"
+    },
+    {
+      "level": 37,
+      "move": "tail-whip"
+    },
+    {
+      "level": 37,
+      "move": "lava-plume"
+    },
+    {
+      "level": 40,
+      "move": "bite"
+    },
+    {
+      "level": 40,
+      "move": "lava-plume"
+    },
+    {
+      "level": 41,
+      "move": "last-resort"
+    },
+    {
+      "level": 42,
+      "move": "leer"
+    },
+    {
+      "level": 42,
+      "move": "smog"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 43,
+      "move": "fire-fang"
+    },
+    {
+      "level": 44,
+      "move": "fire-spin"
+    },
+    {
+      "level": 45,
+      "move": "fire-blast"
+    },
+    {
+      "level": 45,
+      "move": "scary-face"
+    },
+    {
+      "level": 45,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 47,
+      "move": "leer"
+    },
+    {
+      "level": 48,
+      "move": "rage"
+    },
+    {
+      "level": 50,
+      "move": "last-resort"
+    },
+    {
+      "level": 50,
+      "move": "flare-blitz"
+    },
+    {
+      "level": 52,
+      "move": "flamethrower"
+    },
+    {
+      "level": 54,
+      "move": "flamethrower"
+    },
+    {
+      "level": 55,
+      "move": "last-resort"
+    },
+    {
+      "level": 57,
+      "move": "smog"
+    },
+    {
+      "level": 64,
+      "move": "scary-face"
+    },
+    {
+      "level": 71,
+      "move": "fire-blast"
+    },
+    {
+      "level": 78,
+      "move": "lava-plume"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "flash-fire"
+  ],
+  "hidden_ability": "guts",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0136.png",
+    "back": "res://assets/sprites/pokemon/back/0136.png",
+    "icon": "res://assets/sprites/pokemon/icon/0136.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0136.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0136.png"
+  }
+}

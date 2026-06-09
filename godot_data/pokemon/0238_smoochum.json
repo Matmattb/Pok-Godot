@@ -1,0 +1,237 @@
+{
+  "id": 238,
+  "name": "smoochum",
+  "name_fr": "Lippouti",
+  "genus_fr": "Pokémon Bisou",
+  "description_fr": "Il goûte à tout du bout des lèvres. Elles gardent en mémoire ses goûts et ses dégoûts.",
+  "types": [
+    "ice",
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 30,
+    "defense": 15,
+    "sp_attack": 85,
+    "sp_defense": 65,
+    "speed": 65
+  },
+  "height": 4,
+  "weight": 60,
+  "exp_yield": 61,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 4,
+      "move": "powder-snow"
+    },
+    {
+      "level": 5,
+      "move": "lick"
+    },
+    {
+      "level": 8,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 8,
+      "move": "copycat"
+    },
+    {
+      "level": 9,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 11,
+      "move": "powder-snow"
+    },
+    {
+      "level": 12,
+      "move": "confusion"
+    },
+    {
+      "level": 13,
+      "move": "powder-snow"
+    },
+    {
+      "level": 15,
+      "move": "confusion"
+    },
+    {
+      "level": 16,
+      "move": "covet"
+    },
+    {
+      "level": 18,
+      "move": "sing"
+    },
+    {
+      "level": 20,
+      "move": "sing"
+    },
+    {
+      "level": 21,
+      "move": "confusion"
+    },
+    {
+      "level": 21,
+      "move": "mean-look"
+    },
+    {
+      "level": 21,
+      "move": "heart-stamp"
+    },
+    {
+      "level": 24,
+      "move": "fake-tears"
+    },
+    {
+      "level": 25,
+      "move": "sing"
+    },
+    {
+      "level": 25,
+      "move": "mean-look"
+    },
+    {
+      "level": 25,
+      "move": "fake-tears"
+    },
+    {
+      "level": 28,
+      "move": "ice-punch"
+    },
+    {
+      "level": 28,
+      "move": "fake-tears"
+    },
+    {
+      "level": 28,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 31,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 31,
+      "move": "avalanche"
+    },
+    {
+      "level": 32,
+      "move": "psychic"
+    },
+    {
+      "level": 33,
+      "move": "mean-look"
+    },
+    {
+      "level": 35,
+      "move": "psychic"
+    },
+    {
+      "level": 35,
+      "move": "avalanche"
+    },
+    {
+      "level": 36,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 37,
+      "move": "psychic"
+    },
+    {
+      "level": 37,
+      "move": "fake-tears"
+    },
+    {
+      "level": 38,
+      "move": "psychic"
+    },
+    {
+      "level": 38,
+      "move": "copycat"
+    },
+    {
+      "level": 40,
+      "move": "mean-look"
+    },
+    {
+      "level": 41,
+      "move": "perish-song"
+    },
+    {
+      "level": 41,
+      "move": "copycat"
+    },
+    {
+      "level": 44,
+      "move": "perish-song"
+    },
+    {
+      "level": 45,
+      "move": "blizzard"
+    },
+    {
+      "level": 45,
+      "move": "psychic"
+    },
+    {
+      "level": 45,
+      "move": "perish-song"
+    },
+    {
+      "level": 48,
+      "move": "blizzard"
+    },
+    {
+      "level": 49,
+      "move": "blizzard"
+    },
+    {
+      "level": 49,
+      "move": "perish-song"
+    },
+    {
+      "level": 57,
+      "move": "blizzard"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 124,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 0.0,
+  "abilities": [
+    "oblivious",
+    "forewarn"
+  ],
+  "hidden_ability": "hydration",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0238.png",
+    "back": "res://assets/sprites/pokemon/back/0238.png",
+    "icon": "res://assets/sprites/pokemon/icon/0238.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0238.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0238.png"
+  }
+}

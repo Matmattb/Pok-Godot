@@ -1,0 +1,412 @@
+{
+  "id": 114,
+  "name": "tangela",
+  "name_fr": "Saquedeneu",
+  "genus_fr": "Pokémon Vigne",
+  "description_fr": "Il se cache derrière des lianes bleues recouvertes d’un fin duvet. Il est chatouilleux.",
+  "types": [
+    "grass"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 55,
+    "defense": 115,
+    "sp_attack": 100,
+    "sp_defense": 40,
+    "speed": 60
+  },
+  "height": 10,
+  "weight": 350,
+  "exp_yield": 87,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "bind"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "constrict"
+    },
+    {
+      "level": 1,
+      "move": "ingrain"
+    },
+    {
+      "level": 4,
+      "move": "stun-spore"
+    },
+    {
+      "level": 4,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 5,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 6,
+      "move": "stun-spore"
+    },
+    {
+      "level": 7,
+      "move": "vine-whip"
+    },
+    {
+      "level": 8,
+      "move": "absorb"
+    },
+    {
+      "level": 8,
+      "move": "growth"
+    },
+    {
+      "level": 10,
+      "move": "absorb"
+    },
+    {
+      "level": 10,
+      "move": "confusion"
+    },
+    {
+      "level": 11,
+      "move": "poison-powder"
+    },
+    {
+      "level": 12,
+      "move": "mega-drain"
+    },
+    {
+      "level": 12,
+      "move": "growth"
+    },
+    {
+      "level": 13,
+      "move": "growth"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 14,
+      "move": "poison-powder"
+    },
+    {
+      "level": 15,
+      "move": "vine-whip"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 15,
+      "move": "acid-spray"
+    },
+    {
+      "level": 16,
+      "move": "vine-whip"
+    },
+    {
+      "level": 17,
+      "move": "bind"
+    },
+    {
+      "level": 17,
+      "move": "poison-powder"
+    },
+    {
+      "level": 18,
+      "move": "double-hit"
+    },
+    {
+      "level": 19,
+      "move": "vine-whip"
+    },
+    {
+      "level": 19,
+      "move": "poison-powder"
+    },
+    {
+      "level": 20,
+      "move": "growth"
+    },
+    {
+      "level": 20,
+      "move": "poison-powder"
+    },
+    {
+      "level": 22,
+      "move": "bind"
+    },
+    {
+      "level": 22,
+      "move": "vine-whip"
+    },
+    {
+      "level": 23,
+      "move": "mega-drain"
+    },
+    {
+      "level": 24,
+      "move": "bind"
+    },
+    {
+      "level": 24,
+      "move": "ancient-power"
+    },
+    {
+      "level": 25,
+      "move": "bind"
+    },
+    {
+      "level": 25,
+      "move": "energy-ball"
+    },
+    {
+      "level": 26,
+      "move": "mega-drain"
+    },
+    {
+      "level": 27,
+      "move": "absorb"
+    },
+    {
+      "level": 27,
+      "move": "growth"
+    },
+    {
+      "level": 27,
+      "move": "knock-off"
+    },
+    {
+      "level": 28,
+      "move": "bind"
+    },
+    {
+      "level": 28,
+      "move": "knock-off"
+    },
+    {
+      "level": 29,
+      "move": "vine-whip"
+    },
+    {
+      "level": 29,
+      "move": "absorb"
+    },
+    {
+      "level": 29,
+      "move": "stun-spore"
+    },
+    {
+      "level": 30,
+      "move": "stun-spore"
+    },
+    {
+      "level": 31,
+      "move": "mega-drain"
+    },
+    {
+      "level": 32,
+      "move": "poison-powder"
+    },
+    {
+      "level": 32,
+      "move": "giga-drain"
+    },
+    {
+      "level": 33,
+      "move": "ancient-power"
+    },
+    {
+      "level": 33,
+      "move": "knock-off"
+    },
+    {
+      "level": 33,
+      "move": "natural-gift"
+    },
+    {
+      "level": 34,
+      "move": "mega-drain"
+    },
+    {
+      "level": 34,
+      "move": "stun-spore"
+    },
+    {
+      "level": 34,
+      "move": "ancient-power"
+    },
+    {
+      "level": 36,
+      "move": "stun-spore"
+    },
+    {
+      "level": 36,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 36,
+      "move": "giga-drain"
+    },
+    {
+      "level": 36,
+      "move": "ancient-power"
+    },
+    {
+      "level": 36,
+      "move": "knock-off"
+    },
+    {
+      "level": 37,
+      "move": "stun-spore"
+    },
+    {
+      "level": 38,
+      "move": "ancient-power"
+    },
+    {
+      "level": 39,
+      "move": "leech-seed"
+    },
+    {
+      "level": 39,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 40,
+      "move": "slam"
+    },
+    {
+      "level": 40,
+      "move": "ancient-power"
+    },
+    {
+      "level": 40,
+      "move": "natural-gift"
+    },
+    {
+      "level": 41,
+      "move": "slam"
+    },
+    {
+      "level": 43,
+      "move": "slam"
+    },
+    {
+      "level": 43,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 44,
+      "move": "slam"
+    },
+    {
+      "level": 44,
+      "move": "tickle"
+    },
+    {
+      "level": 45,
+      "move": "slam"
+    },
+    {
+      "level": 46,
+      "move": "growth"
+    },
+    {
+      "level": 46,
+      "move": "tickle"
+    },
+    {
+      "level": 46,
+      "move": "wring-out"
+    },
+    {
+      "level": 47,
+      "move": "tickle"
+    },
+    {
+      "level": 48,
+      "move": "growth"
+    },
+    {
+      "level": 48,
+      "move": "power-whip"
+    },
+    {
+      "level": 48,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 49,
+      "move": "growth"
+    },
+    {
+      "level": 49,
+      "move": "amnesia"
+    },
+    {
+      "level": 49,
+      "move": "wring-out"
+    },
+    {
+      "level": 50,
+      "move": "wring-out"
+    },
+    {
+      "level": 50,
+      "move": "power-whip"
+    },
+    {
+      "level": 52,
+      "move": "ingrain"
+    },
+    {
+      "level": 53,
+      "move": "power-whip"
+    },
+    {
+      "level": 54,
+      "move": "power-whip"
+    },
+    {
+      "level": 56,
+      "move": "grassy-terrain"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 465,
+      "method": "move",
+      "condition": "ancient-power"
+    }
+  ],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll",
+    "leaf-guard"
+  ],
+  "hidden_ability": "regenerator",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0114.png",
+    "back": "res://assets/sprites/pokemon/back/0114.png",
+    "icon": "res://assets/sprites/pokemon/icon/0114.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0114.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0114.png"
+  }
+}

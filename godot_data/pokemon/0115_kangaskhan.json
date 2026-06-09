@@ -1,0 +1,290 @@
+{
+  "id": 115,
+  "name": "kangaskhan",
+  "name_fr": "Kangourex",
+  "genus_fr": "Pokémon Maternel",
+  "description_fr": "Il élève ses petits dans sa poche ventrale. Il attend d’être en lieu sûr pour les laisser jouer dehors.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 105,
+    "attack": 95,
+    "defense": 80,
+    "sp_attack": 40,
+    "sp_defense": 80,
+    "speed": 90
+  },
+  "height": 22,
+  "weight": 800,
+  "exp_yield": 172,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "comet-punch"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "rage"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "fake-out"
+    },
+    {
+      "level": 7,
+      "move": "leer"
+    },
+    {
+      "level": 7,
+      "move": "bite"
+    },
+    {
+      "level": 7,
+      "move": "fake-out"
+    },
+    {
+      "level": 8,
+      "move": "fake-out"
+    },
+    {
+      "level": 10,
+      "move": "tail-whip"
+    },
+    {
+      "level": 11,
+      "move": "tail-whip"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "tail-whip"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 16,
+      "move": "stomp"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 19,
+      "move": "mega-punch"
+    },
+    {
+      "level": 19,
+      "move": "tail-whip"
+    },
+    {
+      "level": 19,
+      "move": "fake-out"
+    },
+    {
+      "level": 19,
+      "move": "double-hit"
+    },
+    {
+      "level": 20,
+      "move": "focus-energy"
+    },
+    {
+      "level": 22,
+      "move": "rage"
+    },
+    {
+      "level": 24,
+      "move": "headbutt"
+    },
+    {
+      "level": 25,
+      "move": "mega-punch"
+    },
+    {
+      "level": 25,
+      "move": "dizzy-punch"
+    },
+    {
+      "level": 26,
+      "move": "bite"
+    },
+    {
+      "level": 28,
+      "move": "mega-punch"
+    },
+    {
+      "level": 28,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 31,
+      "move": "tail-whip"
+    },
+    {
+      "level": 31,
+      "move": "rage"
+    },
+    {
+      "level": 31,
+      "move": "crunch"
+    },
+    {
+      "level": 31,
+      "move": "chip-away"
+    },
+    {
+      "level": 32,
+      "move": "double-hit"
+    },
+    {
+      "level": 33,
+      "move": "dizzy-punch"
+    },
+    {
+      "level": 34,
+      "move": "dizzy-punch"
+    },
+    {
+      "level": 34,
+      "move": "endure"
+    },
+    {
+      "level": 36,
+      "move": "mega-punch"
+    },
+    {
+      "level": 36,
+      "move": "crunch"
+    },
+    {
+      "level": 37,
+      "move": "outrage"
+    },
+    {
+      "level": 37,
+      "move": "endure"
+    },
+    {
+      "level": 37,
+      "move": "crunch"
+    },
+    {
+      "level": 39,
+      "move": "crunch"
+    },
+    {
+      "level": 40,
+      "move": "endure"
+    },
+    {
+      "level": 41,
+      "move": "leer"
+    },
+    {
+      "level": 43,
+      "move": "dizzy-punch"
+    },
+    {
+      "level": 43,
+      "move": "endure"
+    },
+    {
+      "level": 43,
+      "move": "double-hit"
+    },
+    {
+      "level": 44,
+      "move": "reversal"
+    },
+    {
+      "level": 44,
+      "move": "outrage"
+    },
+    {
+      "level": 46,
+      "move": "dizzy-punch"
+    },
+    {
+      "level": 46,
+      "move": "outrage"
+    },
+    {
+      "level": 46,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 48,
+      "move": "outrage"
+    },
+    {
+      "level": 49,
+      "move": "reversal"
+    },
+    {
+      "level": 49,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 50,
+      "move": "reversal"
+    },
+    {
+      "level": 50,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 52,
+      "move": "last-resort"
+    },
+    {
+      "level": 55,
+      "move": "reversal"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster"
+  ],
+  "gender_ratio": 0.0,
+  "abilities": [
+    "early-bird",
+    "scrappy"
+  ],
+  "hidden_ability": "inner-focus",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0115.png",
+    "back": "res://assets/sprites/pokemon/back/0115.png",
+    "icon": "res://assets/sprites/pokemon/icon/0115.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0115.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0115.png"
+  }
+}

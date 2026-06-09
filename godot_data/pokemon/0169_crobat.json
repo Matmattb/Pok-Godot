@@ -1,0 +1,354 @@
+{
+  "id": 169,
+  "name": "crobat",
+  "name_fr": "Nostenfer",
+  "genus_fr": "Pokémon Chovsouris",
+  "description_fr": "La transformation de ses pattes en ailes a certes amélioré sa capacité à voler, mais pas à marcher.",
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 85,
+    "attack": 90,
+    "defense": 80,
+    "sp_attack": 70,
+    "sp_defense": 80,
+    "speed": 130
+  },
+  "height": 18,
+  "weight": 750,
+  "exp_yield": 241,
+  "exp_curve": "medium_fast",
+  "catch_rate": 90,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "cross-poison"
+    },
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "toxic"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "leech-life"
+    },
+    {
+      "level": 1,
+      "move": "mean-look"
+    },
+    {
+      "level": 1,
+      "move": "astonish"
+    },
+    {
+      "level": 1,
+      "move": "tailwind"
+    },
+    {
+      "level": 1,
+      "move": "cross-poison"
+    },
+    {
+      "level": 4,
+      "move": "supersonic"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "hypnosis"
+    },
+    {
+      "level": 6,
+      "move": "astonish"
+    },
+    {
+      "level": 7,
+      "move": "astonish"
+    },
+    {
+      "level": 8,
+      "move": "astonish"
+    },
+    {
+      "level": 9,
+      "move": "astonish"
+    },
+    {
+      "level": 11,
+      "move": "bite"
+    },
+    {
+      "level": 11,
+      "move": "supersonic"
+    },
+    {
+      "level": 11,
+      "move": "astonish"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "wing-attack"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "wing-attack"
+    },
+    {
+      "level": 15,
+      "move": "poison-fang"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "wing-attack"
+    },
+    {
+      "level": 17,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 18,
+      "move": "air-cutter"
+    },
+    {
+      "level": 19,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 19,
+      "move": "air-cutter"
+    },
+    {
+      "level": 20,
+      "move": "quick-guard"
+    },
+    {
+      "level": 21,
+      "move": "wing-attack"
+    },
+    {
+      "level": 21,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 24,
+      "move": "swift"
+    },
+    {
+      "level": 25,
+      "move": "cross-poison"
+    },
+    {
+      "level": 27,
+      "move": "poison-fang"
+    },
+    {
+      "level": 27,
+      "move": "air-cutter"
+    },
+    {
+      "level": 28,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 28,
+      "move": "air-cutter"
+    },
+    {
+      "level": 30,
+      "move": "wing-attack"
+    },
+    {
+      "level": 32,
+      "move": "mean-look"
+    },
+    {
+      "level": 33,
+      "move": "mean-look"
+    },
+    {
+      "level": 33,
+      "move": "acrobatics"
+    },
+    {
+      "level": 34,
+      "move": "bite"
+    },
+    {
+      "level": 34,
+      "move": "air-slash"
+    },
+    {
+      "level": 35,
+      "move": "leech-life"
+    },
+    {
+      "level": 35,
+      "move": "air-cutter"
+    },
+    {
+      "level": 35,
+      "move": "acrobatics"
+    },
+    {
+      "level": 38,
+      "move": "mean-look"
+    },
+    {
+      "level": 39,
+      "move": "poison-fang"
+    },
+    {
+      "level": 39,
+      "move": "acrobatics"
+    },
+    {
+      "level": 40,
+      "move": "haze"
+    },
+    {
+      "level": 41,
+      "move": "haze"
+    },
+    {
+      "level": 42,
+      "move": "mean-look"
+    },
+    {
+      "level": 42,
+      "move": "poison-fang"
+    },
+    {
+      "level": 43,
+      "move": "leech-life"
+    },
+    {
+      "level": 43,
+      "move": "venoshock"
+    },
+    {
+      "level": 45,
+      "move": "haze"
+    },
+    {
+      "level": 45,
+      "move": "poison-fang"
+    },
+    {
+      "level": 47,
+      "move": "haze"
+    },
+    {
+      "level": 48,
+      "move": "air-slash"
+    },
+    {
+      "level": 48,
+      "move": "venoshock"
+    },
+    {
+      "level": 49,
+      "move": "poison-fang"
+    },
+    {
+      "level": 51,
+      "move": "haze"
+    },
+    {
+      "level": 51,
+      "move": "air-slash"
+    },
+    {
+      "level": 51,
+      "move": "quick-guard"
+    },
+    {
+      "level": 52,
+      "move": "air-slash"
+    },
+    {
+      "level": 55,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 55,
+      "move": "haze"
+    },
+    {
+      "level": 56,
+      "move": "haze"
+    },
+    {
+      "level": 57,
+      "move": "air-slash"
+    },
+    {
+      "level": 62,
+      "move": "air-slash"
+    },
+    {
+      "level": 69,
+      "move": "leech-life"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "inner-focus"
+  ],
+  "hidden_ability": "infiltrator",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0169.png",
+    "back": "res://assets/sprites/pokemon/back/0169.png",
+    "icon": "res://assets/sprites/pokemon/icon/0169.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0169.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0169.png"
+  }
+}

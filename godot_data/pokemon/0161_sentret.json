@@ -1,0 +1,168 @@
+{
+  "id": 161,
+  "name": "sentret",
+  "name_fr": "Fouinette",
+  "genus_fr": "Pokémon Espion",
+  "description_fr": "Ce Pokémon très nerveux prend appui sur sa queue pour observer ses alentours.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 35,
+    "attack": 46,
+    "defense": 34,
+    "sp_attack": 35,
+    "sp_defense": 45,
+    "speed": 20
+  },
+  "height": 8,
+  "weight": 60,
+  "exp_yield": 43,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "foresight"
+    },
+    {
+      "level": 4,
+      "move": "defense-curl"
+    },
+    {
+      "level": 5,
+      "move": "defense-curl"
+    },
+    {
+      "level": 7,
+      "move": "quick-attack"
+    },
+    {
+      "level": 11,
+      "move": "quick-attack"
+    },
+    {
+      "level": 12,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 13,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 16,
+      "move": "helping-hand"
+    },
+    {
+      "level": 17,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 17,
+      "move": "helping-hand"
+    },
+    {
+      "level": 19,
+      "move": "follow-me"
+    },
+    {
+      "level": 24,
+      "move": "slam"
+    },
+    {
+      "level": 25,
+      "move": "slam"
+    },
+    {
+      "level": 28,
+      "move": "rest"
+    },
+    {
+      "level": 31,
+      "move": "follow-me"
+    },
+    {
+      "level": 31,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 33,
+      "move": "rest"
+    },
+    {
+      "level": 36,
+      "move": "amnesia"
+    },
+    {
+      "level": 39,
+      "move": "baton-pass"
+    },
+    {
+      "level": 40,
+      "move": "rest"
+    },
+    {
+      "level": 41,
+      "move": "amnesia"
+    },
+    {
+      "level": 42,
+      "move": "double-edge"
+    },
+    {
+      "level": 42,
+      "move": "reversal"
+    },
+    {
+      "level": 42,
+      "move": "me-first"
+    },
+    {
+      "level": 47,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 49,
+      "move": "amnesia"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 162,
+      "method": "level",
+      "condition": 15
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "run-away",
+    "keen-eye"
+  ],
+  "hidden_ability": "frisk",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0161.png",
+    "back": "res://assets/sprites/pokemon/back/0161.png",
+    "icon": "res://assets/sprites/pokemon/icon/0161.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0161.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0161.png"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": 24,
+  "name": "arbok",
+  "name_fr": "Arbok",
+  "genus_fr": "Pokémon Cobra",
+  "description_fr": "Il utilise la marque sur son ventre pour intimider l’ennemi. Il étouffe l’ennemi pétrifié par la peur.",
+  "types": [
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 95,
+    "defense": 69,
+    "sp_attack": 65,
+    "sp_defense": 79,
+    "speed": 80
+  },
+  "height": 35,
+  "weight": 650,
+  "exp_yield": 157,
+  "exp_curve": "medium_fast",
+  "catch_rate": 90,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "crunch"
+    },
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 1,
+      "move": "crunch"
+    },
+    {
+      "level": 1,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 1,
+      "move": "thunder-fang"
+    },
+    {
+      "level": 1,
+      "move": "ice-fang"
+    },
+    {
+      "level": 1,
+      "move": "fire-fang"
+    },
+    {
+      "level": 4,
+      "move": "poison-sting"
+    },
+    {
+      "level": 4,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "poison-sting"
+    },
+    {
+      "level": 9,
+      "move": "poison-sting"
+    },
+    {
+      "level": 9,
+      "move": "bite"
+    },
+    {
+      "level": 9,
+      "move": "acid"
+    },
+    {
+      "level": 10,
+      "move": "poison-sting"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 12,
+      "move": "glare"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "bite"
+    },
+    {
+      "level": 16,
+      "move": "haze"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "screech"
+    },
+    {
+      "level": 20,
+      "move": "acid"
+    },
+    {
+      "level": 20,
+      "move": "glare"
+    },
+    {
+      "level": 22,
+      "move": "crunch"
+    },
+    {
+      "level": 25,
+      "move": "glare"
+    },
+    {
+      "level": 27,
+      "move": "glare"
+    },
+    {
+      "level": 27,
+      "move": "stockpile"
+    },
+    {
+      "level": 27,
+      "move": "spit-up"
+    },
+    {
+      "level": 27,
+      "move": "swallow"
+    },
+    {
+      "level": 28,
+      "move": "screech"
+    },
+    {
+      "level": 28,
+      "move": "stockpile"
+    },
+    {
+      "level": 28,
+      "move": "spit-up"
+    },
+    {
+      "level": 28,
+      "move": "swallow"
+    },
+    {
+      "level": 28,
+      "move": "poison-jab"
+    },
+    {
+      "level": 32,
+      "move": "acid-spray"
+    },
+    {
+      "level": 33,
+      "move": "screech"
+    },
+    {
+      "level": 34,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 36,
+      "move": "slam"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 38,
+      "move": "acid"
+    },
+    {
+      "level": 39,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 39,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 42,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 43,
+      "move": "acid"
+    },
+    {
+      "level": 44,
+      "move": "screech"
+    },
+    {
+      "level": 44,
+      "move": "gastro-acid"
+    },
+    {
+      "level": 46,
+      "move": "stockpile"
+    },
+    {
+      "level": 46,
+      "move": "spit-up"
+    },
+    {
+      "level": 46,
+      "move": "swallow"
+    },
+    {
+      "level": 47,
+      "move": "acid"
+    },
+    {
+      "level": 48,
+      "move": "haze"
+    },
+    {
+      "level": 48,
+      "move": "belch"
+    },
+    {
+      "level": 51,
+      "move": "haze"
+    },
+    {
+      "level": 52,
+      "move": "toxic"
+    },
+    {
+      "level": 56,
+      "move": "haze"
+    },
+    {
+      "level": 56,
+      "move": "gunk-shot"
+    },
+    {
+      "level": 56,
+      "move": "coil"
+    },
+    {
+      "level": 63,
+      "move": "gunk-shot"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground",
+    "dragon"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "intimidate",
+    "shed-skin"
+  ],
+  "hidden_ability": "unnerve",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0024.png",
+    "back": "res://assets/sprites/pokemon/back/0024.png",
+    "icon": "res://assets/sprites/pokemon/icon/0024.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0024.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0024.png"
+  }
+}

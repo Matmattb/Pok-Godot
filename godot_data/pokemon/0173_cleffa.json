@@ -1,0 +1,152 @@
+{
+  "id": 173,
+  "name": "cleffa",
+  "name_fr": "Mélo",
+  "genus_fr": "Pokémon Étoile",
+  "description_fr": "On dit qu’il se déplace à dos d’étoile filante. Il se montre souvent quand on en voit.",
+  "types": [
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 25,
+    "defense": 28,
+    "sp_attack": 45,
+    "sp_defense": 55,
+    "speed": 15
+  },
+  "height": 3,
+  "weight": 30,
+  "exp_yield": 44,
+  "exp_curve": "fast",
+  "catch_rate": 150,
+  "base_happiness": 140,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 4,
+      "move": "sing"
+    },
+    {
+      "level": 4,
+      "move": "encore"
+    },
+    {
+      "level": 5,
+      "move": "fairy-wind"
+    },
+    {
+      "level": 7,
+      "move": "sing"
+    },
+    {
+      "level": 8,
+      "move": "sing"
+    },
+    {
+      "level": 8,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 10,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 12,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 13,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 13,
+      "move": "copycat"
+    },
+    {
+      "level": 15,
+      "move": "draining-kiss"
+    },
+    {
+      "level": 16,
+      "move": "encore"
+    },
+    {
+      "level": 16,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 17,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 20,
+      "move": "charm"
+    },
+    {
+      "level": 21,
+      "move": "calm-mind"
+    },
+    {
+      "level": 29,
+      "move": "psychic"
+    },
+    {
+      "level": 37,
+      "move": "moonblast"
+    },
+    {
+      "level": 47,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 35,
+      "method": "happiness",
+      "condition": 160
+    }
+  ],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "cute-charm",
+    "magic-guard"
+  ],
+  "hidden_ability": "friend-guard",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0173.png",
+    "back": "res://assets/sprites/pokemon/back/0173.png",
+    "icon": "res://assets/sprites/pokemon/icon/0173.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0173.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0173.png"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": 91,
+  "name": "cloyster",
+  "name_fr": "Crustabri",
+  "genus_fr": "Pokémon Bivalve",
+  "description_fr": "Il se défend en fermant sa coquille et projette des piquants qui repoussent ses agresseurs.",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 95,
+    "defense": 180,
+    "sp_attack": 85,
+    "sp_defense": 45,
+    "speed": 70
+  },
+  "height": 15,
+  "weight": 1325,
+  "exp_yield": 184,
+  "exp_curve": "slow",
+  "catch_rate": 60,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 0,
+      "move": "icicle-spear"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "twineedle"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 1,
+      "move": "ice-beam"
+    },
+    {
+      "level": 1,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 1,
+      "move": "barrier"
+    },
+    {
+      "level": 1,
+      "move": "clamp"
+    },
+    {
+      "level": 1,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 1,
+      "move": "protect"
+    },
+    {
+      "level": 1,
+      "move": "spikes"
+    },
+    {
+      "level": 1,
+      "move": "whirlpool"
+    },
+    {
+      "level": 1,
+      "move": "icicle-spear"
+    },
+    {
+      "level": 1,
+      "move": "iron-defense"
+    },
+    {
+      "level": 1,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 1,
+      "move": "ice-shard"
+    },
+    {
+      "level": 1,
+      "move": "shell-smash"
+    },
+    {
+      "level": 1,
+      "move": "razor-shell"
+    },
+    {
+      "level": 1,
+      "move": "icicle-crash"
+    },
+    {
+      "level": 5,
+      "move": "razor-shell"
+    },
+    {
+      "level": 13,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 28,
+      "move": "spikes"
+    },
+    {
+      "level": 33,
+      "move": "spikes"
+    },
+    {
+      "level": 36,
+      "move": "spikes"
+    },
+    {
+      "level": 40,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 41,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 43,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 50,
+      "move": "spike-cannon"
+    },
+    {
+      "level": 50,
+      "move": "icicle-crash"
+    },
+    {
+      "level": 52,
+      "move": "icicle-crash"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water3"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "shell-armor",
+    "skill-link"
+  ],
+  "hidden_ability": "overcoat",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0091.png",
+    "back": "res://assets/sprites/pokemon/back/0091.png",
+    "icon": "res://assets/sprites/pokemon/icon/0091.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0091.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0091.png"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "id": 200,
+  "name": "misdreavus",
+  "name_fr": "Feuforêve",
+  "genus_fr": "Pokémon Strident",
+  "description_fr": "Il fait peur aux aventuriers en pleine nuit et se nourrit de leur frayeur.",
+  "types": [
+    "ghost"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 60,
+    "defense": 60,
+    "sp_attack": 85,
+    "sp_defense": 85,
+    "speed": 85
+  },
+  "height": 7,
+  "weight": 10,
+  "exp_yield": 87,
+  "exp_curve": "fast",
+  "catch_rate": 45,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "confusion"
+    },
+    {
+      "level": 1,
+      "move": "psywave"
+    },
+    {
+      "level": 1,
+      "move": "shadow-sneak"
+    },
+    {
+      "level": 5,
+      "move": "spite"
+    },
+    {
+      "level": 6,
+      "move": "confusion"
+    },
+    {
+      "level": 6,
+      "move": "spite"
+    },
+    {
+      "level": 10,
+      "move": "astonish"
+    },
+    {
+      "level": 11,
+      "move": "hypnosis"
+    },
+    {
+      "level": 11,
+      "move": "astonish"
+    },
+    {
+      "level": 12,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 14,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 17,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 18,
+      "move": "hex"
+    },
+    {
+      "level": 19,
+      "move": "mean-look"
+    },
+    {
+      "level": 23,
+      "move": "psybeam"
+    },
+    {
+      "level": 23,
+      "move": "mean-look"
+    },
+    {
+      "level": 23,
+      "move": "hex"
+    },
+    {
+      "level": 25,
+      "move": "extrasensory"
+    },
+    {
+      "level": 27,
+      "move": "psybeam"
+    },
+    {
+      "level": 28,
+      "move": "psybeam"
+    },
+    {
+      "level": 28,
+      "move": "pain-split"
+    },
+    {
+      "level": 30,
+      "move": "psybeam"
+    },
+    {
+      "level": 32,
+      "move": "pain-split"
+    },
+    {
+      "level": 32,
+      "move": "payback"
+    },
+    {
+      "level": 34,
+      "move": "power-gem"
+    },
+    {
+      "level": 36,
+      "move": "pain-split"
+    },
+    {
+      "level": 37,
+      "move": "pain-split"
+    },
+    {
+      "level": 37,
+      "move": "shadow-ball"
+    },
+    {
+      "level": 37,
+      "move": "payback"
+    },
+    {
+      "level": 41,
+      "move": "perish-song"
+    },
+    {
+      "level": 41,
+      "move": "shadow-ball"
+    },
+    {
+      "level": 43,
+      "move": "shadow-ball"
+    },
+    {
+      "level": 45,
+      "move": "perish-song"
+    },
+    {
+      "level": 46,
+      "move": "perish-song"
+    },
+    {
+      "level": 46,
+      "move": "grudge"
+    },
+    {
+      "level": 50,
+      "move": "grudge"
+    },
+    {
+      "level": 50,
+      "move": "power-gem"
+    },
+    {
+      "level": 53,
+      "move": "grudge"
+    },
+    {
+      "level": 55,
+      "move": "power-gem"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 429,
+      "method": "item",
+      "condition": "dusk-stone"
+    }
+  ],
+  "egg_groups": [
+    "indeterminate"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "levitate"
+  ],
+  "hidden_ability": null,
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0200.png",
+    "back": "res://assets/sprites/pokemon/back/0200.png",
+    "icon": "res://assets/sprites/pokemon/icon/0200.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0200.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0200.png"
+  }
+}

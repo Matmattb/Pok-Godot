@@ -1,0 +1,251 @@
+{
+  "id": 229,
+  "name": "houndoom",
+  "name_fr": "Démolosse",
+  "genus_fr": "Pokémon Sombre",
+  "description_fr": "En colère, il crache des flammes contenant une toxine qui peut causer des dégâts irréversibles.",
+  "types": [
+    "dark",
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 75,
+    "attack": 90,
+    "defense": 50,
+    "sp_attack": 110,
+    "sp_defense": 80,
+    "speed": 95
+  },
+  "height": 14,
+  "weight": 350,
+  "exp_yield": 175,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 1,
+      "move": "howl"
+    },
+    {
+      "level": 1,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 1,
+      "move": "thunder-fang"
+    },
+    {
+      "level": 1,
+      "move": "inferno"
+    },
+    {
+      "level": 4,
+      "move": "howl"
+    },
+    {
+      "level": 7,
+      "move": "roar"
+    },
+    {
+      "level": 7,
+      "move": "howl"
+    },
+    {
+      "level": 8,
+      "move": "smog"
+    },
+    {
+      "level": 9,
+      "move": "smog"
+    },
+    {
+      "level": 13,
+      "move": "roar"
+    },
+    {
+      "level": 13,
+      "move": "smog"
+    },
+    {
+      "level": 14,
+      "move": "roar"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 19,
+      "move": "roar"
+    },
+    {
+      "level": 20,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "taunt"
+    },
+    {
+      "level": 20,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 20,
+      "move": "incinerate"
+    },
+    {
+      "level": 22,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 26,
+      "move": "beat-up"
+    },
+    {
+      "level": 27,
+      "move": "bite"
+    },
+    {
+      "level": 28,
+      "move": "beat-up"
+    },
+    {
+      "level": 30,
+      "move": "feint-attack"
+    },
+    {
+      "level": 30,
+      "move": "fire-fang"
+    },
+    {
+      "level": 32,
+      "move": "fire-fang"
+    },
+    {
+      "level": 35,
+      "move": "feint-attack"
+    },
+    {
+      "level": 35,
+      "move": "torment"
+    },
+    {
+      "level": 35,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 35,
+      "move": "payback"
+    },
+    {
+      "level": 38,
+      "move": "feint-attack"
+    },
+    {
+      "level": 41,
+      "move": "flamethrower"
+    },
+    {
+      "level": 41,
+      "move": "embargo"
+    },
+    {
+      "level": 41,
+      "move": "flame-charge"
+    },
+    {
+      "level": 41,
+      "move": "comeuppance"
+    },
+    {
+      "level": 43,
+      "move": "feint-attack"
+    },
+    {
+      "level": 44,
+      "move": "embargo"
+    },
+    {
+      "level": 45,
+      "move": "foul-play"
+    },
+    {
+      "level": 48,
+      "move": "flamethrower"
+    },
+    {
+      "level": 50,
+      "move": "flamethrower"
+    },
+    {
+      "level": 51,
+      "move": "flamethrower"
+    },
+    {
+      "level": 52,
+      "move": "crunch"
+    },
+    {
+      "level": 54,
+      "move": "crunch"
+    },
+    {
+      "level": 56,
+      "move": "crunch"
+    },
+    {
+      "level": 59,
+      "move": "crunch"
+    },
+    {
+      "level": 60,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 62,
+      "move": "inferno"
+    },
+    {
+      "level": 65,
+      "move": "inferno"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "early-bird",
+    "flash-fire"
+  ],
+  "hidden_ability": "unnerve",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0229.png",
+    "back": "res://assets/sprites/pokemon/back/0229.png",
+    "icon": "res://assets/sprites/pokemon/icon/0229.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0229.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0229.png"
+  }
+}

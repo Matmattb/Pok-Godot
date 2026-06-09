@@ -1,0 +1,328 @@
+{
+  "id": 100,
+  "name": "voltorb",
+  "name_fr": "Voltorbe",
+  "genus_fr": "Pokémon Balle",
+  "description_fr": "Il ressemble à une Poké Ball. Ce Pokémon dangereux peut exploser ou s’électrifier au toucher.",
+  "types": [
+    "electric"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 30,
+    "defense": 50,
+    "sp_attack": 55,
+    "sp_defense": 55,
+    "speed": 100
+  },
+  "height": 5,
+  "weight": 104,
+  "exp_yield": 66,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "charge"
+    },
+    {
+      "level": 3,
+      "move": "light-screen"
+    },
+    {
+      "level": 4,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 4,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 5,
+      "move": "tackle"
+    },
+    {
+      "level": 6,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 6,
+      "move": "eerie-impulse"
+    },
+    {
+      "level": 8,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 8,
+      "move": "screech"
+    },
+    {
+      "level": 9,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 9,
+      "move": "screech"
+    },
+    {
+      "level": 9,
+      "move": "spark"
+    },
+    {
+      "level": 10,
+      "move": "eerie-impulse"
+    },
+    {
+      "level": 11,
+      "move": "rollout"
+    },
+    {
+      "level": 12,
+      "move": "spark"
+    },
+    {
+      "level": 13,
+      "move": "screech"
+    },
+    {
+      "level": 14,
+      "move": "swift"
+    },
+    {
+      "level": 15,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 15,
+      "move": "rollout"
+    },
+    {
+      "level": 16,
+      "move": "charge-beam"
+    },
+    {
+      "level": 17,
+      "move": "sonic-boom"
+    },
+    {
+      "level": 19,
+      "move": "screech"
+    },
+    {
+      "level": 19,
+      "move": "self-destruct"
+    },
+    {
+      "level": 20,
+      "move": "swift"
+    },
+    {
+      "level": 21,
+      "move": "spark"
+    },
+    {
+      "level": 22,
+      "move": "light-screen"
+    },
+    {
+      "level": 22,
+      "move": "self-destruct"
+    },
+    {
+      "level": 22,
+      "move": "charge-beam"
+    },
+    {
+      "level": 22,
+      "move": "electro-ball"
+    },
+    {
+      "level": 23,
+      "move": "self-destruct"
+    },
+    {
+      "level": 24,
+      "move": "screech"
+    },
+    {
+      "level": 26,
+      "move": "light-screen"
+    },
+    {
+      "level": 26,
+      "move": "self-destruct"
+    },
+    {
+      "level": 26,
+      "move": "charge-beam"
+    },
+    {
+      "level": 27,
+      "move": "self-destruct"
+    },
+    {
+      "level": 29,
+      "move": "light-screen"
+    },
+    {
+      "level": 29,
+      "move": "self-destruct"
+    },
+    {
+      "level": 29,
+      "move": "rollout"
+    },
+    {
+      "level": 29,
+      "move": "electro-ball"
+    },
+    {
+      "level": 31,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 32,
+      "move": "rollout"
+    },
+    {
+      "level": 33,
+      "move": "light-screen"
+    },
+    {
+      "level": 33,
+      "move": "self-destruct"
+    },
+    {
+      "level": 33,
+      "move": "swift"
+    },
+    {
+      "level": 34,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 36,
+      "move": "swift"
+    },
+    {
+      "level": 36,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 37,
+      "move": "light-screen"
+    },
+    {
+      "level": 37,
+      "move": "swift"
+    },
+    {
+      "level": 37,
+      "move": "discharge"
+    },
+    {
+      "level": 38,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 39,
+      "move": "explosion"
+    },
+    {
+      "level": 40,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 40,
+      "move": "magnet-rise"
+    },
+    {
+      "level": 41,
+      "move": "explosion"
+    },
+    {
+      "level": 41,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 42,
+      "move": "swift"
+    },
+    {
+      "level": 43,
+      "move": "explosion"
+    },
+    {
+      "level": 43,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 45,
+      "move": "explosion"
+    },
+    {
+      "level": 46,
+      "move": "explosion"
+    },
+    {
+      "level": 46,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 47,
+      "move": "explosion"
+    },
+    {
+      "level": 47,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 48,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 49,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 50,
+      "move": "mirror-coat"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 101,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "mineral"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "soundproof",
+    "static"
+  ],
+  "hidden_ability": "aftermath",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0100.png",
+    "back": "res://assets/sprites/pokemon/back/0100.png",
+    "icon": "res://assets/sprites/pokemon/icon/0100.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0100.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0100.png"
+  }
+}

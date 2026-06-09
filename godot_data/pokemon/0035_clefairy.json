@@ -1,0 +1,452 @@
+{
+  "id": 35,
+  "name": "clefairy",
+  "name_fr": "Mélofée",
+  "genus_fr": "Pokémon Fée",
+  "description_fr": "On dit que ceux qui voient danser un groupe de Mélofée sous la pleine lune connaîtront un grand bonheur.",
+  "types": [
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 70,
+    "attack": 45,
+    "defense": 48,
+    "sp_attack": 60,
+    "sp_defense": 65,
+    "speed": 35
+  },
+  "height": 6,
+  "weight": 75,
+  "exp_yield": 113,
+  "exp_curve": "fast",
+  "catch_rate": 150,
+  "base_happiness": 140,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "encore"
+    },
+    {
+      "level": 1,
+      "move": "healing-wish"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "after-you"
+    },
+    {
+      "level": 1,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 1,
+      "move": "spotlight"
+    },
+    {
+      "level": 4,
+      "move": "defense-curl"
+    },
+    {
+      "level": 4,
+      "move": "encore"
+    },
+    {
+      "level": 4,
+      "move": "stored-power"
+    },
+    {
+      "level": 5,
+      "move": "encore"
+    },
+    {
+      "level": 5,
+      "move": "fairy-wind"
+    },
+    {
+      "level": 6,
+      "move": "sing"
+    },
+    {
+      "level": 7,
+      "move": "sing"
+    },
+    {
+      "level": 8,
+      "move": "sing"
+    },
+    {
+      "level": 8,
+      "move": "minimize"
+    },
+    {
+      "level": 8,
+      "move": "encore"
+    },
+    {
+      "level": 9,
+      "move": "sing"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 10,
+      "move": "double-slap"
+    },
+    {
+      "level": 10,
+      "move": "minimize"
+    },
+    {
+      "level": 12,
+      "move": "double-slap"
+    },
+    {
+      "level": 12,
+      "move": "after-you"
+    },
+    {
+      "level": 13,
+      "move": "double-slap"
+    },
+    {
+      "level": 13,
+      "move": "sing"
+    },
+    {
+      "level": 13,
+      "move": "defense-curl"
+    },
+    {
+      "level": 15,
+      "move": "draining-kiss"
+    },
+    {
+      "level": 16,
+      "move": "amnesia"
+    },
+    {
+      "level": 16,
+      "move": "follow-me"
+    },
+    {
+      "level": 16,
+      "move": "life-dew"
+    },
+    {
+      "level": 17,
+      "move": "follow-me"
+    },
+    {
+      "level": 18,
+      "move": "double-slap"
+    },
+    {
+      "level": 18,
+      "move": "metronome"
+    },
+    {
+      "level": 19,
+      "move": "minimize"
+    },
+    {
+      "level": 19,
+      "move": "bestow"
+    },
+    {
+      "level": 20,
+      "move": "metronome"
+    },
+    {
+      "level": 21,
+      "move": "minimize"
+    },
+    {
+      "level": 21,
+      "move": "calm-mind"
+    },
+    {
+      "level": 22,
+      "move": "encore"
+    },
+    {
+      "level": 22,
+      "move": "wake-up-slap"
+    },
+    {
+      "level": 24,
+      "move": "body-slam"
+    },
+    {
+      "level": 24,
+      "move": "minimize"
+    },
+    {
+      "level": 24,
+      "move": "moonlight"
+    },
+    {
+      "level": 25,
+      "move": "minimize"
+    },
+    {
+      "level": 25,
+      "move": "defense-curl"
+    },
+    {
+      "level": 25,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 25,
+      "move": "bestow"
+    },
+    {
+      "level": 26,
+      "move": "defense-curl"
+    },
+    {
+      "level": 28,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 28,
+      "move": "gravity"
+    },
+    {
+      "level": 28,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 28,
+      "move": "stored-power"
+    },
+    {
+      "level": 28,
+      "move": "moonblast"
+    },
+    {
+      "level": 29,
+      "move": "psychic"
+    },
+    {
+      "level": 29,
+      "move": "metronome"
+    },
+    {
+      "level": 31,
+      "move": "metronome"
+    },
+    {
+      "level": 31,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 32,
+      "move": "meteor-mash"
+    },
+    {
+      "level": 33,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 34,
+      "move": "metronome"
+    },
+    {
+      "level": 34,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 34,
+      "move": "gravity"
+    },
+    {
+      "level": 36,
+      "move": "follow-me"
+    },
+    {
+      "level": 37,
+      "move": "moonlight"
+    },
+    {
+      "level": 37,
+      "move": "gravity"
+    },
+    {
+      "level": 37,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 37,
+      "move": "moonblast"
+    },
+    {
+      "level": 39,
+      "move": "defense-curl"
+    },
+    {
+      "level": 40,
+      "move": "body-slam"
+    },
+    {
+      "level": 40,
+      "move": "light-screen"
+    },
+    {
+      "level": 40,
+      "move": "moonlight"
+    },
+    {
+      "level": 40,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 41,
+      "move": "light-screen"
+    },
+    {
+      "level": 43,
+      "move": "moonlight"
+    },
+    {
+      "level": 43,
+      "move": "meteor-mash"
+    },
+    {
+      "level": 43,
+      "move": "stored-power"
+    },
+    {
+      "level": 44,
+      "move": "moonblast"
+    },
+    {
+      "level": 45,
+      "move": "meteor-mash"
+    },
+    {
+      "level": 46,
+      "move": "light-screen"
+    },
+    {
+      "level": 46,
+      "move": "healing-wish"
+    },
+    {
+      "level": 46,
+      "move": "moonblast"
+    },
+    {
+      "level": 47,
+      "move": "double-edge"
+    },
+    {
+      "level": 48,
+      "move": "light-screen"
+    },
+    {
+      "level": 48,
+      "move": "healing-wish"
+    },
+    {
+      "level": 49,
+      "move": "gravity"
+    },
+    {
+      "level": 49,
+      "move": "healing-wish"
+    },
+    {
+      "level": 50,
+      "move": "meteor-mash"
+    },
+    {
+      "level": 52,
+      "move": "meteor-mash"
+    },
+    {
+      "level": 52,
+      "move": "after-you"
+    },
+    {
+      "level": 53,
+      "move": "light-screen"
+    },
+    {
+      "level": 55,
+      "move": "meteor-mash"
+    },
+    {
+      "level": 55,
+      "move": "healing-wish"
+    },
+    {
+      "level": 58,
+      "move": "after-you"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 36,
+      "method": "item",
+      "condition": "moon-stone"
+    }
+  ],
+  "egg_groups": [
+    "fairy"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "cute-charm",
+    "magic-guard"
+  ],
+  "hidden_ability": "friend-guard",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0035.png",
+    "back": "res://assets/sprites/pokemon/back/0035.png",
+    "icon": "res://assets/sprites/pokemon/icon/0035.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0035.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0035.png"
+  }
+}

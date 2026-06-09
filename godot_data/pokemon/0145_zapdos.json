@@ -1,0 +1,274 @@
+{
+  "id": 145,
+  "name": "zapdos",
+  "name_fr": "Électhor",
+  "genus_fr": "Pokémon Électrique",
+  "description_fr": "Un Pokémon Oiseau légendaire dont on dit qu’il vit dans les nuages d’orage. Il contrôle la foudre.",
+  "types": [
+    "electric",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 90,
+    "defense": 85,
+    "sp_attack": 125,
+    "sp_defense": 90,
+    "speed": 100
+  },
+  "height": 16,
+  "weight": 526,
+  "exp_yield": 261,
+  "exp_curve": "slow",
+  "catch_rate": 3,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "drill-peck"
+    },
+    {
+      "level": 1,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 1,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 1,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 1,
+      "move": "roost"
+    },
+    {
+      "level": 5,
+      "move": "thunder-shock"
+    },
+    {
+      "level": 8,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "light-screen"
+    },
+    {
+      "level": 13,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 15,
+      "move": "detect"
+    },
+    {
+      "level": 15,
+      "move": "pluck"
+    },
+    {
+      "level": 16,
+      "move": "leer"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 22,
+      "move": "pluck"
+    },
+    {
+      "level": 24,
+      "move": "drill-peck"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 25,
+      "move": "ancient-power"
+    },
+    {
+      "level": 29,
+      "move": "ancient-power"
+    },
+    {
+      "level": 30,
+      "move": "charge"
+    },
+    {
+      "level": 32,
+      "move": "thunderbolt"
+    },
+    {
+      "level": 35,
+      "move": "drill-peck"
+    },
+    {
+      "level": 36,
+      "move": "charge"
+    },
+    {
+      "level": 37,
+      "move": "detect"
+    },
+    {
+      "level": 40,
+      "move": "agility"
+    },
+    {
+      "level": 40,
+      "move": "roost"
+    },
+    {
+      "level": 43,
+      "move": "agility"
+    },
+    {
+      "level": 45,
+      "move": "discharge"
+    },
+    {
+      "level": 48,
+      "move": "light-screen"
+    },
+    {
+      "level": 49,
+      "move": "drill-peck"
+    },
+    {
+      "level": 50,
+      "move": "rain-dance"
+    },
+    {
+      "level": 50,
+      "move": "discharge"
+    },
+    {
+      "level": 51,
+      "move": "thunder"
+    },
+    {
+      "level": 55,
+      "move": "thunder"
+    },
+    {
+      "level": 55,
+      "move": "agility"
+    },
+    {
+      "level": 56,
+      "move": "roost"
+    },
+    {
+      "level": 57,
+      "move": "rain-dance"
+    },
+    {
+      "level": 57,
+      "move": "roost"
+    },
+    {
+      "level": 60,
+      "move": "light-screen"
+    },
+    {
+      "level": 60,
+      "move": "detect"
+    },
+    {
+      "level": 61,
+      "move": "light-screen"
+    },
+    {
+      "level": 61,
+      "move": "charge"
+    },
+    {
+      "level": 64,
+      "move": "thunder"
+    },
+    {
+      "level": 64,
+      "move": "light-screen"
+    },
+    {
+      "level": 65,
+      "move": "magnetic-flux"
+    },
+    {
+      "level": 70,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 71,
+      "move": "drill-peck"
+    },
+    {
+      "level": 72,
+      "move": "sky-attack"
+    },
+    {
+      "level": 73,
+      "move": "thunder"
+    },
+    {
+      "level": 73,
+      "move": "light-screen"
+    },
+    {
+      "level": 78,
+      "move": "thunder"
+    },
+    {
+      "level": 85,
+      "move": "thunder"
+    },
+    {
+      "level": 85,
+      "move": "rain-dance"
+    },
+    {
+      "level": 85,
+      "move": "roost"
+    },
+    {
+      "level": 92,
+      "move": "zap-cannon"
+    },
+    {
+      "level": 92,
+      "move": "magnetic-flux"
+    },
+    {
+      "level": 99,
+      "move": "zap-cannon"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "pressure"
+  ],
+  "hidden_ability": "static",
+  "is_legendary": true,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0145.png",
+    "back": "res://assets/sprites/pokemon/back/0145.png",
+    "icon": "res://assets/sprites/pokemon/icon/0145.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0145.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0145.png"
+  }
+}

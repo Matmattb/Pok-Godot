@@ -1,0 +1,324 @@
+{
+  "id": 56,
+  "name": "mankey",
+  "name_fr": "Férosinge",
+  "genus_fr": "Pokémon Porsinge",
+  "description_fr": "Ils vivent en colonies sylvestres. Quand un Férosinge s’énerve, toute la colonie suit son exemple.",
+  "types": [
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 80,
+    "defense": 35,
+    "sp_attack": 35,
+    "sp_defense": 45,
+    "speed": 70
+  },
+  "height": 5,
+  "weight": 280,
+  "exp_yield": 61,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "low-kick"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 5,
+      "move": "focus-energy"
+    },
+    {
+      "level": 5,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 6,
+      "move": "low-kick"
+    },
+    {
+      "level": 8,
+      "move": "karate-chop"
+    },
+    {
+      "level": 8,
+      "move": "low-kick"
+    },
+    {
+      "level": 8,
+      "move": "mud-slap"
+    },
+    {
+      "level": 8,
+      "move": "taunt"
+    },
+    {
+      "level": 9,
+      "move": "low-kick"
+    },
+    {
+      "level": 9,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 11,
+      "move": "karate-chop"
+    },
+    {
+      "level": 12,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 12,
+      "move": "pursuit"
+    },
+    {
+      "level": 13,
+      "move": "karate-chop"
+    },
+    {
+      "level": 15,
+      "move": "karate-chop"
+    },
+    {
+      "level": 15,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 15,
+      "move": "retaliate"
+    },
+    {
+      "level": 16,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 17,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 17,
+      "move": "swagger"
+    },
+    {
+      "level": 19,
+      "move": "swagger"
+    },
+    {
+      "level": 21,
+      "move": "low-kick"
+    },
+    {
+      "level": 21,
+      "move": "screech"
+    },
+    {
+      "level": 21,
+      "move": "focus-energy"
+    },
+    {
+      "level": 21,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 22,
+      "move": "cross-chop"
+    },
+    {
+      "level": 24,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 25,
+      "move": "assurance"
+    },
+    {
+      "level": 26,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 26,
+      "move": "assurance"
+    },
+    {
+      "level": 27,
+      "move": "focus-energy"
+    },
+    {
+      "level": 29,
+      "move": "thrash"
+    },
+    {
+      "level": 29,
+      "move": "skull-bash"
+    },
+    {
+      "level": 29,
+      "move": "u-turn"
+    },
+    {
+      "level": 29,
+      "move": "punishment"
+    },
+    {
+      "level": 31,
+      "move": "cross-chop"
+    },
+    {
+      "level": 32,
+      "move": "screech"
+    },
+    {
+      "level": 33,
+      "move": "thrash"
+    },
+    {
+      "level": 33,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 33,
+      "move": "swagger"
+    },
+    {
+      "level": 33,
+      "move": "close-combat"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "swagger"
+    },
+    {
+      "level": 36,
+      "move": "close-combat"
+    },
+    {
+      "level": 37,
+      "move": "thrash"
+    },
+    {
+      "level": 37,
+      "move": "cross-chop"
+    },
+    {
+      "level": 39,
+      "move": "thrash"
+    },
+    {
+      "level": 39,
+      "move": "cross-chop"
+    },
+    {
+      "level": 40,
+      "move": "screech"
+    },
+    {
+      "level": 40,
+      "move": "outrage"
+    },
+    {
+      "level": 40,
+      "move": "stomping-tantrum"
+    },
+    {
+      "level": 41,
+      "move": "thrash"
+    },
+    {
+      "level": 41,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "stomping-tantrum"
+    },
+    {
+      "level": 44,
+      "move": "outrage"
+    },
+    {
+      "level": 45,
+      "move": "screech"
+    },
+    {
+      "level": 45,
+      "move": "punishment"
+    },
+    {
+      "level": 46,
+      "move": "thrash"
+    },
+    {
+      "level": 47,
+      "move": "outrage"
+    },
+    {
+      "level": 48,
+      "move": "final-gambit"
+    },
+    {
+      "level": 49,
+      "move": "close-combat"
+    },
+    {
+      "level": 50,
+      "move": "final-gambit"
+    },
+    {
+      "level": 51,
+      "move": "thrash"
+    },
+    {
+      "level": 53,
+      "move": "final-gambit"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 57,
+      "method": "level",
+      "condition": 28
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "vital-spirit",
+    "anger-point"
+  ],
+  "hidden_ability": "defiant",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0056.png",
+    "back": "res://assets/sprites/pokemon/back/0056.png",
+    "icon": "res://assets/sprites/pokemon/icon/0056.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0056.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0056.png"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "id": 93,
+  "name": "haunter",
+  "name_fr": "Spectrum",
+  "genus_fr": "Pokémon Gaz",
+  "description_fr": "Il adore se tapir dans l’ombre et faire frissonner ses proies en leur touchant l’épaule.",
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 50,
+    "defense": 45,
+    "sp_attack": 115,
+    "sp_defense": 55,
+    "speed": 95
+  },
+  "height": 16,
+  "weight": 1,
+  "exp_yield": 142,
+  "exp_curve": "medium_slow",
+  "catch_rate": 90,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "shadow-punch"
+    },
+    {
+      "level": 1,
+      "move": "hypnosis"
+    },
+    {
+      "level": 1,
+      "move": "night-shade"
+    },
+    {
+      "level": 1,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 1,
+      "move": "lick"
+    },
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 1,
+      "move": "spite"
+    },
+    {
+      "level": 1,
+      "move": "mean-look"
+    },
+    {
+      "level": 1,
+      "move": "astonish"
+    },
+    {
+      "level": 1,
+      "move": "shadow-punch"
+    },
+    {
+      "level": 5,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 5,
+      "move": "spite"
+    },
+    {
+      "level": 6,
+      "move": "poison-gas"
+    },
+    {
+      "level": 7,
+      "move": "poison-gas"
+    },
+    {
+      "level": 8,
+      "move": "spite"
+    },
+    {
+      "level": 8,
+      "move": "mean-look"
+    },
+    {
+      "level": 11,
+      "move": "hex"
+    },
+    {
+      "level": 12,
+      "move": "night-shade"
+    },
+    {
+      "level": 12,
+      "move": "curse"
+    },
+    {
+      "level": 12,
+      "move": "payback"
+    },
+    {
+      "level": 13,
+      "move": "curse"
+    },
+    {
+      "level": 13,
+      "move": "mean-look"
+    },
+    {
+      "level": 14,
+      "move": "will-o-wisp"
+    },
+    {
+      "level": 15,
+      "move": "night-shade"
+    },
+    {
+      "level": 16,
+      "move": "night-shade"
+    },
+    {
+      "level": 16,
+      "move": "curse"
+    },
+    {
+      "level": 16,
+      "move": "spite"
+    },
+    {
+      "level": 18,
+      "move": "venoshock"
+    },
+    {
+      "level": 19,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 19,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 20,
+      "move": "curse"
+    },
+    {
+      "level": 21,
+      "move": "toxic"
+    },
+    {
+      "level": 21,
+      "move": "night-shade"
+    },
+    {
+      "level": 21,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 22,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 24,
+      "move": "hex"
+    },
+    {
+      "level": 25,
+      "move": "hypnosis"
+    },
+    {
+      "level": 25,
+      "move": "shadow-punch"
+    },
+    {
+      "level": 28,
+      "move": "payback"
+    },
+    {
+      "level": 29,
+      "move": "hypnosis"
+    },
+    {
+      "level": 30,
+      "move": "night-shade"
+    },
+    {
+      "level": 30,
+      "move": "shadow-ball"
+    },
+    {
+      "level": 31,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 31,
+      "move": "dream-eater"
+    },
+    {
+      "level": 33,
+      "move": "shadow-ball"
+    },
+    {
+      "level": 34,
+      "move": "dark-pulse"
+    },
+    {
+      "level": 36,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 36,
+      "move": "dark-pulse"
+    },
+    {
+      "level": 38,
+      "move": "dream-eater"
+    },
+    {
+      "level": 39,
+      "move": "dream-eater"
+    },
+    {
+      "level": 39,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 42,
+      "move": "dark-pulse"
+    },
+    {
+      "level": 43,
+      "move": "shadow-ball"
+    },
+    {
+      "level": 44,
+      "move": "dark-pulse"
+    },
+    {
+      "level": 45,
+      "move": "dream-eater"
+    },
+    {
+      "level": 45,
+      "move": "shadow-ball"
+    },
+    {
+      "level": 48,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 48,
+      "move": "shadow-ball"
+    },
+    {
+      "level": 50,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 53,
+      "move": "nightmare"
+    },
+    {
+      "level": 54,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 55,
+      "move": "nightmare"
+    },
+    {
+      "level": 55,
+      "move": "hex"
+    },
+    {
+      "level": 60,
+      "move": "dream-eater"
+    },
+    {
+      "level": 61,
+      "move": "nightmare"
+    },
+    {
+      "level": 64,
+      "move": "mean-look"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 94,
+      "method": "trade",
+      "condition": null
+    }
+  ],
+  "egg_groups": [
+    "indeterminate"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "levitate"
+  ],
+  "hidden_ability": null,
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0093.png",
+    "back": "res://assets/sprites/pokemon/back/0093.png",
+    "icon": "res://assets/sprites/pokemon/icon/0093.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0093.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0093.png"
+  }
+}

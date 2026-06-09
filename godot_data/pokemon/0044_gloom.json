@@ -1,0 +1,293 @@
+{
+  "id": 44,
+  "name": "gloom",
+  "name_fr": "Ortide",
+  "genus_fr": "Pokémon Racine",
+  "description_fr": "L’odeur du nectar de sa bouche est si répugnante qu’elle agresse les narines à deux kilomètres.",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 60,
+    "attack": 65,
+    "defense": 70,
+    "sp_attack": 85,
+    "sp_defense": 75,
+    "speed": 40
+  },
+  "height": 8,
+  "weight": 86,
+  "exp_yield": 138,
+  "exp_curve": "medium_slow",
+  "catch_rate": 120,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "growth"
+    },
+    {
+      "level": 1,
+      "move": "poison-powder"
+    },
+    {
+      "level": 1,
+      "move": "stun-spore"
+    },
+    {
+      "level": 1,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 4,
+      "move": "growth"
+    },
+    {
+      "level": 5,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 7,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 8,
+      "move": "acid"
+    },
+    {
+      "level": 9,
+      "move": "acid"
+    },
+    {
+      "level": 12,
+      "move": "mega-drain"
+    },
+    {
+      "level": 12,
+      "move": "poison-powder"
+    },
+    {
+      "level": 13,
+      "move": "poison-powder"
+    },
+    {
+      "level": 13,
+      "move": "stun-spore"
+    },
+    {
+      "level": 14,
+      "move": "poison-powder"
+    },
+    {
+      "level": 14,
+      "move": "stun-spore"
+    },
+    {
+      "level": 14,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 15,
+      "move": "poison-powder"
+    },
+    {
+      "level": 15,
+      "move": "stun-spore"
+    },
+    {
+      "level": 15,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 16,
+      "move": "stun-spore"
+    },
+    {
+      "level": 17,
+      "move": "stun-spore"
+    },
+    {
+      "level": 17,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 18,
+      "move": "razor-leaf"
+    },
+    {
+      "level": 18,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 19,
+      "move": "mega-drain"
+    },
+    {
+      "level": 19,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 20,
+      "move": "giga-drain"
+    },
+    {
+      "level": 23,
+      "move": "mega-drain"
+    },
+    {
+      "level": 24,
+      "move": "acid"
+    },
+    {
+      "level": 24,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 26,
+      "move": "toxic"
+    },
+    {
+      "level": 27,
+      "move": "mega-drain"
+    },
+    {
+      "level": 28,
+      "move": "acid"
+    },
+    {
+      "level": 29,
+      "move": "moonlight"
+    },
+    {
+      "level": 29,
+      "move": "lucky-chant"
+    },
+    {
+      "level": 32,
+      "move": "moonblast"
+    },
+    {
+      "level": 34,
+      "move": "giga-drain"
+    },
+    {
+      "level": 35,
+      "move": "moonlight"
+    },
+    {
+      "level": 35,
+      "move": "natural-gift"
+    },
+    {
+      "level": 36,
+      "move": "toxic"
+    },
+    {
+      "level": 38,
+      "move": "petal-dance"
+    },
+    {
+      "level": 38,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 39,
+      "move": "toxic"
+    },
+    {
+      "level": 41,
+      "move": "moonlight"
+    },
+    {
+      "level": 44,
+      "move": "petal-dance"
+    },
+    {
+      "level": 44,
+      "move": "moonlight"
+    },
+    {
+      "level": 44,
+      "move": "natural-gift"
+    },
+    {
+      "level": 45,
+      "move": "moonblast"
+    },
+    {
+      "level": 47,
+      "move": "giga-drain"
+    },
+    {
+      "level": 49,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 50,
+      "move": "petal-dance"
+    },
+    {
+      "level": 50,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 52,
+      "move": "solar-beam"
+    },
+    {
+      "level": 53,
+      "move": "petal-dance"
+    },
+    {
+      "level": 54,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 56,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 59,
+      "move": "petal-dance"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 45,
+      "method": "item",
+      "condition": "leaf-stone"
+    },
+    {
+      "into": 182,
+      "method": "item",
+      "condition": "sun-stone"
+    }
+  ],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hidden_ability": "stench",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0044.png",
+    "back": "res://assets/sprites/pokemon/back/0044.png",
+    "icon": "res://assets/sprites/pokemon/icon/0044.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0044.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0044.png"
+  }
+}

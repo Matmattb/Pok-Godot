@@ -1,0 +1,300 @@
+{
+  "id": 87,
+  "name": "dewgong",
+  "name_fr": "Lamantine",
+  "genus_fr": "Pokémon Otarie",
+  "description_fr": "Son corps est couvert d’un grand manteau blanc qui, dans la neige, le dissimule aux yeux des prédateurs.",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "base_stats": {
+    "hp": 90,
+    "attack": 70,
+    "defense": 80,
+    "sp_attack": 70,
+    "sp_defense": 95,
+    "speed": 70
+  },
+  "height": 17,
+  "weight": 1200,
+  "exp_yield": 166,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 1,
+      "move": "headbutt"
+    },
+    {
+      "level": 1,
+      "move": "horn-drill"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 1,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 1,
+      "move": "icy-wind"
+    },
+    {
+      "level": 1,
+      "move": "encore"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 1,
+      "move": "signal-beam"
+    },
+    {
+      "level": 1,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 1,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 3,
+      "move": "growl"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 7,
+      "move": "signal-beam"
+    },
+    {
+      "level": 8,
+      "move": "encore"
+    },
+    {
+      "level": 9,
+      "move": "growl"
+    },
+    {
+      "level": 11,
+      "move": "icy-wind"
+    },
+    {
+      "level": 12,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 13,
+      "move": "encore"
+    },
+    {
+      "level": 15,
+      "move": "ice-shard"
+    },
+    {
+      "level": 16,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 17,
+      "move": "icy-wind"
+    },
+    {
+      "level": 17,
+      "move": "ice-shard"
+    },
+    {
+      "level": 20,
+      "move": "rest"
+    },
+    {
+      "level": 21,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 21,
+      "move": "rest"
+    },
+    {
+      "level": 23,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 26,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 27,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 29,
+      "move": "rest"
+    },
+    {
+      "level": 30,
+      "move": "growl"
+    },
+    {
+      "level": 31,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 32,
+      "move": "take-down"
+    },
+    {
+      "level": 32,
+      "move": "waterfall"
+    },
+    {
+      "level": 33,
+      "move": "brine"
+    },
+    {
+      "level": 34,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 35,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 37,
+      "move": "take-down"
+    },
+    {
+      "level": 39,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "dive"
+    },
+    {
+      "level": 42,
+      "move": "take-down"
+    },
+    {
+      "level": 43,
+      "move": "ice-beam"
+    },
+    {
+      "level": 43,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 44,
+      "move": "rest"
+    },
+    {
+      "level": 45,
+      "move": "dive"
+    },
+    {
+      "level": 47,
+      "move": "ice-beam"
+    },
+    {
+      "level": 49,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 50,
+      "move": "take-down"
+    },
+    {
+      "level": 51,
+      "move": "ice-beam"
+    },
+    {
+      "level": 51,
+      "move": "safeguard"
+    },
+    {
+      "level": 52,
+      "move": "ice-beam"
+    },
+    {
+      "level": 55,
+      "move": "ice-beam"
+    },
+    {
+      "level": 56,
+      "move": "ice-beam"
+    },
+    {
+      "level": 60,
+      "move": "safeguard"
+    },
+    {
+      "level": 61,
+      "move": "safeguard"
+    },
+    {
+      "level": 62,
+      "move": "double-edge"
+    },
+    {
+      "level": 64,
+      "move": "safeguard"
+    },
+    {
+      "level": 65,
+      "move": "hail"
+    },
+    {
+      "level": 65,
+      "move": "snowscape"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "thick-fat",
+    "hydration"
+  ],
+  "hidden_ability": "ice-body",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0087.png",
+    "back": "res://assets/sprites/pokemon/back/0087.png",
+    "icon": "res://assets/sprites/pokemon/icon/0087.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0087.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0087.png"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": 235,
+  "name": "smeargle",
+  "name_fr": "Queulorior",
+  "genus_fr": "Pokémon Peintre",
+  "description_fr": "Il marque son territoire en maniant sa queue comme un pinceau. On dénombre plus de 5 000 marques.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 20,
+    "defense": 35,
+    "sp_attack": 20,
+    "sp_defense": 45,
+    "speed": 75
+  },
+  "height": 12,
+  "weight": 580,
+  "exp_yield": 88,
+  "exp_curve": "fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "sketch"
+    },
+    {
+      "level": 11,
+      "move": "sketch"
+    },
+    {
+      "level": 21,
+      "move": "sketch"
+    },
+    {
+      "level": 31,
+      "move": "sketch"
+    },
+    {
+      "level": 41,
+      "move": "sketch"
+    },
+    {
+      "level": 51,
+      "move": "sketch"
+    },
+    {
+      "level": 61,
+      "move": "sketch"
+    },
+    {
+      "level": 71,
+      "move": "sketch"
+    },
+    {
+      "level": 81,
+      "move": "sketch"
+    },
+    {
+      "level": 91,
+      "move": "sketch"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "own-tempo",
+    "technician"
+  ],
+  "hidden_ability": "moody",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0235.png",
+    "back": "res://assets/sprites/pokemon/back/0235.png",
+    "icon": "res://assets/sprites/pokemon/icon/0235.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0235.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0235.png"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 13,
+  "name": "weedle",
+  "name_fr": "Aspicot",
+  "genus_fr": "Pokémon Insectopic",
+  "description_fr": "Il mange chaque jour son poids en feuilles. Il utilise l’aiguillon sur sa tête pour repousser l’ennemi.",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 35,
+    "defense": 30,
+    "sp_attack": 20,
+    "sp_defense": 20,
+    "speed": 50
+  },
+  "height": 3,
+  "weight": 32,
+  "exp_yield": 39,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "string-shot"
+    },
+    {
+      "level": 9,
+      "move": "bug-bite"
+    },
+    {
+      "level": 15,
+      "move": "bug-bite"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 14,
+      "method": "level",
+      "condition": 7
+    }
+  ],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "shield-dust"
+  ],
+  "hidden_ability": "run-away",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0013.png",
+    "back": "res://assets/sprites/pokemon/back/0013.png",
+    "icon": "res://assets/sprites/pokemon/icon/0013.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0013.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0013.png"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "id": 9,
+  "name": "blastoise",
+  "name_fr": "Tortank",
+  "genus_fr": "Pokémon Carapace",
+  "description_fr": "Les trombes d’eau projetées par les canons de sa carapace peuvent percer le métal le plus résistant.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 79,
+    "attack": 83,
+    "defense": 100,
+    "sp_attack": 85,
+    "sp_defense": 105,
+    "speed": 78
+  },
+  "height": 16,
+  "weight": 855,
+  "exp_yield": 239,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "flash-cannon"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "fake-out"
+    },
+    {
+      "level": 1,
+      "move": "flash-cannon"
+    },
+    {
+      "level": 1,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 7,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "bubble"
+    },
+    {
+      "level": 8,
+      "move": "bubble"
+    },
+    {
+      "level": 9,
+      "move": "bubble"
+    },
+    {
+      "level": 9,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 10,
+      "move": "withdraw"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 13,
+      "move": "bubble"
+    },
+    {
+      "level": 14,
+      "move": "withdraw"
+    },
+    {
+      "level": 15,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "water-pulse"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 19,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "water-gun"
+    },
+    {
+      "level": 20,
+      "move": "protect"
+    },
+    {
+      "level": 20,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 21,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 24,
+      "move": "bite"
+    },
+    {
+      "level": 24,
+      "move": "protect"
+    },
+    {
+      "level": 25,
+      "move": "protect"
+    },
+    {
+      "level": 25,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 25,
+      "move": "rain-dance"
+    },
+    {
+      "level": 27,
+      "move": "bite"
+    },
+    {
+      "level": 28,
+      "move": "water-pulse"
+    },
+    {
+      "level": 29,
+      "move": "water-pulse"
+    },
+    {
+      "level": 30,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 31,
+      "move": "withdraw"
+    },
+    {
+      "level": 31,
+      "move": "protect"
+    },
+    {
+      "level": 32,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 33,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 33,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 35,
+      "move": "shell-smash"
+    },
+    {
+      "level": 39,
+      "move": "skull-bash"
+    },
+    {
+      "level": 40,
+      "move": "skull-bash"
+    },
+    {
+      "level": 42,
+      "move": "skull-bash"
+    },
+    {
+      "level": 42,
+      "move": "rain-dance"
+    },
+    {
+      "level": 42,
+      "move": "iron-defense"
+    },
+    {
+      "level": 44,
+      "move": "protect"
+    },
+    {
+      "level": 46,
+      "move": "rain-dance"
+    },
+    {
+      "level": 46,
+      "move": "iron-defense"
+    },
+    {
+      "level": 47,
+      "move": "iron-defense"
+    },
+    {
+      "level": 49,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 53,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 53,
+      "move": "rain-dance"
+    },
+    {
+      "level": 54,
+      "move": "headbutt"
+    },
+    {
+      "level": 54,
+      "move": "rain-dance"
+    },
+    {
+      "level": 55,
+      "move": "skull-bash"
+    },
+    {
+      "level": 56,
+      "move": "skull-bash"
+    },
+    {
+      "level": 56,
+      "move": "wave-crash"
+    },
+    {
+      "level": 60,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 65,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 68,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 75,
+      "move": "skull-bash"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "torrent"
+  ],
+  "hidden_ability": "rain-dish",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0009.png",
+    "back": "res://assets/sprites/pokemon/back/0009.png",
+    "icon": "res://assets/sprites/pokemon/icon/0009.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0009.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0009.png"
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "id": 8,
+  "name": "wartortle",
+  "name_fr": "Carabaffe",
+  "genus_fr": "Pokémon Tortue",
+  "description_fr": "On prétend qu’il vit 10 000 ans. Sa queue duveteuse est un symbole de longévité populaire.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 59,
+    "attack": 63,
+    "defense": 80,
+    "sp_attack": 65,
+    "sp_defense": 80,
+    "speed": 58
+  },
+  "height": 10,
+  "weight": 225,
+  "exp_yield": 142,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "withdraw"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 7,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "bubble"
+    },
+    {
+      "level": 8,
+      "move": "bubble"
+    },
+    {
+      "level": 9,
+      "move": "bubble"
+    },
+    {
+      "level": 9,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 10,
+      "move": "withdraw"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 13,
+      "move": "bubble"
+    },
+    {
+      "level": 14,
+      "move": "withdraw"
+    },
+    {
+      "level": 15,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "water-pulse"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 19,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "water-gun"
+    },
+    {
+      "level": 20,
+      "move": "protect"
+    },
+    {
+      "level": 20,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 21,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 24,
+      "move": "bite"
+    },
+    {
+      "level": 24,
+      "move": "protect"
+    },
+    {
+      "level": 25,
+      "move": "protect"
+    },
+    {
+      "level": 25,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 25,
+      "move": "rain-dance"
+    },
+    {
+      "level": 27,
+      "move": "bite"
+    },
+    {
+      "level": 28,
+      "move": "water-pulse"
+    },
+    {
+      "level": 29,
+      "move": "water-pulse"
+    },
+    {
+      "level": 30,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 31,
+      "move": "withdraw"
+    },
+    {
+      "level": 31,
+      "move": "protect"
+    },
+    {
+      "level": 32,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 33,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 33,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 35,
+      "move": "shell-smash"
+    },
+    {
+      "level": 36,
+      "move": "skull-bash"
+    },
+    {
+      "level": 37,
+      "move": "skull-bash"
+    },
+    {
+      "level": 37,
+      "move": "rain-dance"
+    },
+    {
+      "level": 39,
+      "move": "skull-bash"
+    },
+    {
+      "level": 40,
+      "move": "protect"
+    },
+    {
+      "level": 40,
+      "move": "rain-dance"
+    },
+    {
+      "level": 40,
+      "move": "iron-defense"
+    },
+    {
+      "level": 41,
+      "move": "iron-defense"
+    },
+    {
+      "level": 44,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 44,
+      "move": "rain-dance"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 45,
+      "move": "skull-bash"
+    },
+    {
+      "level": 45,
+      "move": "rain-dance"
+    },
+    {
+      "level": 46,
+      "move": "headbutt"
+    },
+    {
+      "level": 47,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 49,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 50,
+      "move": "skull-bash"
+    },
+    {
+      "level": 50,
+      "move": "wave-crash"
+    },
+    {
+      "level": 53,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 59,
+      "move": "skull-bash"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 9,
+      "method": "level",
+      "condition": 36
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "torrent"
+  ],
+  "hidden_ability": "rain-dish",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0008.png",
+    "back": "res://assets/sprites/pokemon/back/0008.png",
+    "icon": "res://assets/sprites/pokemon/icon/0008.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0008.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0008.png"
+  }
+}

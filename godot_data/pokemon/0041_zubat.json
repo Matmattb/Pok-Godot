@@ -1,0 +1,352 @@
+{
+  "id": 41,
+  "name": "zubat",
+  "name_fr": "Nosferapti",
+  "genus_fr": "Pokémon Chovsouris",
+  "description_fr": "Dépourvu d’yeux, il se repère dans l’espace grâce aux ultrasons qu’il émet avec sa bouche.",
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 45,
+    "defense": 35,
+    "sp_attack": 30,
+    "sp_defense": 40,
+    "speed": 55
+  },
+  "height": 8,
+  "weight": 75,
+  "exp_yield": 49,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "leech-life"
+    },
+    {
+      "level": 4,
+      "move": "wing-attack"
+    },
+    {
+      "level": 4,
+      "move": "supersonic"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 5,
+      "move": "astonish"
+    },
+    {
+      "level": 6,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "hypnosis"
+    },
+    {
+      "level": 6,
+      "move": "astonish"
+    },
+    {
+      "level": 7,
+      "move": "astonish"
+    },
+    {
+      "level": 8,
+      "move": "astonish"
+    },
+    {
+      "level": 9,
+      "move": "bite"
+    },
+    {
+      "level": 9,
+      "move": "astonish"
+    },
+    {
+      "level": 10,
+      "move": "supersonic"
+    },
+    {
+      "level": 10,
+      "move": "mean-look"
+    },
+    {
+      "level": 11,
+      "move": "bite"
+    },
+    {
+      "level": 11,
+      "move": "supersonic"
+    },
+    {
+      "level": 11,
+      "move": "astonish"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 12,
+      "move": "swift"
+    },
+    {
+      "level": 13,
+      "move": "wing-attack"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "wing-attack"
+    },
+    {
+      "level": 15,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "poison-fang"
+    },
+    {
+      "level": 16,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "wing-attack"
+    },
+    {
+      "level": 17,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 18,
+      "move": "air-cutter"
+    },
+    {
+      "level": 19,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 19,
+      "move": "air-cutter"
+    },
+    {
+      "level": 20,
+      "move": "haze"
+    },
+    {
+      "level": 20,
+      "move": "quick-guard"
+    },
+    {
+      "level": 21,
+      "move": "wing-attack"
+    },
+    {
+      "level": 21,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 23,
+      "move": "swift"
+    },
+    {
+      "level": 25,
+      "move": "leech-life"
+    },
+    {
+      "level": 25,
+      "move": "poison-fang"
+    },
+    {
+      "level": 25,
+      "move": "air-cutter"
+    },
+    {
+      "level": 25,
+      "move": "cross-poison"
+    },
+    {
+      "level": 26,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 26,
+      "move": "air-cutter"
+    },
+    {
+      "level": 27,
+      "move": "wing-attack"
+    },
+    {
+      "level": 28,
+      "move": "wing-attack"
+    },
+    {
+      "level": 28,
+      "move": "toxic"
+    },
+    {
+      "level": 29,
+      "move": "mean-look"
+    },
+    {
+      "level": 30,
+      "move": "bite"
+    },
+    {
+      "level": 30,
+      "move": "acrobatics"
+    },
+    {
+      "level": 31,
+      "move": "leech-life"
+    },
+    {
+      "level": 31,
+      "move": "air-cutter"
+    },
+    {
+      "level": 31,
+      "move": "acrobatics"
+    },
+    {
+      "level": 33,
+      "move": "poison-fang"
+    },
+    {
+      "level": 33,
+      "move": "air-slash"
+    },
+    {
+      "level": 33,
+      "move": "acrobatics"
+    },
+    {
+      "level": 34,
+      "move": "mean-look"
+    },
+    {
+      "level": 34,
+      "move": "air-slash"
+    },
+    {
+      "level": 35,
+      "move": "haze"
+    },
+    {
+      "level": 36,
+      "move": "haze"
+    },
+    {
+      "level": 36,
+      "move": "mean-look"
+    },
+    {
+      "level": 37,
+      "move": "haze"
+    },
+    {
+      "level": 37,
+      "move": "poison-fang"
+    },
+    {
+      "level": 37,
+      "move": "venoshock"
+    },
+    {
+      "level": 40,
+      "move": "venoshock"
+    },
+    {
+      "level": 41,
+      "move": "haze"
+    },
+    {
+      "level": 41,
+      "move": "poison-fang"
+    },
+    {
+      "level": 41,
+      "move": "air-slash"
+    },
+    {
+      "level": 43,
+      "move": "leech-life"
+    },
+    {
+      "level": 43,
+      "move": "quick-guard"
+    },
+    {
+      "level": 45,
+      "move": "confuse-ray"
+    },
+    {
+      "level": 45,
+      "move": "air-slash"
+    },
+    {
+      "level": 46,
+      "move": "haze"
+    },
+    {
+      "level": 50,
+      "move": "air-slash"
+    },
+    {
+      "level": 55,
+      "move": "leech-life"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 42,
+      "method": "level",
+      "condition": 22
+    }
+  ],
+  "egg_groups": [
+    "flying"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "inner-focus"
+  ],
+  "hidden_ability": "infiltrator",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0041.png",
+    "back": "res://assets/sprites/pokemon/back/0041.png",
+    "icon": "res://assets/sprites/pokemon/icon/0041.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0041.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0041.png"
+  }
+}

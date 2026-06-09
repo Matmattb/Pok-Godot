@@ -1,0 +1,246 @@
+{
+  "id": 140,
+  "name": "kabuto",
+  "name_fr": "Kabuto",
+  "genus_fr": "Pokémon Carapace",
+  "description_fr": "On pense qu’il peuplait les plages il y a 300 millions d’années. Il est protégé par une coquille robuste.",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "base_stats": {
+    "hp": 30,
+    "attack": 80,
+    "defense": 90,
+    "sp_attack": 55,
+    "sp_defense": 45,
+    "speed": 55
+  },
+  "height": 5,
+  "weight": 115,
+  "exp_yield": 71,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "harden"
+    },
+    {
+      "level": 5,
+      "move": "scratch"
+    },
+    {
+      "level": 6,
+      "move": "absorb"
+    },
+    {
+      "level": 6,
+      "move": "harden"
+    },
+    {
+      "level": 10,
+      "move": "sand-attack"
+    },
+    {
+      "level": 10,
+      "move": "absorb"
+    },
+    {
+      "level": 11,
+      "move": "leer"
+    },
+    {
+      "level": 12,
+      "move": "leer"
+    },
+    {
+      "level": 13,
+      "move": "absorb"
+    },
+    {
+      "level": 15,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 16,
+      "move": "mud-shot"
+    },
+    {
+      "level": 18,
+      "move": "absorb"
+    },
+    {
+      "level": 19,
+      "move": "leer"
+    },
+    {
+      "level": 20,
+      "move": "leer"
+    },
+    {
+      "level": 21,
+      "move": "sand-attack"
+    },
+    {
+      "level": 24,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 25,
+      "move": "mud-shot"
+    },
+    {
+      "level": 26,
+      "move": "endure"
+    },
+    {
+      "level": 28,
+      "move": "sand-attack"
+    },
+    {
+      "level": 30,
+      "move": "rock-throw"
+    },
+    {
+      "level": 30,
+      "move": "ancient-power"
+    },
+    {
+      "level": 31,
+      "move": "sand-attack"
+    },
+    {
+      "level": 31,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 34,
+      "move": "absorb"
+    },
+    {
+      "level": 35,
+      "move": "brine"
+    },
+    {
+      "level": 36,
+      "move": "sand-attack"
+    },
+    {
+      "level": 36,
+      "move": "mega-drain"
+    },
+    {
+      "level": 37,
+      "move": "endure"
+    },
+    {
+      "level": 39,
+      "move": "slash"
+    },
+    {
+      "level": 41,
+      "move": "protect"
+    },
+    {
+      "level": 41,
+      "move": "metal-sound"
+    },
+    {
+      "level": 42,
+      "move": "rock-slide"
+    },
+    {
+      "level": 43,
+      "move": "metal-sound"
+    },
+    {
+      "level": 44,
+      "move": "leer"
+    },
+    {
+      "level": 45,
+      "move": "leech-life"
+    },
+    {
+      "level": 46,
+      "move": "mega-drain"
+    },
+    {
+      "level": 46,
+      "move": "ancient-power"
+    },
+    {
+      "level": 48,
+      "move": "leech-life"
+    },
+    {
+      "level": 49,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 49,
+      "move": "mega-drain"
+    },
+    {
+      "level": 50,
+      "move": "wring-out"
+    },
+    {
+      "level": 50,
+      "move": "liquidation"
+    },
+    {
+      "level": 51,
+      "move": "wring-out"
+    },
+    {
+      "level": 55,
+      "move": "ancient-power"
+    },
+    {
+      "level": 55,
+      "move": "metal-sound"
+    },
+    {
+      "level": 60,
+      "move": "stone-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 141,
+      "method": "level",
+      "condition": 40
+    }
+  ],
+  "egg_groups": [
+    "water1",
+    "water3"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "swift-swim",
+    "battle-armor"
+  ],
+  "hidden_ability": "weak-armor",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0140.png",
+    "back": "res://assets/sprites/pokemon/back/0140.png",
+    "icon": "res://assets/sprites/pokemon/icon/0140.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0140.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0140.png"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": 156,
+  "name": "quilava",
+  "name_fr": "Feurisson",
+  "genus_fr": "Pokémon Volcan",
+  "description_fr": "La chaleur de ses flammes intimide l’ennemi. Elles s’intensifient lorsqu’il se prépare à combattre.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 58,
+    "attack": 64,
+    "defense": 58,
+    "sp_attack": 80,
+    "sp_defense": 65,
+    "speed": 80
+  },
+  "height": 9,
+  "weight": 190,
+  "exp_yield": 142,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "quick-attack"
+    },
+    {
+      "level": 1,
+      "move": "smokescreen"
+    },
+    {
+      "level": 4,
+      "move": "smokescreen"
+    },
+    {
+      "level": 6,
+      "move": "ember"
+    },
+    {
+      "level": 6,
+      "move": "smokescreen"
+    },
+    {
+      "level": 10,
+      "move": "ember"
+    },
+    {
+      "level": 11,
+      "move": "rollout"
+    },
+    {
+      "level": 12,
+      "move": "ember"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 18,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 20,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 21,
+      "move": "quick-attack"
+    },
+    {
+      "level": 24,
+      "move": "defense-curl"
+    },
+    {
+      "level": 25,
+      "move": "swift"
+    },
+    {
+      "level": 31,
+      "move": "swift"
+    },
+    {
+      "level": 31,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 34,
+      "move": "flamethrower"
+    },
+    {
+      "level": 35,
+      "move": "lava-plume"
+    },
+    {
+      "level": 35,
+      "move": "flame-charge"
+    },
+    {
+      "level": 42,
+      "move": "flamethrower"
+    },
+    {
+      "level": 42,
+      "move": "swift"
+    },
+    {
+      "level": 42,
+      "move": "lava-plume"
+    },
+    {
+      "level": 43,
+      "move": "overheat"
+    },
+    {
+      "level": 46,
+      "move": "flamethrower"
+    },
+    {
+      "level": 46,
+      "move": "rollout"
+    },
+    {
+      "level": 53,
+      "move": "double-edge"
+    },
+    {
+      "level": 53,
+      "move": "inferno"
+    },
+    {
+      "level": 54,
+      "move": "flamethrower"
+    },
+    {
+      "level": 57,
+      "move": "rollout"
+    },
+    {
+      "level": 57,
+      "move": "eruption"
+    },
+    {
+      "level": 64,
+      "move": "double-edge"
+    },
+    {
+      "level": 68,
+      "move": "eruption"
+    },
+    {
+      "level": 68,
+      "move": "overheat"
+    },
+    {
+      "level": 68,
+      "move": "burn-up"
+    },
+    {
+      "level": 75,
+      "move": "eruption"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 157,
+      "method": "level",
+      "condition": 36
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "blaze"
+  ],
+  "hidden_ability": "flash-fire",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0156.png",
+    "back": "res://assets/sprites/pokemon/back/0156.png",
+    "icon": "res://assets/sprites/pokemon/icon/0156.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0156.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0156.png"
+  }
+}

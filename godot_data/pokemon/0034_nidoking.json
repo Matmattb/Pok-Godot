@@ -1,0 +1,176 @@
+{
+  "id": 34,
+  "name": "nidoking",
+  "name_fr": "Nidoking",
+  "genus_fr": "Pokémon Perceur",
+  "description_fr": "Un coup de sa puissante queue peut briser un poteau téléphonique comme une allumette.",
+  "types": [
+    "poison",
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 81,
+    "attack": 102,
+    "defense": 77,
+    "sp_attack": 85,
+    "sp_defense": 75,
+    "speed": 85
+  },
+  "height": 14,
+  "weight": 620,
+  "exp_yield": 227,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "thrash"
+    },
+    {
+      "level": 0,
+      "move": "megahorn"
+    },
+    {
+      "level": 1,
+      "move": "double-kick"
+    },
+    {
+      "level": 1,
+      "move": "horn-attack"
+    },
+    {
+      "level": 1,
+      "move": "fury-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "thrash"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "supersonic"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "counter"
+    },
+    {
+      "level": 1,
+      "move": "toxic"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "megahorn"
+    },
+    {
+      "level": 1,
+      "move": "flatter"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 1,
+      "move": "poison-jab"
+    },
+    {
+      "level": 1,
+      "move": "earth-power"
+    },
+    {
+      "level": 1,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 8,
+      "move": "horn-attack"
+    },
+    {
+      "level": 12,
+      "move": "double-kick"
+    },
+    {
+      "level": 14,
+      "move": "poison-sting"
+    },
+    {
+      "level": 22,
+      "move": "thrash"
+    },
+    {
+      "level": 23,
+      "move": "thrash"
+    },
+    {
+      "level": 23,
+      "move": "chip-away"
+    },
+    {
+      "level": 35,
+      "move": "thrash"
+    },
+    {
+      "level": 43,
+      "move": "megahorn"
+    },
+    {
+      "level": 43,
+      "move": "earth-power"
+    },
+    {
+      "level": 55,
+      "move": "megahorn"
+    },
+    {
+      "level": 58,
+      "move": "megahorn"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "ground"
+  ],
+  "gender_ratio": 1.0,
+  "abilities": [
+    "poison-point",
+    "rivalry"
+  ],
+  "hidden_ability": "sheer-force",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0034.png",
+    "back": "res://assets/sprites/pokemon/back/0034.png",
+    "icon": "res://assets/sprites/pokemon/icon/0034.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0034.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0034.png"
+  }
+}

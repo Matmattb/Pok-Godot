@@ -1,0 +1,357 @@
+{
+  "id": 72,
+  "name": "tentacool",
+  "name_fr": "Tentacool",
+  "genus_fr": "Pokémon Mollusque",
+  "description_fr": "Presque entièrement composé d’eau, son corps a tendance à se dessécher sur la terre ferme.",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 40,
+    "defense": 35,
+    "sp_attack": 50,
+    "sp_defense": 100,
+    "speed": 70
+  },
+  "height": 9,
+  "weight": 455,
+  "exp_yield": 67,
+  "exp_curve": "slow",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 4,
+      "move": "supersonic"
+    },
+    {
+      "level": 4,
+      "move": "acid"
+    },
+    {
+      "level": 4,
+      "move": "constrict"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "supersonic"
+    },
+    {
+      "level": 6,
+      "move": "bubble"
+    },
+    {
+      "level": 7,
+      "move": "supersonic"
+    },
+    {
+      "level": 7,
+      "move": "constrict"
+    },
+    {
+      "level": 8,
+      "move": "wrap"
+    },
+    {
+      "level": 8,
+      "move": "constrict"
+    },
+    {
+      "level": 9,
+      "move": "supersonic"
+    },
+    {
+      "level": 10,
+      "move": "acid"
+    },
+    {
+      "level": 11,
+      "move": "water-pulse"
+    },
+    {
+      "level": 12,
+      "move": "supersonic"
+    },
+    {
+      "level": 12,
+      "move": "acid"
+    },
+    {
+      "level": 12,
+      "move": "constrict"
+    },
+    {
+      "level": 13,
+      "move": "wrap"
+    },
+    {
+      "level": 13,
+      "move": "acid"
+    },
+    {
+      "level": 13,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 15,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 16,
+      "move": "water-pulse"
+    },
+    {
+      "level": 18,
+      "move": "poison-sting"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 18,
+      "move": "hex"
+    },
+    {
+      "level": 19,
+      "move": "wrap"
+    },
+    {
+      "level": 19,
+      "move": "acid"
+    },
+    {
+      "level": 19,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 20,
+      "move": "screech"
+    },
+    {
+      "level": 22,
+      "move": "wrap"
+    },
+    {
+      "level": 22,
+      "move": "water-gun"
+    },
+    {
+      "level": 22,
+      "move": "acid-spray"
+    },
+    {
+      "level": 24,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 25,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 25,
+      "move": "poison-jab"
+    },
+    {
+      "level": 26,
+      "move": "barrier"
+    },
+    {
+      "level": 26,
+      "move": "acid-spray"
+    },
+    {
+      "level": 27,
+      "move": "surf"
+    },
+    {
+      "level": 27,
+      "move": "constrict"
+    },
+    {
+      "level": 28,
+      "move": "barrier"
+    },
+    {
+      "level": 28,
+      "move": "hex"
+    },
+    {
+      "level": 29,
+      "move": "barrier"
+    },
+    {
+      "level": 29,
+      "move": "water-pulse"
+    },
+    {
+      "level": 30,
+      "move": "wrap"
+    },
+    {
+      "level": 31,
+      "move": "barrier"
+    },
+    {
+      "level": 31,
+      "move": "poison-jab"
+    },
+    {
+      "level": 32,
+      "move": "acid-armor"
+    },
+    {
+      "level": 33,
+      "move": "barrier"
+    },
+    {
+      "level": 33,
+      "move": "water-pulse"
+    },
+    {
+      "level": 33,
+      "move": "poison-jab"
+    },
+    {
+      "level": 34,
+      "move": "acid-armor"
+    },
+    {
+      "level": 34,
+      "move": "brine"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "barrier"
+    },
+    {
+      "level": 36,
+      "move": "poison-jab"
+    },
+    {
+      "level": 37,
+      "move": "screech"
+    },
+    {
+      "level": 40,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 40,
+      "move": "surf"
+    },
+    {
+      "level": 40,
+      "move": "screech"
+    },
+    {
+      "level": 40,
+      "move": "hex"
+    },
+    {
+      "level": 43,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 43,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "wring-out"
+    },
+    {
+      "level": 43,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 43,
+      "move": "hex"
+    },
+    {
+      "level": 44,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 45,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 46,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 47,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 49,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 49,
+      "move": "wring-out"
+    },
+    {
+      "level": 50,
+      "move": "sludge-wave"
+    },
+    {
+      "level": 54,
+      "move": "wring-out"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 73,
+      "method": "level",
+      "condition": 30
+    }
+  ],
+  "egg_groups": [
+    "water3"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "clear-body",
+    "liquid-ooze"
+  ],
+  "hidden_ability": "rain-dish",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0072.png",
+    "back": "res://assets/sprites/pokemon/back/0072.png",
+    "icon": "res://assets/sprites/pokemon/icon/0072.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0072.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0072.png"
+  }
+}

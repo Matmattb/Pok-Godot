@@ -1,0 +1,264 @@
+{
+  "id": 98,
+  "name": "krabby",
+  "name_fr": "Krabby",
+  "genus_fr": "Pokémon Doux Crabe",
+  "description_fr": "Il creuse son terrier sur des plages sablonneuses. Ses pinces repoussent si on les brise.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 30,
+    "attack": 105,
+    "defense": 90,
+    "sp_attack": 25,
+    "sp_defense": 25,
+    "speed": 50
+  },
+  "height": 4,
+  "weight": 65,
+  "exp_yield": 65,
+  "exp_curve": "medium_fast",
+  "catch_rate": 225,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "bubble"
+    },
+    {
+      "level": 1,
+      "move": "mud-sport"
+    },
+    {
+      "level": 4,
+      "move": "harden"
+    },
+    {
+      "level": 5,
+      "move": "vice-grip"
+    },
+    {
+      "level": 5,
+      "move": "leer"
+    },
+    {
+      "level": 8,
+      "move": "metal-claw"
+    },
+    {
+      "level": 9,
+      "move": "leer"
+    },
+    {
+      "level": 11,
+      "move": "harden"
+    },
+    {
+      "level": 12,
+      "move": "vice-grip"
+    },
+    {
+      "level": 12,
+      "move": "mud-shot"
+    },
+    {
+      "level": 14,
+      "move": "harden"
+    },
+    {
+      "level": 15,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 16,
+      "move": "harden"
+    },
+    {
+      "level": 16,
+      "move": "protect"
+    },
+    {
+      "level": 18,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 19,
+      "move": "mud-shot"
+    },
+    {
+      "level": 20,
+      "move": "vice-grip"
+    },
+    {
+      "level": 20,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 21,
+      "move": "metal-claw"
+    },
+    {
+      "level": 23,
+      "move": "stomp"
+    },
+    {
+      "level": 23,
+      "move": "mud-shot"
+    },
+    {
+      "level": 24,
+      "move": "stomp"
+    },
+    {
+      "level": 25,
+      "move": "guillotine"
+    },
+    {
+      "level": 25,
+      "move": "stomp"
+    },
+    {
+      "level": 27,
+      "move": "guillotine"
+    },
+    {
+      "level": 27,
+      "move": "stomp"
+    },
+    {
+      "level": 27,
+      "move": "protect"
+    },
+    {
+      "level": 29,
+      "move": "flail"
+    },
+    {
+      "level": 29,
+      "move": "protect"
+    },
+    {
+      "level": 30,
+      "move": "stomp"
+    },
+    {
+      "level": 31,
+      "move": "guillotine"
+    },
+    {
+      "level": 32,
+      "move": "slam"
+    },
+    {
+      "level": 32,
+      "move": "razor-shell"
+    },
+    {
+      "level": 34,
+      "move": "guillotine"
+    },
+    {
+      "level": 34,
+      "move": "protect"
+    },
+    {
+      "level": 35,
+      "move": "slam"
+    },
+    {
+      "level": 35,
+      "move": "crabhammer"
+    },
+    {
+      "level": 36,
+      "move": "slam"
+    },
+    {
+      "level": 36,
+      "move": "crabhammer"
+    },
+    {
+      "level": 38,
+      "move": "protect"
+    },
+    {
+      "level": 39,
+      "move": "brine"
+    },
+    {
+      "level": 40,
+      "move": "swords-dance"
+    },
+    {
+      "level": 40,
+      "move": "harden"
+    },
+    {
+      "level": 41,
+      "move": "guillotine"
+    },
+    {
+      "level": 41,
+      "move": "crabhammer"
+    },
+    {
+      "level": 41,
+      "move": "protect"
+    },
+    {
+      "level": 44,
+      "move": "crabhammer"
+    },
+    {
+      "level": 45,
+      "move": "crabhammer"
+    },
+    {
+      "level": 45,
+      "move": "flail"
+    },
+    {
+      "level": 48,
+      "move": "guillotine"
+    },
+    {
+      "level": 49,
+      "move": "flail"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 99,
+      "method": "level",
+      "condition": 28
+    }
+  ],
+  "egg_groups": [
+    "water3"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "hyper-cutter",
+    "shell-armor"
+  ],
+  "hidden_ability": "sheer-force",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0098.png",
+    "back": "res://assets/sprites/pokemon/back/0098.png",
+    "icon": "res://assets/sprites/pokemon/icon/0098.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0098.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0098.png"
+  }
+}

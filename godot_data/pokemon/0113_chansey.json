@@ -1,0 +1,380 @@
+{
+  "id": 113,
+  "name": "chansey",
+  "name_fr": "Leveinard",
+  "genus_fr": "Pokémon Œuf",
+  "description_fr": "Ce Pokémon très serviable distribue ses œufs hautement nutritifs aux humains et Pokémon blessés.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 250,
+    "attack": 5,
+    "defense": 5,
+    "sp_attack": 35,
+    "sp_defense": 105,
+    "speed": 50
+  },
+  "height": 11,
+  "weight": 346,
+  "exp_yield": 395,
+  "exp_curve": "fast",
+  "catch_rate": 30,
+  "base_happiness": 140,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "double-slap"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "minimize"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 4,
+      "move": "tail-whip"
+    },
+    {
+      "level": 4,
+      "move": "defense-curl"
+    },
+    {
+      "level": 5,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "fairy-wind"
+    },
+    {
+      "level": 8,
+      "move": "tail-whip"
+    },
+    {
+      "level": 8,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 9,
+      "move": "tail-whip"
+    },
+    {
+      "level": 9,
+      "move": "refresh"
+    },
+    {
+      "level": 11,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 12,
+      "move": "double-slap"
+    },
+    {
+      "level": 12,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 12,
+      "move": "life-dew"
+    },
+    {
+      "level": 13,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 16,
+      "move": "double-slap"
+    },
+    {
+      "level": 16,
+      "move": "sing"
+    },
+    {
+      "level": 16,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 17,
+      "move": "double-slap"
+    },
+    {
+      "level": 18,
+      "move": "draining-kiss"
+    },
+    {
+      "level": 20,
+      "move": "minimize"
+    },
+    {
+      "level": 20,
+      "move": "fling"
+    },
+    {
+      "level": 20,
+      "move": "bestow"
+    },
+    {
+      "level": 23,
+      "move": "sing"
+    },
+    {
+      "level": 23,
+      "move": "minimize"
+    },
+    {
+      "level": 24,
+      "move": "take-down"
+    },
+    {
+      "level": 24,
+      "move": "sing"
+    },
+    {
+      "level": 25,
+      "move": "take-down"
+    },
+    {
+      "level": 25,
+      "move": "calm-mind"
+    },
+    {
+      "level": 27,
+      "move": "take-down"
+    },
+    {
+      "level": 27,
+      "move": "fling"
+    },
+    {
+      "level": 28,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 29,
+      "move": "sing"
+    },
+    {
+      "level": 30,
+      "move": "growl"
+    },
+    {
+      "level": 30,
+      "move": "sing"
+    },
+    {
+      "level": 31,
+      "move": "sing"
+    },
+    {
+      "level": 31,
+      "move": "defense-curl"
+    },
+    {
+      "level": 32,
+      "move": "helping-hand"
+    },
+    {
+      "level": 34,
+      "move": "light-screen"
+    },
+    {
+      "level": 34,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 34,
+      "move": "fling"
+    },
+    {
+      "level": 35,
+      "move": "egg-bomb"
+    },
+    {
+      "level": 35,
+      "move": "fling"
+    },
+    {
+      "level": 36,
+      "move": "light-screen"
+    },
+    {
+      "level": 38,
+      "move": "minimize"
+    },
+    {
+      "level": 38,
+      "move": "egg-bomb"
+    },
+    {
+      "level": 38,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 39,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 40,
+      "move": "double-edge"
+    },
+    {
+      "level": 40,
+      "move": "light-screen"
+    },
+    {
+      "level": 41,
+      "move": "defense-curl"
+    },
+    {
+      "level": 42,
+      "move": "egg-bomb"
+    },
+    {
+      "level": 42,
+      "move": "healing-wish"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 44,
+      "move": "defense-curl"
+    },
+    {
+      "level": 44,
+      "move": "egg-bomb"
+    },
+    {
+      "level": 44,
+      "move": "soft-boiled"
+    },
+    {
+      "level": 45,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "double-edge"
+    },
+    {
+      "level": 46,
+      "move": "light-screen"
+    },
+    {
+      "level": 48,
+      "move": "light-screen"
+    },
+    {
+      "level": 48,
+      "move": "last-resort"
+    },
+    {
+      "level": 49,
+      "move": "light-screen"
+    },
+    {
+      "level": 50,
+      "move": "light-screen"
+    },
+    {
+      "level": 50,
+      "move": "healing-wish"
+    },
+    {
+      "level": 52,
+      "move": "healing-wish"
+    },
+    {
+      "level": 54,
+      "move": "double-edge"
+    },
+    {
+      "level": 57,
+      "move": "double-edge"
+    },
+    {
+      "level": 57,
+      "move": "healing-wish"
+    },
+    {
+      "level": 65,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 242,
+      "method": "happiness",
+      "condition": 160
+    }
+  ],
+  "egg_groups": [
+    "fairy"
+  ],
+  "gender_ratio": 0.0,
+  "abilities": [
+    "natural-cure",
+    "serene-grace"
+  ],
+  "hidden_ability": "healer",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0113.png",
+    "back": "res://assets/sprites/pokemon/back/0113.png",
+    "icon": "res://assets/sprites/pokemon/icon/0113.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0113.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0113.png"
+  }
+}

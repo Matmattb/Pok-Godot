@@ -1,0 +1,350 @@
+{
+  "id": 51,
+  "name": "dugtrio",
+  "name_fr": "Triopikeur",
+  "genus_fr": "Pokémon Taupe",
+  "description_fr": "Ses trois têtes creusent le sol à tour de rôle. Il peut atteindre des profondeurs de 100 kilomètres.",
+  "types": [
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 35,
+    "attack": 100,
+    "defense": 50,
+    "sp_attack": 50,
+    "sp_defense": 70,
+    "speed": 120
+  },
+  "height": 7,
+  "weight": 333,
+  "exp_yield": 149,
+  "exp_curve": "medium_fast",
+  "catch_rate": 50,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "tri-attack"
+    },
+    {
+      "level": 0,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "dig"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "screech"
+    },
+    {
+      "level": 1,
+      "move": "tri-attack"
+    },
+    {
+      "level": 1,
+      "move": "magnitude"
+    },
+    {
+      "level": 1,
+      "move": "astonish"
+    },
+    {
+      "level": 1,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 1,
+      "move": "night-slash"
+    },
+    {
+      "level": 1,
+      "move": "rototiller"
+    },
+    {
+      "level": 4,
+      "move": "sand-attack"
+    },
+    {
+      "level": 4,
+      "move": "growl"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 7,
+      "move": "astonish"
+    },
+    {
+      "level": 8,
+      "move": "growl"
+    },
+    {
+      "level": 9,
+      "move": "magnitude"
+    },
+    {
+      "level": 10,
+      "move": "mud-slap"
+    },
+    {
+      "level": 12,
+      "move": "agility"
+    },
+    {
+      "level": 12,
+      "move": "mud-slap"
+    },
+    {
+      "level": 12,
+      "move": "magnitude"
+    },
+    {
+      "level": 14,
+      "move": "magnitude"
+    },
+    {
+      "level": 15,
+      "move": "growl"
+    },
+    {
+      "level": 15,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 15,
+      "move": "mud-slap"
+    },
+    {
+      "level": 15,
+      "move": "magnitude"
+    },
+    {
+      "level": 16,
+      "move": "bulldoze"
+    },
+    {
+      "level": 17,
+      "move": "dig"
+    },
+    {
+      "level": 18,
+      "move": "dig"
+    },
+    {
+      "level": 18,
+      "move": "bulldoze"
+    },
+    {
+      "level": 19,
+      "move": "dig"
+    },
+    {
+      "level": 20,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 21,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 21,
+      "move": "slash"
+    },
+    {
+      "level": 22,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 23,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 24,
+      "move": "sand-attack"
+    },
+    {
+      "level": 24,
+      "move": "slash"
+    },
+    {
+      "level": 25,
+      "move": "sand-attack"
+    },
+    {
+      "level": 25,
+      "move": "mud-slap"
+    },
+    {
+      "level": 25,
+      "move": "sucker-punch"
+    },
+    {
+      "level": 25,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 26,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 28,
+      "move": "earth-power"
+    },
+    {
+      "level": 28,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 30,
+      "move": "sandstorm"
+    },
+    {
+      "level": 30,
+      "move": "earth-power"
+    },
+    {
+      "level": 33,
+      "move": "earth-power"
+    },
+    {
+      "level": 33,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 35,
+      "move": "earthquake"
+    },
+    {
+      "level": 35,
+      "move": "dig"
+    },
+    {
+      "level": 35,
+      "move": "slash"
+    },
+    {
+      "level": 36,
+      "move": "dig"
+    },
+    {
+      "level": 37,
+      "move": "slash"
+    },
+    {
+      "level": 38,
+      "move": "slash"
+    },
+    {
+      "level": 40,
+      "move": "dig"
+    },
+    {
+      "level": 40,
+      "move": "slash"
+    },
+    {
+      "level": 41,
+      "move": "slash"
+    },
+    {
+      "level": 42,
+      "move": "earth-power"
+    },
+    {
+      "level": 45,
+      "move": "earthquake"
+    },
+    {
+      "level": 45,
+      "move": "fissure"
+    },
+    {
+      "level": 45,
+      "move": "slash"
+    },
+    {
+      "level": 47,
+      "move": "earthquake"
+    },
+    {
+      "level": 48,
+      "move": "earthquake"
+    },
+    {
+      "level": 49,
+      "move": "earthquake"
+    },
+    {
+      "level": 50,
+      "move": "earthquake"
+    },
+    {
+      "level": 50,
+      "move": "fissure"
+    },
+    {
+      "level": 51,
+      "move": "earthquake"
+    },
+    {
+      "level": 53,
+      "move": "fissure"
+    },
+    {
+      "level": 54,
+      "move": "fissure"
+    },
+    {
+      "level": 57,
+      "move": "fissure"
+    },
+    {
+      "level": 61,
+      "move": "fissure"
+    },
+    {
+      "level": 64,
+      "move": "fissure"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "sand-veil",
+    "arena-trap"
+  ],
+  "hidden_ability": "sand-force",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0051.png",
+    "back": "res://assets/sprites/pokemon/back/0051.png",
+    "icon": "res://assets/sprites/pokemon/icon/0051.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0051.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0051.png"
+  }
+}

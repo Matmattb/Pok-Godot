@@ -1,0 +1,233 @@
+{
+  "id": 245,
+  "name": "suicune",
+  "name_fr": "Suicune",
+  "genus_fr": "Pokémon Aurore",
+  "description_fr": "Il parcourt le vaste monde pour purifier les eaux polluées. Il accompagne le vent du nord.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 100,
+    "attack": 75,
+    "defense": 115,
+    "sp_attack": 90,
+    "sp_defense": 115,
+    "speed": 85
+  },
+  "height": 20,
+  "weight": 1870,
+  "exp_yield": 261,
+  "exp_curve": "slow",
+  "catch_rate": 3,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "gust"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "mist"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 1,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 1,
+      "move": "rain-dance"
+    },
+    {
+      "level": 1,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 1,
+      "move": "extrasensory"
+    },
+    {
+      "level": 1,
+      "move": "sheer-cold"
+    },
+    {
+      "level": 1,
+      "move": "tailwind"
+    },
+    {
+      "level": 6,
+      "move": "water-pulse"
+    },
+    {
+      "level": 8,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 11,
+      "move": "water-gun"
+    },
+    {
+      "level": 11,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "rain-dance"
+    },
+    {
+      "level": 18,
+      "move": "calm-mind"
+    },
+    {
+      "level": 21,
+      "move": "roar"
+    },
+    {
+      "level": 21,
+      "move": "rain-dance"
+    },
+    {
+      "level": 22,
+      "move": "gust"
+    },
+    {
+      "level": 24,
+      "move": "roar"
+    },
+    {
+      "level": 29,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 30,
+      "move": "ice-fang"
+    },
+    {
+      "level": 31,
+      "move": "gust"
+    },
+    {
+      "level": 36,
+      "move": "mist"
+    },
+    {
+      "level": 36,
+      "move": "tailwind"
+    },
+    {
+      "level": 41,
+      "move": "bubble-beam"
+    },
+    {
+      "level": 41,
+      "move": "aurora-beam"
+    },
+    {
+      "level": 42,
+      "move": "crunch"
+    },
+    {
+      "level": 43,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 48,
+      "move": "extrasensory"
+    },
+    {
+      "level": 50,
+      "move": "ice-fang"
+    },
+    {
+      "level": 51,
+      "move": "mist"
+    },
+    {
+      "level": 54,
+      "move": "surf"
+    },
+    {
+      "level": 57,
+      "move": "tailwind"
+    },
+    {
+      "level": 60,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 61,
+      "move": "mirror-coat"
+    },
+    {
+      "level": 64,
+      "move": "extrasensory"
+    },
+    {
+      "level": 66,
+      "move": "rain-dance"
+    },
+    {
+      "level": 71,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 72,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 78,
+      "move": "blizzard"
+    },
+    {
+      "level": 78,
+      "move": "calm-mind"
+    },
+    {
+      "level": 81,
+      "move": "calm-mind"
+    },
+    {
+      "level": 85,
+      "move": "blizzard"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "pressure"
+  ],
+  "hidden_ability": "inner-focus",
+  "is_legendary": true,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0245.png",
+    "back": "res://assets/sprites/pokemon/back/0245.png",
+    "icon": "res://assets/sprites/pokemon/icon/0245.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0245.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0245.png"
+  }
+}

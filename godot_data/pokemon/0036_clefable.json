@@ -1,0 +1,178 @@
+{
+  "id": 36,
+  "name": "clefable",
+  "name_fr": "Mélodelfe",
+  "genus_fr": "Pokémon Fée",
+  "description_fr": "Il est très farouche et se laisse rarement approcher. De plus, il détecte les sons à plus d’1 km.",
+  "types": [
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 95,
+    "attack": 70,
+    "defense": 73,
+    "sp_attack": 95,
+    "sp_defense": 90,
+    "speed": 60
+  },
+  "height": 13,
+  "weight": 400,
+  "exp_yield": 217,
+  "exp_curve": "fast",
+  "catch_rate": 25,
+  "base_happiness": 140,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "metronome"
+    },
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "double-slap"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 1,
+      "move": "minimize"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "metronome"
+    },
+    {
+      "level": 1,
+      "move": "splash"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "encore"
+    },
+    {
+      "level": 1,
+      "move": "moonlight"
+    },
+    {
+      "level": 1,
+      "move": "follow-me"
+    },
+    {
+      "level": 1,
+      "move": "meteor-mash"
+    },
+    {
+      "level": 1,
+      "move": "cosmic-power"
+    },
+    {
+      "level": 1,
+      "move": "gravity"
+    },
+    {
+      "level": 1,
+      "move": "healing-wish"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "after-you"
+    },
+    {
+      "level": 1,
+      "move": "stored-power"
+    },
+    {
+      "level": 1,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 1,
+      "move": "moonblast"
+    },
+    {
+      "level": 1,
+      "move": "spotlight"
+    },
+    {
+      "level": 1,
+      "move": "life-dew"
+    },
+    {
+      "level": 5,
+      "move": "fairy-wind"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 15,
+      "move": "draining-kiss"
+    },
+    {
+      "level": 21,
+      "move": "calm-mind"
+    },
+    {
+      "level": 29,
+      "move": "psychic"
+    },
+    {
+      "level": 37,
+      "move": "moonblast"
+    },
+    {
+      "level": 47,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "fairy"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "cute-charm",
+    "magic-guard"
+  ],
+  "hidden_ability": "unaware",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0036.png",
+    "back": "res://assets/sprites/pokemon/back/0036.png",
+    "icon": "res://assets/sprites/pokemon/icon/0036.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0036.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0036.png"
+  }
+}

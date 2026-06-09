@@ -1,0 +1,191 @@
+{
+  "id": 194,
+  "name": "wooper",
+  "name_fr": "Axoloto",
+  "genus_fr": "Pokémon Poisson",
+  "description_fr": "Sur la terre ferme, il couvre son corps d’un fluide toxique qui le protège de la déshydratation.",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 45,
+    "defense": 45,
+    "sp_attack": 25,
+    "sp_defense": 25,
+    "speed": 15
+  },
+  "height": 4,
+  "weight": 85,
+  "exp_yield": 42,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 4,
+      "move": "rain-dance"
+    },
+    {
+      "level": 5,
+      "move": "mud-sport"
+    },
+    {
+      "level": 8,
+      "move": "mud-shot"
+    },
+    {
+      "level": 9,
+      "move": "mud-shot"
+    },
+    {
+      "level": 11,
+      "move": "slam"
+    },
+    {
+      "level": 12,
+      "move": "mist"
+    },
+    {
+      "level": 12,
+      "move": "haze"
+    },
+    {
+      "level": 15,
+      "move": "slam"
+    },
+    {
+      "level": 16,
+      "move": "slam"
+    },
+    {
+      "level": 16,
+      "move": "mud-shot"
+    },
+    {
+      "level": 19,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 21,
+      "move": "amnesia"
+    },
+    {
+      "level": 21,
+      "move": "yawn"
+    },
+    {
+      "level": 23,
+      "move": "amnesia"
+    },
+    {
+      "level": 24,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 28,
+      "move": "muddy-water"
+    },
+    {
+      "level": 29,
+      "move": "yawn"
+    },
+    {
+      "level": 31,
+      "move": "earthquake"
+    },
+    {
+      "level": 31,
+      "move": "yawn"
+    },
+    {
+      "level": 32,
+      "move": "amnesia"
+    },
+    {
+      "level": 33,
+      "move": "earthquake"
+    },
+    {
+      "level": 36,
+      "move": "earthquake"
+    },
+    {
+      "level": 36,
+      "move": "toxic"
+    },
+    {
+      "level": 37,
+      "move": "rain-dance"
+    },
+    {
+      "level": 40,
+      "move": "earthquake"
+    },
+    {
+      "level": 41,
+      "move": "rain-dance"
+    },
+    {
+      "level": 43,
+      "move": "mist"
+    },
+    {
+      "level": 43,
+      "move": "haze"
+    },
+    {
+      "level": 47,
+      "move": "muddy-water"
+    },
+    {
+      "level": 51,
+      "move": "mist"
+    },
+    {
+      "level": 51,
+      "move": "haze"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 195,
+      "method": "level",
+      "condition": 20
+    },
+    {
+      "into": 980,
+      "method": "level",
+      "condition": 20
+    }
+  ],
+  "egg_groups": [
+    "water1",
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "damp",
+    "water-absorb"
+  ],
+  "hidden_ability": "unaware",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0194.png",
+    "back": "res://assets/sprites/pokemon/back/0194.png",
+    "icon": "res://assets/sprites/pokemon/icon/0194.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0194.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0194.png"
+  }
+}

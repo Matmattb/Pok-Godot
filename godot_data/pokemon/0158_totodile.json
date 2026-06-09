@@ -1,0 +1,220 @@
+{
+  "id": 158,
+  "name": "totodile",
+  "name_fr": "Kaiminus",
+  "genus_fr": "Pokémon Mâchoire",
+  "description_fr": "Il broie tout ce qu’il trouve avec ses mâchoires puissantes. Même son Dresseur doit s’en méfier.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 65,
+    "defense": 64,
+    "sp_attack": 44,
+    "sp_defense": 48,
+    "speed": 43
+  },
+  "height": 6,
+  "weight": 95,
+  "exp_yield": 63,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 6,
+      "move": "water-gun"
+    },
+    {
+      "level": 7,
+      "move": "rage"
+    },
+    {
+      "level": 8,
+      "move": "rage"
+    },
+    {
+      "level": 8,
+      "move": "mud-slap"
+    },
+    {
+      "level": 9,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "bite"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 13,
+      "move": "scary-face"
+    },
+    {
+      "level": 15,
+      "move": "scary-face"
+    },
+    {
+      "level": 19,
+      "move": "ice-fang"
+    },
+    {
+      "level": 20,
+      "move": "bite"
+    },
+    {
+      "level": 20,
+      "move": "ice-fang"
+    },
+    {
+      "level": 22,
+      "move": "thrash"
+    },
+    {
+      "level": 22,
+      "move": "flail"
+    },
+    {
+      "level": 27,
+      "move": "scary-face"
+    },
+    {
+      "level": 27,
+      "move": "crunch"
+    },
+    {
+      "level": 29,
+      "move": "low-kick"
+    },
+    {
+      "level": 29,
+      "move": "slash"
+    },
+    {
+      "level": 29,
+      "move": "chip-away"
+    },
+    {
+      "level": 30,
+      "move": "slash"
+    },
+    {
+      "level": 33,
+      "move": "screech"
+    },
+    {
+      "level": 34,
+      "move": "screech"
+    },
+    {
+      "level": 34,
+      "move": "slash"
+    },
+    {
+      "level": 35,
+      "move": "slash"
+    },
+    {
+      "level": 36,
+      "move": "thrash"
+    },
+    {
+      "level": 36,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 37,
+      "move": "thrash"
+    },
+    {
+      "level": 41,
+      "move": "thrash"
+    },
+    {
+      "level": 41,
+      "move": "superpower"
+    },
+    {
+      "level": 41,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 43,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 43,
+      "move": "screech"
+    },
+    {
+      "level": 43,
+      "move": "superpower"
+    },
+    {
+      "level": 43,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 45,
+      "move": "superpower"
+    },
+    {
+      "level": 48,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "superpower"
+    },
+    {
+      "level": 50,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 52,
+      "move": "hydro-pump"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 159,
+      "method": "level",
+      "condition": 18
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "torrent"
+  ],
+  "hidden_ability": "sheer-force",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0158.png",
+    "back": "res://assets/sprites/pokemon/back/0158.png",
+    "icon": "res://assets/sprites/pokemon/icon/0158.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0158.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0158.png"
+  }
+}

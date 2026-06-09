@@ -1,0 +1,289 @@
+{
+  "id": 211,
+  "name": "qwilfish",
+  "name_fr": "Qwilfish",
+  "genus_fr": "Pokémon Bouboule",
+  "description_fr": "Il envoie ses piquants empoisonnés à la ronde. Sa forme sphérique en fait un piètre nageur.",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 95,
+    "defense": 85,
+    "sp_attack": 55,
+    "sp_defense": 55,
+    "speed": 85
+  },
+  "height": 5,
+  "weight": 39,
+  "exp_yield": 88,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 1,
+      "move": "spikes"
+    },
+    {
+      "level": 1,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 1,
+      "move": "fell-stinger"
+    },
+    {
+      "level": 4,
+      "move": "harden"
+    },
+    {
+      "level": 8,
+      "move": "water-gun"
+    },
+    {
+      "level": 9,
+      "move": "harden"
+    },
+    {
+      "level": 9,
+      "move": "minimize"
+    },
+    {
+      "level": 10,
+      "move": "harden"
+    },
+    {
+      "level": 10,
+      "move": "minimize"
+    },
+    {
+      "level": 12,
+      "move": "fell-stinger"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 13,
+      "move": "bubble"
+    },
+    {
+      "level": 16,
+      "move": "minimize"
+    },
+    {
+      "level": 17,
+      "move": "rollout"
+    },
+    {
+      "level": 19,
+      "move": "water-gun"
+    },
+    {
+      "level": 20,
+      "move": "spikes"
+    },
+    {
+      "level": 21,
+      "move": "pin-missile"
+    },
+    {
+      "level": 21,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 24,
+      "move": "brine"
+    },
+    {
+      "level": 25,
+      "move": "stockpile"
+    },
+    {
+      "level": 25,
+      "move": "spit-up"
+    },
+    {
+      "level": 25,
+      "move": "revenge"
+    },
+    {
+      "level": 28,
+      "move": "pin-missile"
+    },
+    {
+      "level": 28,
+      "move": "revenge"
+    },
+    {
+      "level": 28,
+      "move": "poison-jab"
+    },
+    {
+      "level": 29,
+      "move": "revenge"
+    },
+    {
+      "level": 32,
+      "move": "pin-missile"
+    },
+    {
+      "level": 33,
+      "move": "take-down"
+    },
+    {
+      "level": 33,
+      "move": "brine"
+    },
+    {
+      "level": 36,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 37,
+      "move": "take-down"
+    },
+    {
+      "level": 37,
+      "move": "pin-missile"
+    },
+    {
+      "level": 37,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 40,
+      "move": "stockpile"
+    },
+    {
+      "level": 40,
+      "move": "spit-up"
+    },
+    {
+      "level": 40,
+      "move": "poison-jab"
+    },
+    {
+      "level": 41,
+      "move": "take-down"
+    },
+    {
+      "level": 44,
+      "move": "toxic"
+    },
+    {
+      "level": 44,
+      "move": "stockpile"
+    },
+    {
+      "level": 44,
+      "move": "spit-up"
+    },
+    {
+      "level": 45,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 45,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 46,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 48,
+      "move": "take-down"
+    },
+    {
+      "level": 48,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 49,
+      "move": "poison-jab"
+    },
+    {
+      "level": 52,
+      "move": "toxic"
+    },
+    {
+      "level": 52,
+      "move": "acupressure"
+    },
+    {
+      "level": 53,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 56,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 56,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 57,
+      "move": "hydro-pump"
+    },
+    {
+      "level": 60,
+      "move": "acupressure"
+    },
+    {
+      "level": 60,
+      "move": "fell-stinger"
+    },
+    {
+      "level": 66,
+      "move": "destiny-bond"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 904,
+      "method": "unknown",
+      "condition": null
+    }
+  ],
+  "egg_groups": [
+    "water2"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "poison-point",
+    "swift-swim"
+  ],
+  "hidden_ability": "intimidate",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0211.png",
+    "back": "res://assets/sprites/pokemon/back/0211.png",
+    "icon": "res://assets/sprites/pokemon/icon/0211.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0211.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0211.png"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "id": 244,
+  "name": "entei",
+  "name_fr": "Entei",
+  "genus_fr": "Pokémon Volcan",
+  "description_fr": "On raconte qu’à chaque fois qu’il rugit, un volcan entre en éruption quelque part.",
+  "types": [
+    "fire"
+  ],
+  "base_stats": {
+    "hp": 115,
+    "attack": 115,
+    "defense": 85,
+    "sp_attack": 90,
+    "sp_defense": 75,
+    "speed": 100
+  },
+  "height": 21,
+  "weight": 1980,
+  "exp_yield": 261,
+  "exp_curve": "slow",
+  "catch_rate": 3,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "stomp"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "bite"
+    },
+    {
+      "level": 1,
+      "move": "ember"
+    },
+    {
+      "level": 1,
+      "move": "smokescreen"
+    },
+    {
+      "level": 1,
+      "move": "sacred-fire"
+    },
+    {
+      "level": 1,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 1,
+      "move": "eruption"
+    },
+    {
+      "level": 1,
+      "move": "extrasensory"
+    },
+    {
+      "level": 1,
+      "move": "lava-plume"
+    },
+    {
+      "level": 6,
+      "move": "flame-wheel"
+    },
+    {
+      "level": 8,
+      "move": "ember"
+    },
+    {
+      "level": 11,
+      "move": "ember"
+    },
+    {
+      "level": 12,
+      "move": "bite"
+    },
+    {
+      "level": 15,
+      "move": "roar"
+    },
+    {
+      "level": 18,
+      "move": "calm-mind"
+    },
+    {
+      "level": 21,
+      "move": "roar"
+    },
+    {
+      "level": 22,
+      "move": "fire-spin"
+    },
+    {
+      "level": 24,
+      "move": "roar"
+    },
+    {
+      "level": 29,
+      "move": "stomp"
+    },
+    {
+      "level": 30,
+      "move": "fire-fang"
+    },
+    {
+      "level": 31,
+      "move": "fire-spin"
+    },
+    {
+      "level": 36,
+      "move": "flamethrower"
+    },
+    {
+      "level": 36,
+      "move": "scary-face"
+    },
+    {
+      "level": 41,
+      "move": "stomp"
+    },
+    {
+      "level": 42,
+      "move": "crunch"
+    },
+    {
+      "level": 43,
+      "move": "swagger"
+    },
+    {
+      "level": 48,
+      "move": "extrasensory"
+    },
+    {
+      "level": 50,
+      "move": "fire-fang"
+    },
+    {
+      "level": 51,
+      "move": "flamethrower"
+    },
+    {
+      "level": 54,
+      "move": "lava-plume"
+    },
+    {
+      "level": 57,
+      "move": "lava-plume"
+    },
+    {
+      "level": 60,
+      "move": "swagger"
+    },
+    {
+      "level": 61,
+      "move": "swagger"
+    },
+    {
+      "level": 64,
+      "move": "extrasensory"
+    },
+    {
+      "level": 66,
+      "move": "sunny-day"
+    },
+    {
+      "level": 71,
+      "move": "fire-blast"
+    },
+    {
+      "level": 72,
+      "move": "fire-blast"
+    },
+    {
+      "level": 78,
+      "move": "eruption"
+    },
+    {
+      "level": 78,
+      "move": "calm-mind"
+    },
+    {
+      "level": 81,
+      "move": "calm-mind"
+    },
+    {
+      "level": 85,
+      "move": "eruption"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "no-eggs"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "pressure"
+  ],
+  "hidden_ability": "inner-focus",
+  "is_legendary": true,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0244.png",
+    "back": "res://assets/sprites/pokemon/back/0244.png",
+    "icon": "res://assets/sprites/pokemon/icon/0244.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0244.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0244.png"
+  }
+}

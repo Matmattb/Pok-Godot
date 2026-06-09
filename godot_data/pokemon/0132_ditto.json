@@ -1,0 +1,49 @@
+{
+  "id": 132,
+  "name": "ditto",
+  "name_fr": "Métamorph",
+  "genus_fr": "Pokémon Morphing",
+  "description_fr": "Il a la capacité de modifier sa structure cellulaire pour prendre l’apparence de ce qu’il voit.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 48,
+    "attack": 48,
+    "defense": 48,
+    "sp_attack": 48,
+    "sp_defense": 48,
+    "speed": 48
+  },
+  "height": 3,
+  "weight": 40,
+  "exp_yield": 101,
+  "exp_curve": "medium_fast",
+  "catch_rate": 35,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "transform"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "ditto"
+  ],
+  "gender_ratio": -1.0,
+  "abilities": [
+    "limber"
+  ],
+  "hidden_ability": "imposter",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0132.png",
+    "back": "res://assets/sprites/pokemon/back/0132.png",
+    "icon": "res://assets/sprites/pokemon/icon/0132.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0132.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0132.png"
+  }
+}

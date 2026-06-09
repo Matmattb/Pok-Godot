@@ -1,0 +1,241 @@
+{
+  "id": 220,
+  "name": "swinub",
+  "name_fr": "Marcacrin",
+  "genus_fr": "Pokémon Cochon",
+  "description_fr": "Son nez très sensible détecte champignons, Baies et sources chaudes enfouis sous la glace.",
+  "types": [
+    "ice",
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 50,
+    "defense": 40,
+    "sp_attack": 30,
+    "sp_defense": 30,
+    "speed": 50
+  },
+  "height": 4,
+  "weight": 65,
+  "exp_yield": 50,
+  "exp_curve": "slow",
+  "catch_rate": 225,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "mud-slap"
+    },
+    {
+      "level": 1,
+      "move": "odor-sleuth"
+    },
+    {
+      "level": 4,
+      "move": "mud-sport"
+    },
+    {
+      "level": 5,
+      "move": "powder-snow"
+    },
+    {
+      "level": 5,
+      "move": "mud-sport"
+    },
+    {
+      "level": 6,
+      "move": "ice-shard"
+    },
+    {
+      "level": 8,
+      "move": "powder-snow"
+    },
+    {
+      "level": 10,
+      "move": "flail"
+    },
+    {
+      "level": 10,
+      "move": "powder-snow"
+    },
+    {
+      "level": 11,
+      "move": "mud-slap"
+    },
+    {
+      "level": 11,
+      "move": "bulldoze"
+    },
+    {
+      "level": 13,
+      "move": "mud-slap"
+    },
+    {
+      "level": 14,
+      "move": "endure"
+    },
+    {
+      "level": 15,
+      "move": "ice-shard"
+    },
+    {
+      "level": 16,
+      "move": "endure"
+    },
+    {
+      "level": 18,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 18,
+      "move": "icicle-crash"
+    },
+    {
+      "level": 19,
+      "move": "endure"
+    },
+    {
+      "level": 20,
+      "move": "mist"
+    },
+    {
+      "level": 20,
+      "move": "mud-bomb"
+    },
+    {
+      "level": 21,
+      "move": "icy-wind"
+    },
+    {
+      "level": 24,
+      "move": "ice-shard"
+    },
+    {
+      "level": 25,
+      "move": "icy-wind"
+    },
+    {
+      "level": 25,
+      "move": "endure"
+    },
+    {
+      "level": 25,
+      "move": "high-horsepower"
+    },
+    {
+      "level": 28,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "ice-shard"
+    },
+    {
+      "level": 30,
+      "move": "icy-wind"
+    },
+    {
+      "level": 32,
+      "move": "take-down"
+    },
+    {
+      "level": 34,
+      "move": "ancient-power"
+    },
+    {
+      "level": 35,
+      "move": "mist"
+    },
+    {
+      "level": 35,
+      "move": "amnesia"
+    },
+    {
+      "level": 37,
+      "move": "mist"
+    },
+    {
+      "level": 37,
+      "move": "earthquake"
+    },
+    {
+      "level": 40,
+      "move": "take-down"
+    },
+    {
+      "level": 40,
+      "move": "mist"
+    },
+    {
+      "level": 40,
+      "move": "flail"
+    },
+    {
+      "level": 43,
+      "move": "blizzard"
+    },
+    {
+      "level": 44,
+      "move": "blizzard"
+    },
+    {
+      "level": 45,
+      "move": "earthquake"
+    },
+    {
+      "level": 46,
+      "move": "blizzard"
+    },
+    {
+      "level": 48,
+      "move": "amnesia"
+    },
+    {
+      "level": 49,
+      "move": "amnesia"
+    },
+    {
+      "level": 50,
+      "move": "blizzard"
+    },
+    {
+      "level": 52,
+      "move": "double-edge"
+    },
+    {
+      "level": 55,
+      "move": "amnesia"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 221,
+      "method": "level",
+      "condition": 33
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "oblivious",
+    "snow-cloak"
+  ],
+  "hidden_ability": "thick-fat",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0220.png",
+    "back": "res://assets/sprites/pokemon/back/0220.png",
+    "icon": "res://assets/sprites/pokemon/icon/0220.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0220.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0220.png"
+  }
+}

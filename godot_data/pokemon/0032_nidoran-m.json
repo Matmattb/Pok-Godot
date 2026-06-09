@@ -1,0 +1,253 @@
+{
+  "id": 32,
+  "name": "nidoran-m",
+  "name_fr": "Nidoran (M)",
+  "genus_fr": "Pokémon Vénépic",
+  "description_fr": "Il jauge le terrain en laissant ses oreilles dépasser de l’herbe. Il se défend avec sa corne toxique.",
+  "types": [
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 46,
+    "attack": 57,
+    "defense": 40,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 50
+  },
+  "height": 5,
+  "weight": 90,
+  "exp_yield": 55,
+  "exp_curve": "medium_slow",
+  "catch_rate": 235,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "poison-sting"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 3,
+      "move": "focus-energy"
+    },
+    {
+      "level": 5,
+      "move": "peck"
+    },
+    {
+      "level": 6,
+      "move": "poison-sting"
+    },
+    {
+      "level": 7,
+      "move": "focus-energy"
+    },
+    {
+      "level": 8,
+      "move": "horn-attack"
+    },
+    {
+      "level": 8,
+      "move": "focus-energy"
+    },
+    {
+      "level": 9,
+      "move": "double-kick"
+    },
+    {
+      "level": 10,
+      "move": "focus-energy"
+    },
+    {
+      "level": 12,
+      "move": "double-kick"
+    },
+    {
+      "level": 12,
+      "move": "horn-attack"
+    },
+    {
+      "level": 13,
+      "move": "poison-sting"
+    },
+    {
+      "level": 14,
+      "move": "poison-sting"
+    },
+    {
+      "level": 15,
+      "move": "fury-attack"
+    },
+    {
+      "level": 15,
+      "move": "helping-hand"
+    },
+    {
+      "level": 17,
+      "move": "poison-sting"
+    },
+    {
+      "level": 18,
+      "move": "toxic"
+    },
+    {
+      "level": 19,
+      "move": "fury-attack"
+    },
+    {
+      "level": 20,
+      "move": "horn-attack"
+    },
+    {
+      "level": 20,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 21,
+      "move": "horn-attack"
+    },
+    {
+      "level": 21,
+      "move": "fury-attack"
+    },
+    {
+      "level": 21,
+      "move": "focus-energy"
+    },
+    {
+      "level": 23,
+      "move": "focus-energy"
+    },
+    {
+      "level": 23,
+      "move": "helping-hand"
+    },
+    {
+      "level": 24,
+      "move": "poison-jab"
+    },
+    {
+      "level": 25,
+      "move": "double-kick"
+    },
+    {
+      "level": 25,
+      "move": "helping-hand"
+    },
+    {
+      "level": 27,
+      "move": "horn-drill"
+    },
+    {
+      "level": 29,
+      "move": "fury-attack"
+    },
+    {
+      "level": 30,
+      "move": "horn-attack"
+    },
+    {
+      "level": 30,
+      "move": "fury-attack"
+    },
+    {
+      "level": 31,
+      "move": "toxic-spikes"
+    },
+    {
+      "level": 33,
+      "move": "flatter"
+    },
+    {
+      "level": 35,
+      "move": "helping-hand"
+    },
+    {
+      "level": 36,
+      "move": "horn-drill"
+    },
+    {
+      "level": 37,
+      "move": "poison-jab"
+    },
+    {
+      "level": 38,
+      "move": "horn-drill"
+    },
+    {
+      "level": 38,
+      "move": "flatter"
+    },
+    {
+      "level": 40,
+      "move": "toxic"
+    },
+    {
+      "level": 43,
+      "move": "double-kick"
+    },
+    {
+      "level": 43,
+      "move": "captivate"
+    },
+    {
+      "level": 45,
+      "move": "horn-drill"
+    },
+    {
+      "level": 45,
+      "move": "flatter"
+    },
+    {
+      "level": 47,
+      "move": "horn-drill"
+    },
+    {
+      "level": 50,
+      "move": "poison-jab"
+    },
+    {
+      "level": 55,
+      "move": "earth-power"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 33,
+      "method": "level",
+      "condition": 16
+    }
+  ],
+  "egg_groups": [
+    "monster",
+    "ground"
+  ],
+  "gender_ratio": 1.0,
+  "abilities": [
+    "poison-point",
+    "rivalry"
+  ],
+  "hidden_ability": "hustle",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0032.png",
+    "back": "res://assets/sprites/pokemon/back/0032.png",
+    "icon": "res://assets/sprites/pokemon/icon/0032.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0032.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0032.png"
+  }
+}

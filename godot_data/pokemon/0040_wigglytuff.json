@@ -1,0 +1,147 @@
+{
+  "id": 40,
+  "name": "wigglytuff",
+  "name_fr": "Grodoudou",
+  "genus_fr": "Pokémon Bouboule",
+  "description_fr": "Sa fourrure est d’une douceur incomparable au toucher. Il peut gonfler en aspirant de l’air.",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "base_stats": {
+    "hp": 140,
+    "attack": 70,
+    "defense": 45,
+    "sp_attack": 85,
+    "sp_defense": 50,
+    "speed": 45
+  },
+  "height": 10,
+  "weight": 120,
+  "exp_yield": 196,
+  "exp_curve": "fast",
+  "catch_rate": 50,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "pound"
+    },
+    {
+      "level": 1,
+      "move": "double-slap"
+    },
+    {
+      "level": 1,
+      "move": "body-slam"
+    },
+    {
+      "level": 1,
+      "move": "double-edge"
+    },
+    {
+      "level": 1,
+      "move": "sing"
+    },
+    {
+      "level": 1,
+      "move": "disable"
+    },
+    {
+      "level": 1,
+      "move": "mimic"
+    },
+    {
+      "level": 1,
+      "move": "minimize"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "bide"
+    },
+    {
+      "level": 1,
+      "move": "rest"
+    },
+    {
+      "level": 1,
+      "move": "sweet-kiss"
+    },
+    {
+      "level": 1,
+      "move": "charm"
+    },
+    {
+      "level": 1,
+      "move": "stockpile"
+    },
+    {
+      "level": 1,
+      "move": "spit-up"
+    },
+    {
+      "level": 1,
+      "move": "swallow"
+    },
+    {
+      "level": 1,
+      "move": "hyper-voice"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 1,
+      "move": "copycat"
+    },
+    {
+      "level": 1,
+      "move": "round"
+    },
+    {
+      "level": 1,
+      "move": "echoed-voice"
+    },
+    {
+      "level": 1,
+      "move": "disarming-voice"
+    },
+    {
+      "level": 1,
+      "move": "play-rough"
+    },
+    {
+      "level": 5,
+      "move": "play-rough"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "fairy"
+  ],
+  "gender_ratio": 0.25,
+  "abilities": [
+    "cute-charm",
+    "competitive"
+  ],
+  "hidden_ability": "frisk",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0040.png",
+    "back": "res://assets/sprites/pokemon/back/0040.png",
+    "icon": "res://assets/sprites/pokemon/icon/0040.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0040.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0040.png"
+  }
+}

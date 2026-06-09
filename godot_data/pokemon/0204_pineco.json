@@ -1,0 +1,191 @@
+{
+  "id": 204,
+  "name": "pineco",
+  "name_fr": "Pomdepik",
+  "genus_fr": "Pokémon Ver Caché",
+  "description_fr": "Il ressemble à une pomme de pin. Sa carapace le protège des Pokémon Oiseaux qui le picorent par erreur.",
+  "types": [
+    "bug"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 65,
+    "defense": 90,
+    "sp_attack": 35,
+    "sp_defense": 35,
+    "speed": 15
+  },
+  "height": 6,
+  "weight": 72,
+  "exp_yield": 58,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "protect"
+    },
+    {
+      "level": 6,
+      "move": "self-destruct"
+    },
+    {
+      "level": 8,
+      "move": "self-destruct"
+    },
+    {
+      "level": 9,
+      "move": "take-down"
+    },
+    {
+      "level": 9,
+      "move": "bug-bite"
+    },
+    {
+      "level": 12,
+      "move": "take-down"
+    },
+    {
+      "level": 12,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 15,
+      "move": "take-down"
+    },
+    {
+      "level": 17,
+      "move": "bide"
+    },
+    {
+      "level": 17,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 20,
+      "move": "bide"
+    },
+    {
+      "level": 20,
+      "move": "rollout"
+    },
+    {
+      "level": 20,
+      "move": "natural-gift"
+    },
+    {
+      "level": 20,
+      "move": "autotomize"
+    },
+    {
+      "level": 22,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 23,
+      "move": "curse"
+    },
+    {
+      "level": 23,
+      "move": "spikes"
+    },
+    {
+      "level": 23,
+      "move": "rollout"
+    },
+    {
+      "level": 23,
+      "move": "natural-gift"
+    },
+    {
+      "level": 28,
+      "move": "spikes"
+    },
+    {
+      "level": 28,
+      "move": "payback"
+    },
+    {
+      "level": 29,
+      "move": "bide"
+    },
+    {
+      "level": 31,
+      "move": "explosion"
+    },
+    {
+      "level": 31,
+      "move": "payback"
+    },
+    {
+      "level": 34,
+      "move": "explosion"
+    },
+    {
+      "level": 34,
+      "move": "iron-defense"
+    },
+    {
+      "level": 36,
+      "move": "explosion"
+    },
+    {
+      "level": 39,
+      "move": "iron-defense"
+    },
+    {
+      "level": 39,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 42,
+      "move": "double-edge"
+    },
+    {
+      "level": 42,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 43,
+      "move": "spikes"
+    },
+    {
+      "level": 45,
+      "move": "double-edge"
+    },
+    {
+      "level": 50,
+      "move": "double-edge"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 205,
+      "method": "level",
+      "condition": 31
+    }
+  ],
+  "egg_groups": [
+    "bug"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "sturdy"
+  ],
+  "hidden_ability": "overcoat",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0204.png",
+    "back": "res://assets/sprites/pokemon/back/0204.png",
+    "icon": "res://assets/sprites/pokemon/icon/0204.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0204.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0204.png"
+  }
+}

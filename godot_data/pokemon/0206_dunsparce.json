@@ -1,0 +1,496 @@
+{
+  "id": 206,
+  "name": "dunsparce",
+  "name_fr": "Insolourdo",
+  "genus_fr": "Pokémon Serpent",
+  "description_fr": "Son nid est un véritable labyrinthe qu’il creuse à l’aide de sa queue. Il sait à peine voler.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 100,
+    "attack": 70,
+    "defense": 70,
+    "sp_attack": 65,
+    "sp_defense": 65,
+    "speed": 45
+  },
+  "height": 15,
+  "weight": 140,
+  "exp_yield": 145,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "rage"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 1,
+      "move": "flail"
+    },
+    {
+      "level": 3,
+      "move": "rollout"
+    },
+    {
+      "level": 4,
+      "move": "defense-curl"
+    },
+    {
+      "level": 4,
+      "move": "mud-slap"
+    },
+    {
+      "level": 4,
+      "move": "rollout"
+    },
+    {
+      "level": 5,
+      "move": "defense-curl"
+    },
+    {
+      "level": 6,
+      "move": "spite"
+    },
+    {
+      "level": 7,
+      "move": "spite"
+    },
+    {
+      "level": 8,
+      "move": "rollout"
+    },
+    {
+      "level": 8,
+      "move": "pursuit"
+    },
+    {
+      "level": 8,
+      "move": "yawn"
+    },
+    {
+      "level": 9,
+      "move": "yawn"
+    },
+    {
+      "level": 10,
+      "move": "pursuit"
+    },
+    {
+      "level": 11,
+      "move": "screech"
+    },
+    {
+      "level": 11,
+      "move": "yawn"
+    },
+    {
+      "level": 12,
+      "move": "glare"
+    },
+    {
+      "level": 13,
+      "move": "screech"
+    },
+    {
+      "level": 13,
+      "move": "glare"
+    },
+    {
+      "level": 13,
+      "move": "mud-slap"
+    },
+    {
+      "level": 13,
+      "move": "yawn"
+    },
+    {
+      "level": 14,
+      "move": "glare"
+    },
+    {
+      "level": 16,
+      "move": "screech"
+    },
+    {
+      "level": 16,
+      "move": "rollout"
+    },
+    {
+      "level": 16,
+      "move": "ancient-power"
+    },
+    {
+      "level": 16,
+      "move": "yawn"
+    },
+    {
+      "level": 17,
+      "move": "rollout"
+    },
+    {
+      "level": 18,
+      "move": "body-slam"
+    },
+    {
+      "level": 18,
+      "move": "spite"
+    },
+    {
+      "level": 18,
+      "move": "ancient-power"
+    },
+    {
+      "level": 19,
+      "move": "ancient-power"
+    },
+    {
+      "level": 20,
+      "move": "spite"
+    },
+    {
+      "level": 20,
+      "move": "ancient-power"
+    },
+    {
+      "level": 21,
+      "move": "body-slam"
+    },
+    {
+      "level": 21,
+      "move": "spite"
+    },
+    {
+      "level": 21,
+      "move": "rollout"
+    },
+    {
+      "level": 21,
+      "move": "drill-run"
+    },
+    {
+      "level": 22,
+      "move": "take-down"
+    },
+    {
+      "level": 23,
+      "move": "roost"
+    },
+    {
+      "level": 23,
+      "move": "drill-run"
+    },
+    {
+      "level": 24,
+      "move": "spite"
+    },
+    {
+      "level": 24,
+      "move": "pursuit"
+    },
+    {
+      "level": 24,
+      "move": "drill-run"
+    },
+    {
+      "level": 25,
+      "move": "pursuit"
+    },
+    {
+      "level": 25,
+      "move": "roost"
+    },
+    {
+      "level": 26,
+      "move": "take-down"
+    },
+    {
+      "level": 26,
+      "move": "pursuit"
+    },
+    {
+      "level": 26,
+      "move": "roost"
+    },
+    {
+      "level": 28,
+      "move": "take-down"
+    },
+    {
+      "level": 28,
+      "move": "screech"
+    },
+    {
+      "level": 28,
+      "move": "glare"
+    },
+    {
+      "level": 28,
+      "move": "yawn"
+    },
+    {
+      "level": 28,
+      "move": "coil"
+    },
+    {
+      "level": 29,
+      "move": "screech"
+    },
+    {
+      "level": 30,
+      "move": "screech"
+    },
+    {
+      "level": 31,
+      "move": "dig"
+    },
+    {
+      "level": 31,
+      "move": "screech"
+    },
+    {
+      "level": 31,
+      "move": "pursuit"
+    },
+    {
+      "level": 31,
+      "move": "coil"
+    },
+    {
+      "level": 32,
+      "move": "body-slam"
+    },
+    {
+      "level": 32,
+      "move": "hyper-drill"
+    },
+    {
+      "level": 33,
+      "move": "dig"
+    },
+    {
+      "level": 33,
+      "move": "glare"
+    },
+    {
+      "level": 33,
+      "move": "roost"
+    },
+    {
+      "level": 34,
+      "move": "take-down"
+    },
+    {
+      "level": 34,
+      "move": "double-edge"
+    },
+    {
+      "level": 34,
+      "move": "screech"
+    },
+    {
+      "level": 36,
+      "move": "take-down"
+    },
+    {
+      "level": 36,
+      "move": "double-edge"
+    },
+    {
+      "level": 36,
+      "move": "glare"
+    },
+    {
+      "level": 36,
+      "move": "roost"
+    },
+    {
+      "level": 37,
+      "move": "take-down"
+    },
+    {
+      "level": 37,
+      "move": "coil"
+    },
+    {
+      "level": 38,
+      "move": "take-down"
+    },
+    {
+      "level": 38,
+      "move": "double-edge"
+    },
+    {
+      "level": 38,
+      "move": "endeavor"
+    },
+    {
+      "level": 40,
+      "move": "endure"
+    },
+    {
+      "level": 40,
+      "move": "roost"
+    },
+    {
+      "level": 40,
+      "move": "dragon-rush"
+    },
+    {
+      "level": 41,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "ancient-power"
+    },
+    {
+      "level": 41,
+      "move": "endeavor"
+    },
+    {
+      "level": 41,
+      "move": "air-slash"
+    },
+    {
+      "level": 43,
+      "move": "air-slash"
+    },
+    {
+      "level": 43,
+      "move": "dragon-rush"
+    },
+    {
+      "level": 43,
+      "move": "coil"
+    },
+    {
+      "level": 43,
+      "move": "drill-run"
+    },
+    {
+      "level": 44,
+      "move": "flail"
+    },
+    {
+      "level": 44,
+      "move": "dragon-rush"
+    },
+    {
+      "level": 44,
+      "move": "coil"
+    },
+    {
+      "level": 45,
+      "move": "dig"
+    },
+    {
+      "level": 46,
+      "move": "endure"
+    },
+    {
+      "level": 46,
+      "move": "endeavor"
+    },
+    {
+      "level": 46,
+      "move": "dragon-rush"
+    },
+    {
+      "level": 48,
+      "move": "double-edge"
+    },
+    {
+      "level": 48,
+      "move": "flail"
+    },
+    {
+      "level": 48,
+      "move": "endure"
+    },
+    {
+      "level": 48,
+      "move": "ancient-power"
+    },
+    {
+      "level": 48,
+      "move": "coil"
+    },
+    {
+      "level": 49,
+      "move": "flail"
+    },
+    {
+      "level": 49,
+      "move": "endeavor"
+    },
+    {
+      "level": 51,
+      "move": "flail"
+    },
+    {
+      "level": 51,
+      "move": "endeavor"
+    },
+    {
+      "level": 52,
+      "move": "double-edge"
+    },
+    {
+      "level": 52,
+      "move": "endeavor"
+    },
+    {
+      "level": 53,
+      "move": "dig"
+    },
+    {
+      "level": 53,
+      "move": "flail"
+    },
+    {
+      "level": 56,
+      "move": "endeavor"
+    },
+    {
+      "level": 58,
+      "move": "endeavor"
+    },
+    {
+      "level": 63,
+      "move": "flail"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 982,
+      "method": "move",
+      "condition": "hyper-drill"
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "serene-grace",
+    "run-away"
+  ],
+  "hidden_ability": "rattled",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0206.png",
+    "back": "res://assets/sprites/pokemon/back/0206.png",
+    "icon": "res://assets/sprites/pokemon/icon/0206.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0206.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0206.png"
+  }
+}

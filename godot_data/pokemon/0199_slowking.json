@@ -1,0 +1,284 @@
+{
+  "id": 199,
+  "name": "slowking",
+  "name_fr": "Roigada",
+  "genus_fr": "Pokémon Royal",
+  "description_fr": "La morsure de Kokiyas a fait de lui un génie dont l’intelligence rivalise avec celle d’un prix Nobel.",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "base_stats": {
+    "hp": 95,
+    "attack": 75,
+    "defense": 80,
+    "sp_attack": 100,
+    "sp_defense": 110,
+    "speed": 30
+  },
+  "height": 20,
+  "weight": 795,
+  "exp_yield": 172,
+  "exp_curve": "medium_fast",
+  "catch_rate": 70,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "water-gun"
+    },
+    {
+      "level": 1,
+      "move": "curse"
+    },
+    {
+      "level": 1,
+      "move": "swagger"
+    },
+    {
+      "level": 1,
+      "move": "hidden-power"
+    },
+    {
+      "level": 1,
+      "move": "yawn"
+    },
+    {
+      "level": 1,
+      "move": "power-gem"
+    },
+    {
+      "level": 1,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 1,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 5,
+      "move": "growl"
+    },
+    {
+      "level": 6,
+      "move": "growl"
+    },
+    {
+      "level": 9,
+      "move": "water-gun"
+    },
+    {
+      "level": 9,
+      "move": "yawn"
+    },
+    {
+      "level": 11,
+      "move": "water-gun"
+    },
+    {
+      "level": 12,
+      "move": "confusion"
+    },
+    {
+      "level": 13,
+      "move": "water-gun"
+    },
+    {
+      "level": 14,
+      "move": "confusion"
+    },
+    {
+      "level": 15,
+      "move": "disable"
+    },
+    {
+      "level": 15,
+      "move": "water-gun"
+    },
+    {
+      "level": 15,
+      "move": "confusion"
+    },
+    {
+      "level": 17,
+      "move": "confusion"
+    },
+    {
+      "level": 18,
+      "move": "water-pulse"
+    },
+    {
+      "level": 19,
+      "move": "disable"
+    },
+    {
+      "level": 20,
+      "move": "disable"
+    },
+    {
+      "level": 20,
+      "move": "confusion"
+    },
+    {
+      "level": 21,
+      "move": "headbutt"
+    },
+    {
+      "level": 23,
+      "move": "headbutt"
+    },
+    {
+      "level": 24,
+      "move": "disable"
+    },
+    {
+      "level": 24,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 25,
+      "move": "headbutt"
+    },
+    {
+      "level": 27,
+      "move": "amnesia"
+    },
+    {
+      "level": 28,
+      "move": "water-pulse"
+    },
+    {
+      "level": 29,
+      "move": "headbutt"
+    },
+    {
+      "level": 29,
+      "move": "disable"
+    },
+    {
+      "level": 29,
+      "move": "water-pulse"
+    },
+    {
+      "level": 30,
+      "move": "surf"
+    },
+    {
+      "level": 32,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 33,
+      "move": "slack-off"
+    },
+    {
+      "level": 34,
+      "move": "headbutt"
+    },
+    {
+      "level": 34,
+      "move": "zen-headbutt"
+    },
+    {
+      "level": 36,
+      "move": "psychic"
+    },
+    {
+      "level": 36,
+      "move": "swagger"
+    },
+    {
+      "level": 36,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 39,
+      "move": "psych-up"
+    },
+    {
+      "level": 39,
+      "move": "nasty-plot"
+    },
+    {
+      "level": 40,
+      "move": "psychic"
+    },
+    {
+      "level": 41,
+      "move": "swagger"
+    },
+    {
+      "level": 42,
+      "move": "rain-dance"
+    },
+    {
+      "level": 43,
+      "move": "swagger"
+    },
+    {
+      "level": 45,
+      "move": "psychic"
+    },
+    {
+      "level": 45,
+      "move": "heal-pulse"
+    },
+    {
+      "level": 47,
+      "move": "psych-up"
+    },
+    {
+      "level": 48,
+      "move": "psychic"
+    },
+    {
+      "level": 49,
+      "move": "trump-card"
+    },
+    {
+      "level": 53,
+      "move": "trump-card"
+    },
+    {
+      "level": 54,
+      "move": "psych-up"
+    },
+    {
+      "level": 57,
+      "move": "psych-up"
+    },
+    {
+      "level": 58,
+      "move": "heal-pulse"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "monster",
+    "water1"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "oblivious",
+    "own-tempo"
+  ],
+  "hidden_ability": "regenerator",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0199.png",
+    "back": "res://assets/sprites/pokemon/back/0199.png",
+    "icon": "res://assets/sprites/pokemon/icon/0199.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0199.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0199.png"
+  }
+}

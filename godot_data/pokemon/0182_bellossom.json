@@ -1,0 +1,177 @@
+{
+  "id": 182,
+  "name": "bellossom",
+  "name_fr": "Joliflor",
+  "genus_fr": "Pokémon Fleur",
+  "description_fr": "À la fin de la saison des pluies, il sort danser en plein air, attiré par la chaleur du soleil.",
+  "types": [
+    "grass"
+  ],
+  "base_stats": {
+    "hp": 75,
+    "attack": 80,
+    "defense": 95,
+    "sp_attack": 90,
+    "sp_defense": 100,
+    "speed": 50
+  },
+  "height": 4,
+  "weight": 58,
+  "exp_yield": 221,
+  "exp_curve": "medium_slow",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 0,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 1,
+      "move": "acid"
+    },
+    {
+      "level": 1,
+      "move": "absorb"
+    },
+    {
+      "level": 1,
+      "move": "mega-drain"
+    },
+    {
+      "level": 1,
+      "move": "growth"
+    },
+    {
+      "level": 1,
+      "move": "poison-powder"
+    },
+    {
+      "level": 1,
+      "move": "stun-spore"
+    },
+    {
+      "level": 1,
+      "move": "sleep-powder"
+    },
+    {
+      "level": 1,
+      "move": "petal-dance"
+    },
+    {
+      "level": 1,
+      "move": "toxic"
+    },
+    {
+      "level": 1,
+      "move": "giga-drain"
+    },
+    {
+      "level": 1,
+      "move": "sweet-scent"
+    },
+    {
+      "level": 1,
+      "move": "moonlight"
+    },
+    {
+      "level": 1,
+      "move": "sunny-day"
+    },
+    {
+      "level": 1,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 1,
+      "move": "leaf-blade"
+    },
+    {
+      "level": 1,
+      "move": "leaf-storm"
+    },
+    {
+      "level": 1,
+      "move": "quiver-dance"
+    },
+    {
+      "level": 1,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 1,
+      "move": "grassy-terrain"
+    },
+    {
+      "level": 1,
+      "move": "moonblast"
+    },
+    {
+      "level": 23,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 24,
+      "move": "magical-leaf"
+    },
+    {
+      "level": 39,
+      "move": "quiver-dance"
+    },
+    {
+      "level": 44,
+      "move": "petal-dance"
+    },
+    {
+      "level": 49,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 50,
+      "move": "petal-blizzard"
+    },
+    {
+      "level": 53,
+      "move": "leaf-storm"
+    },
+    {
+      "level": 55,
+      "move": "solar-beam"
+    },
+    {
+      "level": 59,
+      "move": "petal-dance"
+    },
+    {
+      "level": 64,
+      "move": "leaf-storm"
+    },
+    {
+      "level": 69,
+      "move": "leaf-storm"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "plant"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "chlorophyll"
+  ],
+  "hidden_ability": "healer",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-ii",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0182.png",
+    "back": "res://assets/sprites/pokemon/back/0182.png",
+    "icon": "res://assets/sprites/pokemon/icon/0182.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0182.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0182.png"
+  }
+}

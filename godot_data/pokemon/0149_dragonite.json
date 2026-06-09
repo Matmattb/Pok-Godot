@@ -1,0 +1,295 @@
+{
+  "id": 149,
+  "name": "dragonite",
+  "name_fr": "Dracolosse",
+  "genus_fr": "Pokémon Dragon",
+  "description_fr": "On raconte qu’il vit quelque part en mer. Il guide les équipages naufragés jusqu’à la terre ferme.",
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "base_stats": {
+    "hp": 91,
+    "attack": 134,
+    "defense": 95,
+    "sp_attack": 100,
+    "sp_defense": 100,
+    "speed": 80
+  },
+  "height": 22,
+  "weight": 2100,
+  "exp_yield": 270,
+  "exp_curve": "slow",
+  "catch_rate": 45,
+  "base_happiness": 35,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "wing-attack"
+    },
+    {
+      "level": 0,
+      "move": "hurricane"
+    },
+    {
+      "level": 1,
+      "move": "fire-punch"
+    },
+    {
+      "level": 1,
+      "move": "thunder-punch"
+    },
+    {
+      "level": 1,
+      "move": "wing-attack"
+    },
+    {
+      "level": 1,
+      "move": "wrap"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "mist"
+    },
+    {
+      "level": 1,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 1,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 1,
+      "move": "agility"
+    },
+    {
+      "level": 1,
+      "move": "twister"
+    },
+    {
+      "level": 1,
+      "move": "extreme-speed"
+    },
+    {
+      "level": 1,
+      "move": "roost"
+    },
+    {
+      "level": 1,
+      "move": "aqua-jet"
+    },
+    {
+      "level": 1,
+      "move": "hurricane"
+    },
+    {
+      "level": 5,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 7,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 8,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 10,
+      "move": "thunder-wave"
+    },
+    {
+      "level": 11,
+      "move": "twister"
+    },
+    {
+      "level": 14,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 15,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 15,
+      "move": "twister"
+    },
+    {
+      "level": 15,
+      "move": "dragon-tail"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 21,
+      "move": "slam"
+    },
+    {
+      "level": 21,
+      "move": "agility"
+    },
+    {
+      "level": 22,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 25,
+      "move": "slam"
+    },
+    {
+      "level": 25,
+      "move": "agility"
+    },
+    {
+      "level": 28,
+      "move": "dragon-tail"
+    },
+    {
+      "level": 29,
+      "move": "slam"
+    },
+    {
+      "level": 33,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 33,
+      "move": "dragon-tail"
+    },
+    {
+      "level": 35,
+      "move": "slam"
+    },
+    {
+      "level": 38,
+      "move": "agility"
+    },
+    {
+      "level": 39,
+      "move": "aqua-tail"
+    },
+    {
+      "level": 39,
+      "move": "dragon-rush"
+    },
+    {
+      "level": 40,
+      "move": "slam"
+    },
+    {
+      "level": 41,
+      "move": "outrage"
+    },
+    {
+      "level": 45,
+      "move": "dragon-rage"
+    },
+    {
+      "level": 46,
+      "move": "safeguard"
+    },
+    {
+      "level": 47,
+      "move": "safeguard"
+    },
+    {
+      "level": 47,
+      "move": "dragon-rush"
+    },
+    {
+      "level": 52,
+      "move": "outrage"
+    },
+    {
+      "level": 53,
+      "move": "safeguard"
+    },
+    {
+      "level": 53,
+      "move": "rain-dance"
+    },
+    {
+      "level": 53,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 55,
+      "move": "wing-attack"
+    },
+    {
+      "level": 60,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 61,
+      "move": "outrage"
+    },
+    {
+      "level": 61,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 62,
+      "move": "dragon-dance"
+    },
+    {
+      "level": 64,
+      "move": "outrage"
+    },
+    {
+      "level": 67,
+      "move": "outrage"
+    },
+    {
+      "level": 70,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 73,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 75,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 80,
+      "move": "hyper-beam"
+    },
+    {
+      "level": 81,
+      "move": "hurricane"
+    },
+    {
+      "level": 88,
+      "move": "roost"
+    }
+  ],
+  "evolutions": [],
+  "egg_groups": [
+    "water1",
+    "dragon"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "inner-focus"
+  ],
+  "hidden_ability": "multiscale",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0149.png",
+    "back": "res://assets/sprites/pokemon/back/0149.png",
+    "icon": "res://assets/sprites/pokemon/icon/0149.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0149.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0149.png"
+  }
+}

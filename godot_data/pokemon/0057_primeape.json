@@ -1,0 +1,356 @@
+{
+  "id": 57,
+  "name": "primeape",
+  "name_fr": "Colossinge",
+  "genus_fr": "Pokémon Porsinge",
+  "description_fr": "Il grogne quand on le toise, rugit quand on s’enfuit et devient fou de rage quand on le frappe.",
+  "types": [
+    "fighting"
+  ],
+  "base_stats": {
+    "hp": 65,
+    "attack": 105,
+    "defense": 60,
+    "sp_attack": 60,
+    "sp_defense": 70,
+    "speed": 95
+  },
+  "height": 10,
+  "weight": 320,
+  "exp_yield": 159,
+  "exp_curve": "medium_fast",
+  "catch_rate": 75,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 0,
+      "move": "rage"
+    },
+    {
+      "level": 1,
+      "move": "karate-chop"
+    },
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "leer"
+    },
+    {
+      "level": 1,
+      "move": "low-kick"
+    },
+    {
+      "level": 1,
+      "move": "counter"
+    },
+    {
+      "level": 1,
+      "move": "rage"
+    },
+    {
+      "level": 1,
+      "move": "focus-energy"
+    },
+    {
+      "level": 1,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 1,
+      "move": "encore"
+    },
+    {
+      "level": 1,
+      "move": "taunt"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 1,
+      "move": "fling"
+    },
+    {
+      "level": 1,
+      "move": "final-gambit"
+    },
+    {
+      "level": 5,
+      "move": "focus-energy"
+    },
+    {
+      "level": 5,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 6,
+      "move": "low-kick"
+    },
+    {
+      "level": 8,
+      "move": "karate-chop"
+    },
+    {
+      "level": 8,
+      "move": "low-kick"
+    },
+    {
+      "level": 8,
+      "move": "mud-slap"
+    },
+    {
+      "level": 8,
+      "move": "taunt"
+    },
+    {
+      "level": 9,
+      "move": "low-kick"
+    },
+    {
+      "level": 9,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 11,
+      "move": "karate-chop"
+    },
+    {
+      "level": 12,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 12,
+      "move": "pursuit"
+    },
+    {
+      "level": 13,
+      "move": "karate-chop"
+    },
+    {
+      "level": 15,
+      "move": "karate-chop"
+    },
+    {
+      "level": 15,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 15,
+      "move": "retaliate"
+    },
+    {
+      "level": 16,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 17,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 17,
+      "move": "swagger"
+    },
+    {
+      "level": 19,
+      "move": "swagger"
+    },
+    {
+      "level": 21,
+      "move": "low-kick"
+    },
+    {
+      "level": 21,
+      "move": "screech"
+    },
+    {
+      "level": 21,
+      "move": "focus-energy"
+    },
+    {
+      "level": 21,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 22,
+      "move": "cross-chop"
+    },
+    {
+      "level": 24,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 25,
+      "move": "assurance"
+    },
+    {
+      "level": 26,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 26,
+      "move": "assurance"
+    },
+    {
+      "level": 27,
+      "move": "focus-energy"
+    },
+    {
+      "level": 28,
+      "move": "rage"
+    },
+    {
+      "level": 30,
+      "move": "thrash"
+    },
+    {
+      "level": 30,
+      "move": "skull-bash"
+    },
+    {
+      "level": 30,
+      "move": "punishment"
+    },
+    {
+      "level": 33,
+      "move": "u-turn"
+    },
+    {
+      "level": 35,
+      "move": "thrash"
+    },
+    {
+      "level": 35,
+      "move": "swagger"
+    },
+    {
+      "level": 35,
+      "move": "cross-chop"
+    },
+    {
+      "level": 35,
+      "move": "rage-fist"
+    },
+    {
+      "level": 36,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 37,
+      "move": "seismic-toss"
+    },
+    {
+      "level": 39,
+      "move": "close-combat"
+    },
+    {
+      "level": 40,
+      "move": "screech"
+    },
+    {
+      "level": 41,
+      "move": "cross-chop"
+    },
+    {
+      "level": 44,
+      "move": "screech"
+    },
+    {
+      "level": 44,
+      "move": "swagger"
+    },
+    {
+      "level": 45,
+      "move": "screech"
+    },
+    {
+      "level": 45,
+      "move": "cross-chop"
+    },
+    {
+      "level": 46,
+      "move": "thrash"
+    },
+    {
+      "level": 47,
+      "move": "thrash"
+    },
+    {
+      "level": 48,
+      "move": "stomping-tantrum"
+    },
+    {
+      "level": 49,
+      "move": "thrash"
+    },
+    {
+      "level": 53,
+      "move": "screech"
+    },
+    {
+      "level": 53,
+      "move": "outrage"
+    },
+    {
+      "level": 53,
+      "move": "punishment"
+    },
+    {
+      "level": 54,
+      "move": "screech"
+    },
+    {
+      "level": 56,
+      "move": "outrage"
+    },
+    {
+      "level": 57,
+      "move": "final-gambit"
+    },
+    {
+      "level": 59,
+      "move": "close-combat"
+    },
+    {
+      "level": 62,
+      "move": "thrash"
+    },
+    {
+      "level": 63,
+      "move": "thrash"
+    },
+    {
+      "level": 63,
+      "move": "final-gambit"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 979,
+      "method": "unknown",
+      "condition": null
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "vital-spirit",
+    "anger-point"
+  ],
+  "hidden_ability": "defiant",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0057.png",
+    "back": "res://assets/sprites/pokemon/back/0057.png",
+    "icon": "res://assets/sprites/pokemon/icon/0057.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0057.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0057.png"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "id": 109,
+  "name": "koffing",
+  "name_fr": "Smogo",
+  "genus_fr": "Pokémon Gaz Mortel",
+  "description_fr": "Il flotte en retenant des gaz plus légers que l’air. Ceux-ci sont explosifs, en plus d’être fétides.",
+  "types": [
+    "poison"
+  ],
+  "base_stats": {
+    "hp": 40,
+    "attack": 65,
+    "defense": 95,
+    "sp_attack": 60,
+    "sp_defense": 45,
+    "speed": 35
+  },
+  "height": 6,
+  "weight": 10,
+  "exp_yield": 68,
+  "exp_curve": "medium_fast",
+  "catch_rate": 190,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "smog"
+    },
+    {
+      "level": 1,
+      "move": "poison-gas"
+    },
+    {
+      "level": 4,
+      "move": "smog"
+    },
+    {
+      "level": 6,
+      "move": "smog"
+    },
+    {
+      "level": 7,
+      "move": "smokescreen"
+    },
+    {
+      "level": 8,
+      "move": "smokescreen"
+    },
+    {
+      "level": 9,
+      "move": "smog"
+    },
+    {
+      "level": 10,
+      "move": "smokescreen"
+    },
+    {
+      "level": 12,
+      "move": "assurance"
+    },
+    {
+      "level": 12,
+      "move": "clear-smog"
+    },
+    {
+      "level": 15,
+      "move": "assurance"
+    },
+    {
+      "level": 15,
+      "move": "clear-smog"
+    },
+    {
+      "level": 16,
+      "move": "assurance"
+    },
+    {
+      "level": 17,
+      "move": "self-destruct"
+    },
+    {
+      "level": 18,
+      "move": "sludge"
+    },
+    {
+      "level": 19,
+      "move": "self-destruct"
+    },
+    {
+      "level": 19,
+      "move": "clear-smog"
+    },
+    {
+      "level": 20,
+      "move": "sludge"
+    },
+    {
+      "level": 21,
+      "move": "sludge"
+    },
+    {
+      "level": 23,
+      "move": "self-destruct"
+    },
+    {
+      "level": 24,
+      "move": "haze"
+    },
+    {
+      "level": 24,
+      "move": "self-destruct"
+    },
+    {
+      "level": 24,
+      "move": "sludge"
+    },
+    {
+      "level": 25,
+      "move": "smokescreen"
+    },
+    {
+      "level": 26,
+      "move": "haze"
+    },
+    {
+      "level": 28,
+      "move": "haze"
+    },
+    {
+      "level": 28,
+      "move": "self-destruct"
+    },
+    {
+      "level": 28,
+      "move": "sludge"
+    },
+    {
+      "level": 29,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 30,
+      "move": "toxic"
+    },
+    {
+      "level": 32,
+      "move": "sludge"
+    },
+    {
+      "level": 32,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 33,
+      "move": "haze"
+    },
+    {
+      "level": 33,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 34,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 36,
+      "move": "toxic"
+    },
+    {
+      "level": 36,
+      "move": "haze"
+    },
+    {
+      "level": 37,
+      "move": "smokescreen"
+    },
+    {
+      "level": 37,
+      "move": "explosion"
+    },
+    {
+      "level": 37,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 40,
+      "move": "self-destruct"
+    },
+    {
+      "level": 40,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 40,
+      "move": "belch"
+    },
+    {
+      "level": 41,
+      "move": "explosion"
+    },
+    {
+      "level": 42,
+      "move": "explosion"
+    },
+    {
+      "level": 42,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 42,
+      "move": "belch"
+    },
+    {
+      "level": 44,
+      "move": "explosion"
+    },
+    {
+      "level": 45,
+      "move": "haze"
+    },
+    {
+      "level": 45,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 45,
+      "move": "memento"
+    },
+    {
+      "level": 46,
+      "move": "sludge-bomb"
+    },
+    {
+      "level": 46,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 48,
+      "move": "explosion"
+    },
+    {
+      "level": 48,
+      "move": "memento"
+    },
+    {
+      "level": 49,
+      "move": "memento"
+    },
+    {
+      "level": 51,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 51,
+      "move": "memento"
+    },
+    {
+      "level": 52,
+      "move": "destiny-bond"
+    },
+    {
+      "level": 55,
+      "move": "memento"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 110,
+      "method": "level",
+      "condition": 35
+    }
+  ],
+  "egg_groups": [
+    "indeterminate"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "levitate",
+    "neutralizing-gas"
+  ],
+  "hidden_ability": "stench",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0109.png",
+    "back": "res://assets/sprites/pokemon/back/0109.png",
+    "icon": "res://assets/sprites/pokemon/icon/0109.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0109.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0109.png"
+  }
+}

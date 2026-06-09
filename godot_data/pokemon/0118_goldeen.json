@@ -1,0 +1,264 @@
+{
+  "id": 118,
+  "name": "goldeen",
+  "name_fr": "Poissirène",
+  "genus_fr": "Pokémon Poisson",
+  "description_fr": "Malgré son élégance quand il nage, ses coups de corne sont redoutables.",
+  "types": [
+    "water"
+  ],
+  "base_stats": {
+    "hp": 45,
+    "attack": 67,
+    "defense": 60,
+    "sp_attack": 35,
+    "sp_defense": 50,
+    "speed": 63
+  },
+  "height": 6,
+  "weight": 150,
+  "exp_yield": 64,
+  "exp_curve": "medium_fast",
+  "catch_rate": 225,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "peck"
+    },
+    {
+      "level": 1,
+      "move": "water-sport"
+    },
+    {
+      "level": 4,
+      "move": "supersonic"
+    },
+    {
+      "level": 5,
+      "move": "supersonic"
+    },
+    {
+      "level": 7,
+      "move": "supersonic"
+    },
+    {
+      "level": 8,
+      "move": "horn-attack"
+    },
+    {
+      "level": 10,
+      "move": "supersonic"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 10,
+      "move": "water-pulse"
+    },
+    {
+      "level": 11,
+      "move": "horn-attack"
+    },
+    {
+      "level": 13,
+      "move": "flail"
+    },
+    {
+      "level": 14,
+      "move": "horn-attack"
+    },
+    {
+      "level": 15,
+      "move": "horn-attack"
+    },
+    {
+      "level": 16,
+      "move": "water-pulse"
+    },
+    {
+      "level": 17,
+      "move": "water-pulse"
+    },
+    {
+      "level": 19,
+      "move": "supersonic"
+    },
+    {
+      "level": 20,
+      "move": "fury-attack"
+    },
+    {
+      "level": 20,
+      "move": "agility"
+    },
+    {
+      "level": 21,
+      "move": "flail"
+    },
+    {
+      "level": 21,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 24,
+      "move": "horn-attack"
+    },
+    {
+      "level": 24,
+      "move": "fury-attack"
+    },
+    {
+      "level": 24,
+      "move": "waterfall"
+    },
+    {
+      "level": 24,
+      "move": "flail"
+    },
+    {
+      "level": 25,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 27,
+      "move": "aqua-ring"
+    },
+    {
+      "level": 29,
+      "move": "fury-attack"
+    },
+    {
+      "level": 29,
+      "move": "agility"
+    },
+    {
+      "level": 30,
+      "move": "fury-attack"
+    },
+    {
+      "level": 30,
+      "move": "agility"
+    },
+    {
+      "level": 30,
+      "move": "flail"
+    },
+    {
+      "level": 31,
+      "move": "fury-attack"
+    },
+    {
+      "level": 32,
+      "move": "waterfall"
+    },
+    {
+      "level": 34,
+      "move": "horn-drill"
+    },
+    {
+      "level": 35,
+      "move": "waterfall"
+    },
+    {
+      "level": 37,
+      "move": "horn-drill"
+    },
+    {
+      "level": 37,
+      "move": "waterfall"
+    },
+    {
+      "level": 38,
+      "move": "waterfall"
+    },
+    {
+      "level": 40,
+      "move": "megahorn"
+    },
+    {
+      "level": 40,
+      "move": "soak"
+    },
+    {
+      "level": 41,
+      "move": "horn-drill"
+    },
+    {
+      "level": 43,
+      "move": "horn-drill"
+    },
+    {
+      "level": 45,
+      "move": "horn-drill"
+    },
+    {
+      "level": 45,
+      "move": "megahorn"
+    },
+    {
+      "level": 47,
+      "move": "agility"
+    },
+    {
+      "level": 50,
+      "move": "horn-drill"
+    },
+    {
+      "level": 50,
+      "move": "soak"
+    },
+    {
+      "level": 51,
+      "move": "megahorn"
+    },
+    {
+      "level": 51,
+      "move": "soak"
+    },
+    {
+      "level": 52,
+      "move": "agility"
+    },
+    {
+      "level": 54,
+      "move": "agility"
+    },
+    {
+      "level": 57,
+      "move": "megahorn"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 119,
+      "method": "level",
+      "condition": 33
+    }
+  ],
+  "egg_groups": [
+    "water2"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "swift-swim",
+    "water-veil"
+  ],
+  "hidden_ability": "lightning-rod",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0118.png",
+    "back": "res://assets/sprites/pokemon/back/0118.png",
+    "icon": "res://assets/sprites/pokemon/icon/0118.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0118.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0118.png"
+  }
+}

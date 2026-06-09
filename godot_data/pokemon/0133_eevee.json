@@ -1,0 +1,335 @@
+{
+  "id": 133,
+  "name": "eevee",
+  "name_fr": "Évoli",
+  "genus_fr": "Pokémon Évolutif",
+  "description_fr": "Son ADN particulier lui permet de s’adapter très rapidement à son environnement.",
+  "types": [
+    "normal"
+  ],
+  "base_stats": {
+    "hp": 55,
+    "attack": 55,
+    "defense": 50,
+    "sp_attack": 45,
+    "sp_defense": 65,
+    "speed": 55
+  },
+  "height": 3,
+  "weight": 65,
+  "exp_yield": 65,
+  "exp_curve": "medium_fast",
+  "catch_rate": 45,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "sand-attack"
+    },
+    {
+      "level": 1,
+      "move": "tackle"
+    },
+    {
+      "level": 1,
+      "move": "tail-whip"
+    },
+    {
+      "level": 1,
+      "move": "growl"
+    },
+    {
+      "level": 1,
+      "move": "helping-hand"
+    },
+    {
+      "level": 1,
+      "move": "covet"
+    },
+    {
+      "level": 3,
+      "move": "tail-whip"
+    },
+    {
+      "level": 5,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "quick-attack"
+    },
+    {
+      "level": 8,
+      "move": "sand-attack"
+    },
+    {
+      "level": 9,
+      "move": "growl"
+    },
+    {
+      "level": 9,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 10,
+      "move": "double-kick"
+    },
+    {
+      "level": 10,
+      "move": "quick-attack"
+    },
+    {
+      "level": 10,
+      "move": "swift"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 13,
+      "move": "quick-attack"
+    },
+    {
+      "level": 14,
+      "move": "sand-attack"
+    },
+    {
+      "level": 15,
+      "move": "growl"
+    },
+    {
+      "level": 15,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 16,
+      "move": "growl"
+    },
+    {
+      "level": 17,
+      "move": "bite"
+    },
+    {
+      "level": 17,
+      "move": "swift"
+    },
+    {
+      "level": 18,
+      "move": "baby-doll-eyes"
+    },
+    {
+      "level": 20,
+      "move": "swift"
+    },
+    {
+      "level": 20,
+      "move": "refresh"
+    },
+    {
+      "level": 21,
+      "move": "swift"
+    },
+    {
+      "level": 21,
+      "move": "covet"
+    },
+    {
+      "level": 22,
+      "move": "quick-attack"
+    },
+    {
+      "level": 23,
+      "move": "quick-attack"
+    },
+    {
+      "level": 23,
+      "move": "covet"
+    },
+    {
+      "level": 24,
+      "move": "take-down"
+    },
+    {
+      "level": 25,
+      "move": "take-down"
+    },
+    {
+      "level": 25,
+      "move": "bite"
+    },
+    {
+      "level": 25,
+      "move": "mimic"
+    },
+    {
+      "level": 27,
+      "move": "quick-attack"
+    },
+    {
+      "level": 28,
+      "move": "double-edge"
+    },
+    {
+      "level": 29,
+      "move": "bite"
+    },
+    {
+      "level": 29,
+      "move": "charm"
+    },
+    {
+      "level": 30,
+      "move": "bite"
+    },
+    {
+      "level": 30,
+      "move": "copycat"
+    },
+    {
+      "level": 31,
+      "move": "tail-whip"
+    },
+    {
+      "level": 31,
+      "move": "helping-hand"
+    },
+    {
+      "level": 33,
+      "move": "baton-pass"
+    },
+    {
+      "level": 34,
+      "move": "calm-mind"
+    },
+    {
+      "level": 35,
+      "move": "baton-pass"
+    },
+    {
+      "level": 36,
+      "move": "focus-energy"
+    },
+    {
+      "level": 36,
+      "move": "baton-pass"
+    },
+    {
+      "level": 37,
+      "move": "double-edge"
+    },
+    {
+      "level": 37,
+      "move": "bite"
+    },
+    {
+      "level": 40,
+      "move": "take-down"
+    },
+    {
+      "level": 41,
+      "move": "last-resort"
+    },
+    {
+      "level": 42,
+      "move": "take-down"
+    },
+    {
+      "level": 43,
+      "move": "take-down"
+    },
+    {
+      "level": 43,
+      "move": "double-edge"
+    },
+    {
+      "level": 45,
+      "move": "take-down"
+    },
+    {
+      "level": 45,
+      "move": "charm"
+    },
+    {
+      "level": 45,
+      "move": "trump-card"
+    },
+    {
+      "level": 50,
+      "move": "double-edge"
+    },
+    {
+      "level": 50,
+      "move": "last-resort"
+    },
+    {
+      "level": 55,
+      "move": "last-resort"
+    },
+    {
+      "level": 57,
+      "move": "trump-card"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 134,
+      "method": "item",
+      "condition": "water-stone"
+    },
+    {
+      "into": 135,
+      "method": "item",
+      "condition": "thunder-stone"
+    },
+    {
+      "into": 136,
+      "method": "item",
+      "condition": "fire-stone"
+    },
+    {
+      "into": 196,
+      "method": "happiness",
+      "condition": 160
+    },
+    {
+      "into": 197,
+      "method": "happiness",
+      "condition": 160
+    },
+    {
+      "into": 470,
+      "method": "location",
+      "condition": "eterna-forest"
+    },
+    {
+      "into": 471,
+      "method": "location",
+      "condition": "sinnoh-route-217"
+    },
+    {
+      "into": 700,
+      "method": "unknown",
+      "condition": null
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.875,
+  "abilities": [
+    "run-away",
+    "adaptability"
+  ],
+  "hidden_ability": "anticipation",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0133.png",
+    "back": "res://assets/sprites/pokemon/back/0133.png",
+    "icon": "res://assets/sprites/pokemon/icon/0133.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0133.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0133.png"
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "id": 27,
+  "name": "sandshrew",
+  "name_fr": "Sabelette",
+  "genus_fr": "Pokémon Souris",
+  "description_fr": "Il vit sur des terres arides épargnées par la pluie. Il se roule en boule pour se protéger.",
+  "types": [
+    "ground"
+  ],
+  "base_stats": {
+    "hp": 50,
+    "attack": 75,
+    "defense": 85,
+    "sp_attack": 20,
+    "sp_defense": 30,
+    "speed": 40
+  },
+  "height": 6,
+  "weight": 120,
+  "exp_yield": 60,
+  "exp_curve": "medium_fast",
+  "catch_rate": 255,
+  "base_happiness": 70,
+  "learnset": [
+    {
+      "level": 1,
+      "move": "scratch"
+    },
+    {
+      "level": 1,
+      "move": "defense-curl"
+    },
+    {
+      "level": 3,
+      "move": "sand-attack"
+    },
+    {
+      "level": 3,
+      "move": "poison-sting"
+    },
+    {
+      "level": 3,
+      "move": "defense-curl"
+    },
+    {
+      "level": 4,
+      "move": "poison-sting"
+    },
+    {
+      "level": 5,
+      "move": "poison-sting"
+    },
+    {
+      "level": 6,
+      "move": "sand-attack"
+    },
+    {
+      "level": 6,
+      "move": "defense-curl"
+    },
+    {
+      "level": 7,
+      "move": "sand-attack"
+    },
+    {
+      "level": 7,
+      "move": "rollout"
+    },
+    {
+      "level": 8,
+      "move": "sand-attack"
+    },
+    {
+      "level": 9,
+      "move": "poison-sting"
+    },
+    {
+      "level": 9,
+      "move": "rollout"
+    },
+    {
+      "level": 9,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 10,
+      "move": "sand-attack"
+    },
+    {
+      "level": 11,
+      "move": "sand-attack"
+    },
+    {
+      "level": 11,
+      "move": "swift"
+    },
+    {
+      "level": 11,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 12,
+      "move": "swift"
+    },
+    {
+      "level": 12,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 13,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 14,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 14,
+      "move": "magnitude"
+    },
+    {
+      "level": 15,
+      "move": "swift"
+    },
+    {
+      "level": 15,
+      "move": "rapid-spin"
+    },
+    {
+      "level": 16,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 17,
+      "move": "poison-sting"
+    },
+    {
+      "level": 17,
+      "move": "swift"
+    },
+    {
+      "level": 17,
+      "move": "slash"
+    },
+    {
+      "level": 17,
+      "move": "magnitude"
+    },
+    {
+      "level": 18,
+      "move": "bulldoze"
+    },
+    {
+      "level": 19,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 20,
+      "move": "dig"
+    },
+    {
+      "level": 20,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 21,
+      "move": "swift"
+    },
+    {
+      "level": 21,
+      "move": "rollout"
+    },
+    {
+      "level": 23,
+      "move": "slash"
+    },
+    {
+      "level": 23,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 24,
+      "move": "poison-sting"
+    },
+    {
+      "level": 24,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 24,
+      "move": "protect"
+    },
+    {
+      "level": 25,
+      "move": "fury-cutter"
+    },
+    {
+      "level": 26,
+      "move": "slash"
+    },
+    {
+      "level": 27,
+      "move": "agility"
+    },
+    {
+      "level": 27,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 28,
+      "move": "swords-dance"
+    },
+    {
+      "level": 30,
+      "move": "dig"
+    },
+    {
+      "level": 30,
+      "move": "swift"
+    },
+    {
+      "level": 30,
+      "move": "slash"
+    },
+    {
+      "level": 31,
+      "move": "swift"
+    },
+    {
+      "level": 31,
+      "move": "slash"
+    },
+    {
+      "level": 32,
+      "move": "slash"
+    },
+    {
+      "level": 33,
+      "move": "dig"
+    },
+    {
+      "level": 33,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 34,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 36,
+      "move": "earthquake"
+    },
+    {
+      "level": 36,
+      "move": "gyro-ball"
+    },
+    {
+      "level": 37,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 37,
+      "move": "sandstorm"
+    },
+    {
+      "level": 38,
+      "move": "swords-dance"
+    },
+    {
+      "level": 38,
+      "move": "fury-swipes"
+    },
+    {
+      "level": 39,
+      "move": "swords-dance"
+    },
+    {
+      "level": 42,
+      "move": "sandstorm"
+    },
+    {
+      "level": 45,
+      "move": "earthquake"
+    },
+    {
+      "level": 45,
+      "move": "sandstorm"
+    },
+    {
+      "level": 45,
+      "move": "sand-tomb"
+    },
+    {
+      "level": 46,
+      "move": "earthquake"
+    },
+    {
+      "level": 53,
+      "move": "sandstorm"
+    }
+  ],
+  "evolutions": [
+    {
+      "into": 28,
+      "method": "level",
+      "condition": 22
+    }
+  ],
+  "egg_groups": [
+    "ground"
+  ],
+  "gender_ratio": 0.5,
+  "abilities": [
+    "sand-veil"
+  ],
+  "hidden_ability": "sand-rush",
+  "is_legendary": false,
+  "is_mythical": false,
+  "generation": "generation-i",
+  "sprites": {
+    "front": "res://assets/sprites/pokemon/front/0027.png",
+    "back": "res://assets/sprites/pokemon/back/0027.png",
+    "icon": "res://assets/sprites/pokemon/icon/0027.png",
+    "shiny_front": "res://assets/sprites/pokemon/shiny/front/0027.png",
+    "shiny_back": "res://assets/sprites/pokemon/shiny/back/0027.png"
+  }
+}
